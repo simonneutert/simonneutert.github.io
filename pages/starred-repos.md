@@ -24,345 +24,17 @@ The data is grouped by the year the repositories were last pushed to.
 
 ## Last pushed to in 2026
 
-### [seaweedfs](https://github.com/seaweedfs/seaweedfs) (36189 🌟)
-
-**Owner:** [seaweedfs](https://github.com/seaweedfs)\
-**Description:** SeaweedFS is a distributed storage system for object storage
-(S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to
-handle billions of files with O(1) disk access and effortless horizontal
-scaling.\
-**Topics:** blob-storage, cloud-drive, distributed-file-system,
-distributed-storage, erasure-coding, fuse, hadoop-hdfs, hdfs, kubernetes, lance,
-lancedb, object-storage, posix, s3, s3-storage, seaweedfs, tiered-file-system,
-vector-search\
-**Stars:** 36189\
-**Last Pushed:** 2026-11-22
-
----
-
-### [strata](https://github.com/lgse/strata) (1697 🌟)
+### [strata](https://github.com/lgse/strata) (1733 🌟)
 
 **Owner:** [lgse](https://github.com/lgse)\
 **Description:** The best file manager on Linux\
 **Topics:** file-manager, gtk4, hyprland, linux, rust, wayland\
-**Stars:** 1697\
-**Last Pushed:** 2026-11-22
+**Stars:** 1733\
+**Last Pushed:** 2026-11-29
 
 ---
 
-### [jj](https://github.com/jj-vcs/jj) (32591 🌟)
-
-**Owner:** [jj-vcs](https://github.com/jj-vcs)\
-**Description:** A Git-compatible VCS that is both simple and powerful\
-**Stars:** 32591\
-**Last Pushed:** 2026-11-22
-
----
-
-### [opencode](https://github.com/anomalyco/opencode) (228450 🌟)
-
-**Owner:** [anomalyco](https://github.com/anomalyco)\
-**Description:** The open source coding agent.\
-**Stars:** 228450\
-**Last Pushed:** 2026-11-22
-
----
-
-### [mise](https://github.com/jdx/mise) (36381 🌟)
-
-**Owner:** [jdx](https://github.com/jdx)\
-**Description:** dev tools, env vars, task runner\
-**Stars:** 36381\
-**Last Pushed:** 2026-11-22
-
----
-
-### [activeadmin](https://github.com/activeadmin/activeadmin) (9711 🌟)
-
-**Owner:** [activeadmin](https://github.com/activeadmin)\
-**Description:** The administration framework for Ruby on Rails applications.\
-**Topics:** activeadmin, admin-ui, arbre, rails, ruby\
-**Stars:** 9711\
-**Last Pushed:** 2026-11-22
-
----
-
-### [automerge](https://github.com/automerge/automerge) (6747 🌟)
-
-**Owner:** [automerge](https://github.com/automerge)\
-**Description:** A JSON-like data structure (a CRDT) that can be modified
-concurrently by different users, and merged again automatically.\
-**Stars:** 6747\
-**Last Pushed:** 2026-11-22
-
----
-
-### [jolt](https://github.com/jolt-lang/jolt) (401 🌟)
-
-**Owner:** [jolt-lang](https://github.com/jolt-lang)\
-**Description:** A Clojure compiler implemented on top of Chez Scheme\
-**Topics:** chez, chez-scheme, clojure, functional-programming, language, lisp,
-native, programming-language\
-**Stars:** 401\
-**Last Pushed:** 2026-11-22
-
----
-
-### [photocraft](https://github.com/storytold/photocraft) (80918 🌟)
-
-**Owner:** [storytold](https://github.com/storytold)\
-**Description:** PhotoCraft: An open-source photo editor written from scratch in
-pure Rust\
-**Topics:** art, image-editing, image-editing-software, image-editor, images,
-photo-editing, rust\
-**Stars:** 80918\
-**Last Pushed:** 2026-11-22
-
----
-
-### [rustfs](https://github.com/rustfs/rustfs) (36352 🌟)
-
-**Owner:** [rustfs](https://github.com/rustfs)\
-**Description:** RustFS is an open-source, S3-compatible high-performance object
-storage system supporting migration and coexistence with other S3-compatible
-platforms such as MinIO and Ceph.\
-**Topics:** ai-native, ai-storage, amazon-s3, bigdata, cloud-native, filesystem,
-minio, multi-cloud, object-storage, objectstorage, rust, s3\
-**Stars:** 36352\
-**Last Pushed:** 2026-11-22
-
----
-
-### [delta](https://github.com/dandavison/delta) (32801 🌟)
-
-**Owner:** [dandavison](https://github.com/dandavison)\
-**Description:** A syntax-highlighting interface for git, diff, blame, and
-grep/ripgrep\
-**Topics:** color-themes, delta, diff, git, git-delta, pager, rust,
-syntax-highlighter, tui\
-**Stars:** 32801\
-**Last Pushed:** 2026-11-22
-
----
-
-### [jruby](https://github.com/jruby/jruby) (3926 🌟)
-
-**Owner:** [jruby](https://github.com/jruby)\
-**Description:** JRuby, an implementation of Ruby on the JVM\
-**Topics:** concurrency, invokedynamic, jruby, jvm, performance, ruby,
-ruby-language\
-**Stars:** 3926\
-**Last Pushed:** 2026-11-22
-
----
-
-### [openproject](https://github.com/opf/openproject) (17624 🌟)
-
-**Owner:** [opf](https://github.com/opf)\
-**Description:** OpenProject is the leading open source project management
-software for product, project and portfolio management. A powerful Jira
-alternative with agile planning, issue tracking, roadmaps, Gantt charts, time
-tracking, collaboration features, and more. Available on premises or in the
-cloud. ⭐ Star us on GitHub\
-**Topics:** agile-development, angular, bcf, boards, bug-tracker, gantt,
-gantt-chart, ifc, issue-tracker, jira-alternative, kanban, openproject,
-product-management, project-management, project-planning, roadmap, ruby, scrum,
-timeline, workflows\
-**Stars:** 17624\
-**Last Pushed:** 2026-11-22
-
----
-
-### [pygraphistry](https://github.com/graphistry/pygraphistry) (2582 🌟)
-
-**Owner:** [graphistry](https://github.com/graphistry)\
-**Description:** PyGraphistry is a Python library to quickly load, shape, embed,
-and explore big graphs with the GPU-accelerated Graphistry visual graph
-analyzer\
-**Topics:** csv, cudf, cugraph, gpu, graph, graph-visualization, graphistry,
-igraph, jupyter, neo4j, network-analysis, network-visualization, networkx,
-pandas, python, rapids, splunk, tigergraph, visualization, webgl\
-**Stars:** 2582\
-**Last Pushed:** 2026-11-22
-
----
-
-### [LocalAI](https://github.com/mudler/LocalAI) (50497 🌟)
-
-**Owner:** [mudler](https://github.com/mudler)\
-**Description:** LocalAI is the open-source AI engine. Run any model - LLMs,
-vision, voice, image, video - on any hardware. No GPU required.\
-**Topics:** agents, ai, api, audio-generation, decentralized, distributed,
-image-generation, libp2p, llama, llm, mamba, mcp, musicgen, object-detection,
-rerank, stable-diffusion, text-generation, tts\
-**Stars:** 50497\
-**Last Pushed:** 2026-11-22
-
----
-
-### [spinel](https://github.com/matz/spinel) (2334 🌟)
-
-**Owner:** [matz](https://github.com/matz)\
-**Description:** Ruby AOT compiler\
-**Stars:** 2334\
-**Last Pushed:** 2026-11-22
-
----
-
-### [metabase](https://github.com/metabase/metabase) (50470 🌟)
-
-**Owner:** [metabase](https://github.com/metabase)\
-**Description:** The easy-to-use open source Business Intelligence and Embedded
-Analytics tool that lets everyone work with data :bar_chart:\
-**Topics:** analytics, bi, business-intelligence, businessintelligence, clojure,
-dashboard, data, data-analysis, data-visualization, database, metabase, mysql,
-postgres, postgresql, reporting, slack, sql-editor, visualization\
-**Stars:** 50470\
-**Last Pushed:** 2026-11-22
-
----
-
-### [apprise-api](https://github.com/caronc/apprise-api) (1346 🌟)
-
-**Owner:** [caronc](https://github.com/caronc)\
-**Description:** A lightweight REST framework that wraps the Apprise
-Notification Library\
-**Topics:** alerts, apprise, docker, notification-api, notification-hub,
-notification-server, notifications, notify, push-notifications,
-sidecar-container\
-**Stars:** 1346\
-**Last Pushed:** 2026-11-22
-
----
-
-### [rustledger](https://github.com/rustledger/rustledger) (436 🌟)
-
-**Owner:** [rustledger](https://github.com/rustledger)\
-**Description:** Modern plain text accounting. Beancount compatible.\
-**Topics:** accounting, beancount, cli, double-entry, finance, ledger, rust\
-**Stars:** 436\
-**Last Pushed:** 2026-11-22
-
----
-
-### [fleet](https://github.com/fleetdm/fleet) (7238 🌟)
-
-**Owner:** [fleetdm](https://github.com/fleetdm)\
-**Description:** Open device management\
-**Topics:** ai-native, device-management, endpoint, gitops, ios, ipados, linux,
-macos, mdm, open-source, orchestration, osquery, patching, powershell, rugged,
-scripting, security, software-management, telemetry, vulnerability-management\
-**Stars:** 7238\
-**Last Pushed:** 2026-11-22
-
----
-
-### [llama-swap](https://github.com/mostlygeek/llama-swap) (6289 🌟)
-
-**Owner:** [mostlygeek](https://github.com/mostlygeek)\
-**Description:** Reliable model swapping for any local AI server. Chosen by
-thousands of users. Batteries included. If we don't have it, you probably don't
-need it.\
-**Topics:** ai, golang, llama, llm, localllama, localllm\
-**Stars:** 6289\
-**Last Pushed:** 2026-11-22
-
----
-
-### [uWebSockets.js](https://github.com/uNetworking/uWebSockets.js) (9197 🌟)
-
-**Owner:** [uNetworking](https://github.com/uNetworking)\
-**Description:** μWebSockets for Node.js back-ends :metal:\
-**Topics:** commercial, http, nodejs, proxy-protocol, pubsub, router, runtime,
-typescript, websockets\
-**Stars:** 9197\
-**Last Pushed:** 2026-11-22
-
----
-
-### [vectorcraft](https://github.com/storytold/vectorcraft) (12001 🌟)
-
-**Owner:** [storytold](https://github.com/storytold)\
-**Description:** VectorCraft: An open-source vector art tool written from
-scratch in pure Rust\
-**Topics:** art, rust, rust-lang, svg, svg-editor, vector-graphics\
-**Stars:** 12001\
-**Last Pushed:** 2026-11-22
-
----
-
-### [signoz](https://github.com/SigNoz/signoz) (32695 🌟)
-
-**Owner:** [SigNoz](https://github.com/SigNoz)\
-**Description:** SigNoz is an open-source, OpenTelemetry-native observability
-platform for your team and their AI agents. Get logs, metrics, and traces in one
-tool with features like APM, distributed tracing, log management, infra
-monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz
-Cloud) it helps you build more resilient apps.\
-**Topics:** apm, application-monitoring, distributed-tracing, go,
-good-first-issue, jaeger, log, logs, metrics, monitoring, nextjs, observability,
-open-source, opentelemetry, prometheus, react, reactjs, self-hosted, tracing,
-typescript\
-**Stars:** 32695\
-**Last Pushed:** 2026-11-22
-
----
-
-### [sirix](https://github.com/sirixdb/sirix) (1221 🌟)
-
-**Owner:** [sirixdb](https://github.com/sirixdb)\
-**Description:** SirixDB is an an embeddable, bitemporal, append-only database
-system and event store, storing immutable lightweight snapshots. It keeps the
-full history of each resource. Every commit stores a space-efficient snapshot
-through structural sharing. It is log-structured and never overwrites data.
-SirixDB uses a novel page-level versioning approach.\
-**Topics:** comparison, coroutines, diff, diff-algorithm, diffing,
-hacktoberfest, hashing, java, json, jsoniq, keycloak, kotlin, snapshot, ssd,
-storage, temporal-data, versioning, vertx, xml, xquery\
-**Stars:** 1221\
-**Last Pushed:** 2026-11-22
-
----
-
-### [sky](https://github.com/anzellai/sky) (443 🌟)
-
-**Owner:** [anzellai](https://github.com/anzellai)\
-**Description:** Sky — an Elm-inspired language that compiles to Go.
-Hindley-Milner types, server-driven UI (Sky.Live), single binary output.\
-**Topics:** compiler, compiles-to-go, elm, elm-inspired, fullstack,
-functional-programming, go, haskell, liveview, lsp,
-production-ready-application, programming-language, server-driven-ui, sky,
-sky-lang, sky-language, sse, type-inference, typescript\
-**Stars:** 443\
-**Last Pushed:** 2026-11-22
-
----
-
-### [dify](https://github.com/langgenius/dify) (161639 🌟)
-
-**Owner:** [langgenius](https://github.com/langgenius)\
-**Description:** Build Agentic workflows, RAG pipelines, with rich AI model and
-tool support on one collaborative workspace. Deploy on cloud, VPC, or
-self-hosted, so teams move from prototype to production without rebuilding the
-stack.\
-**Topics:** agent, agentic-ai, agentic-framework, agentic-workflow, ai,
-automation, claude, deepseek, genai, gpt, llm, low-code, mcp, nextjs, no-code,
-openai, python, skills, workflow\
-**Stars:** 161639\
-**Last Pushed:** 2026-11-22
-
----
-
-### [clojurust](https://github.com/csm/clojurust) (130 🌟)
-
-**Owner:** [csm](https://github.com/csm)\
-**Description:** A Clojure dialect\
-**Stars:** 130\
-**Last Pushed:** 2026-11-22
-
----
-
-### [scalar](https://github.com/scalar/scalar) (16436 🌟)
+### [scalar](https://github.com/scalar/scalar) (16473 🌟)
 
 **Owner:** [scalar](https://github.com/scalar)\
 **Description:** Scalar is an open-source API
@@ -374,44 +46,461 @@ References　　　　　　　　　　　　　　　　　　　　　　　�
 1st-Class OpenAPI/Swagger Support\
 **Topics:** api, api-client, docs, http-client, openapi, openapi3, reference,
 rest-api, swagger, vue\
-**Stars:** 16436\
-**Last Pushed:** 2026-11-22
+**Stars:** 16473\
+**Last Pushed:** 2026-11-29
 
 ---
 
-### [traefik](https://github.com/traefik/traefik) (65648 🌟)
+### [vectorcraft](https://github.com/storytold/vectorcraft) (12183 🌟)
 
-**Owner:** [traefik](https://github.com/traefik)\
-**Description:** The Cloud Native Application Proxy\
-**Topics:** consul, docker, gateway, gatewayapi, go, golang, ingress-nginx,
-kubernetes, letsencrypt, load-balancer, microservice, opentelemetry,
-reverse-proxy, traefik\
-**Stars:** 65648\
-**Last Pushed:** 2026-11-22
+**Owner:** [storytold](https://github.com/storytold)\
+**Description:** VectorCraft: An open-source vector art tool written from
+scratch in pure Rust\
+**Topics:** art, rust, rust-lang, svg, svg-editor, vector-graphics\
+**Stars:** 12183\
+**Last Pushed:** 2026-11-29
 
 ---
 
-### [better-auth](https://github.com/better-auth/better-auth) (30819 🌟)
+### [opencode](https://github.com/anomalyco/opencode) (229857 🌟)
+
+**Owner:** [anomalyco](https://github.com/anomalyco)\
+**Description:** The open source coding agent.\
+**Stars:** 229857\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [logseq](https://github.com/logseq/logseq) (45743 🌟)
+
+**Owner:** [logseq](https://github.com/logseq)\
+**Description:** A privacy-first, open-source platform for knowledge management
+and collaboration. Download link: http://github.com/logseq/logseq/releases.
+roadmap: https://logseq.io/p/NX4mc_ggEV\
+**Topics:** clojure, clojurescript, git, graph, knowledge-base, knowledge-graph,
+local-first, markdown, note-taking, org-mode, pkm\
+**Stars:** 45743\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [seaweedfs](https://github.com/seaweedfs/seaweedfs) (36310 🌟)
+
+**Owner:** [seaweedfs](https://github.com/seaweedfs)\
+**Description:** SeaweedFS is a distributed storage system for object storage
+(S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to
+handle billions of files with O(1) disk access and effortless horizontal
+scaling.\
+**Topics:** blob-storage, cloud-drive, distributed-file-system,
+distributed-storage, erasure-coding, fuse, hadoop-hdfs, hdfs, kubernetes, lance,
+lancedb, object-storage, posix, s3, s3-storage, seaweedfs, tiered-file-system,
+vector-search\
+**Stars:** 36310\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [dokku](https://github.com/dokku/dokku) (32242 🌟)
+
+**Owner:** [dokku](https://github.com/dokku)\
+**Description:** A docker-powered PaaS that helps you build and manage the
+lifecycle of applications\
+**Topics:** buildpack, containers, devops, docker, dokku, heroku, kubernetes,
+nomad, paas, self-hosted, selfhosted\
+**Stars:** 32242\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [rustfs](https://github.com/rustfs/rustfs) (36625 🌟)
+
+**Owner:** [rustfs](https://github.com/rustfs)\
+**Description:** RustFS is an open-source, S3-compatible high-performance object
+storage system supporting migration and coexistence with other S3-compatible
+platforms such as MinIO and Ceph.\
+**Topics:** ai-native, ai-storage, amazon-s3, bigdata, cloud-native, filesystem,
+minio, multi-cloud, object-storage, objectstorage, rust, s3\
+**Stars:** 36625\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [invidious](https://github.com/iv-org/invidious) (26172 🌟)
+
+**Owner:** [iv-org](https://github.com/iv-org)\
+**Description:** Invidious is an alternative front-end to YouTube\
+**Topics:** agplv3, hacktoberfest, invidious, libre, video, watch, youtube,
+youtube-video\
+**Stars:** 26172\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [QGIS](https://github.com/qgis/QGIS) (14904 🌟)
+
+**Owner:** [qgis](https://github.com/qgis)\
+**Description:** QGIS is a free, open source, cross platform (lin/win/mac)
+geographical information system (GIS)\
+**Stars:** 14904\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [spinel](https://github.com/matz/spinel) (2346 🌟)
+
+**Owner:** [matz](https://github.com/matz)\
+**Description:** Ruby AOT compiler\
+**Stars:** 2346\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [concurrently](https://github.com/open-cli-tools/concurrently) (7876 🌟)
+
+**Owner:** [open-cli-tools](https://github.com/open-cli-tools)\
+**Description:** Run commands concurrently. Like
+`npm run watch-js & npm run watch-less` but better.\
+**Topics:** cli, command-line, concurrently, parallel, process, spawn\
+**Stars:** 7876\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [jj](https://github.com/jj-vcs/jj) (32686 🌟)
+
+**Owner:** [jj-vcs](https://github.com/jj-vcs)\
+**Description:** A Git-compatible VCS that is both simple and powerful\
+**Stars:** 32686\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [jolt](https://github.com/jolt-lang/jolt) (419 🌟)
+
+**Owner:** [jolt-lang](https://github.com/jolt-lang)\
+**Description:** A Clojure compiler implemented on top of Chez Scheme\
+**Topics:** chez, chez-scheme, clojure, functional-programming, language, lisp,
+native, programming-language\
+**Stars:** 419\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [photocraft](https://github.com/storytold/photocraft) (82028 🌟)
+
+**Owner:** [storytold](https://github.com/storytold)\
+**Description:** PhotoCraft: An open-source photo editor written from scratch in
+pure Rust\
+**Topics:** art, image-editing, image-editing-software, image-editor, images,
+photo-editing, rust\
+**Stars:** 82028\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (49306 🌟)
+
+**Owner:** [DeusData](https://github.com/DeusData)\
+**Description:** Local code intelligence for developers and AI agents. Connect
+code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools,
+agent integrations and change-aware test selection.\
+**Topics:** aider, ast, claude-code, code-analysis, code-intelligence, codex,
+cursor, cypher, developer-tools, gemini-cli, graph-visualization, kilocode,
+knowledge-graph, mcp, mcp-server, model-context-protocol, opencode, sqlite,
+tree-sitter, windsurf\
+**Stars:** 49306\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [croc](https://github.com/schollz/croc) (41074 🌟)
+
+**Owner:** [schollz](https://github.com/schollz)\
+**Description:** Easily and securely send things from one computer to another
+:crocodile: :package:\
+**Topics:** data-transfer, file-sharing, golang, pake, peer-to-peer, tcp,
+transfer\
+**Stars:** 41074\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [mise](https://github.com/jdx/mise) (36605 🌟)
+
+**Owner:** [jdx](https://github.com/jdx)\
+**Description:** dev tools, env vars, task runner\
+**Stars:** 36605\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [dify](https://github.com/langgenius/dify) (162075 🌟)
+
+**Owner:** [langgenius](https://github.com/langgenius)\
+**Description:** Build Agentic workflows, RAG pipelines, with rich AI model and
+tool support on one collaborative workspace. Deploy on cloud, VPC, or
+self-hosted, so teams move from prototype to production without rebuilding the
+stack.\
+**Topics:** agent, agentic-ai, agentic-framework, agentic-workflow, ai,
+automation, claude, deepseek, genai, gpt, llm, low-code, mcp, nextjs, no-code,
+openai, python, skills, workflow\
+**Stars:** 162075\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [sky](https://github.com/anzellai/sky) (447 🌟)
+
+**Owner:** [anzellai](https://github.com/anzellai)\
+**Description:** Sky — an Elm-inspired language that compiles to Go.
+Hindley-Milner types, server-driven UI (Sky.Live), single binary output.\
+**Topics:** compiler, compiles-to-go, elm, elm-inspired, fullstack,
+functional-programming, go, haskell, liveview, lsp,
+production-ready-application, programming-language, server-driven-ui, sky,
+sky-lang, sky-language, sse, type-inference, typescript\
+**Stars:** 447\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [phlex](https://github.com/yippee-fun/phlex) (1538 🌟)
+
+**Owner:** [yippee-fun](https://github.com/yippee-fun)\
+**Description:** Object-oriented views in Ruby.\
+**Topics:** component-architecture, component-library, phlex, ruby,
+server-side-rendering, ssr, ui-components, view-components\
+**Stars:** 1538\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [fleet](https://github.com/fleetdm/fleet) (7280 🌟)
+
+**Owner:** [fleetdm](https://github.com/fleetdm)\
+**Description:** Open device management\
+**Topics:** ai-native, device-management, endpoint, gitops, ios, ipados, linux,
+macos, mdm, open-source, orchestration, osquery, patching, powershell, rugged,
+scripting, security, software-management, telemetry, vulnerability-management\
+**Stars:** 7280\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [rustledger](https://github.com/rustledger/rustledger) (438 🌟)
+
+**Owner:** [rustledger](https://github.com/rustledger)\
+**Description:** Modern plain text accounting. Beancount compatible.\
+**Topics:** accounting, beancount, cli, double-entry, finance, ledger, rust\
+**Stars:** 438\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [ollama](https://github.com/ollama/ollama) (188436 🌟)
+
+**Owner:** [ollama](https://github.com/ollama)\
+**Description:** Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek,
+gpt-oss, Qwen, Gemma and other models.\
+**Topics:** deepseek, gemma, glm, go, golang, gpt-oss, llama, llm, llms,
+minimax, mistral, muse, ollama, qwen\
+**Stars:** 188436\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [better-auth](https://github.com/better-auth/better-auth) (30921 🌟)
 
 **Owner:** [better-auth](https://github.com/better-auth)\
 **Description:** The most comprehensive authentication framework\
 **Topics:** authentication, iam, oauth, oauth2, oidc, sso, stripe, typescript\
-**Stars:** 30819\
-**Last Pushed:** 2026-11-22
+**Stars:** 30921\
+**Last Pushed:** 2026-11-29
 
 ---
 
-### [merman](https://github.com/Latias94/merman) (688 🌟)
+### [pygraphistry](https://github.com/graphistry/pygraphistry) (2584 🌟)
+
+**Owner:** [graphistry](https://github.com/graphistry)\
+**Description:** PyGraphistry is a Python library to quickly load, shape, embed,
+and explore big graphs with the GPU-accelerated Graphistry visual graph
+analyzer\
+**Topics:** csv, cudf, cugraph, gpu, graph, graph-visualization, graphistry,
+igraph, jupyter, neo4j, network-analysis, network-visualization, networkx,
+pandas, python, rapids, splunk, tigergraph, visualization, webgl\
+**Stars:** 2584\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [pgschema](https://github.com/pgplex/pgschema) (1095 🌟)
+
+**Owner:** [pgplex](https://github.com/pgplex)\
+**Description:** Terraform-style, declarative Postgres schema migration. Agent
+friendly.\
+**Topics:** cicd, cli, ddl, devops, gitops, multi-tenant, postgres, postgresql,
+schema, schema-change, schema-diff, schema-migration, schema-migrations,
+terraform\
+**Stars:** 1095\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [d2](https://github.com/d2lang/d2) (25990 🌟)
+
+**Owner:** [d2lang](https://github.com/d2lang)\
+**Description:** D2 is a modern diagram scripting language that turns text to
+diagrams.\
+**Topics:** developer-tools, diagramming, diagrams, go, golang,
+software-architecture, text-to-diagram\
+**Stars:** 25990\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [worktrunk](https://github.com/max-sixty/worktrunk) (12817 🌟)
+
+**Owner:** [max-sixty](https://github.com/max-sixty)\
+**Description:** Worktrunk is a CLI for Git worktree management, designed for
+parallel AI agent workflows\
+**Topics:** agents, claude-code, codex, developer-tools, git, worktrees\
+**Stars:** 12817\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [ruby_llm](https://github.com/crmne/ruby_llm) (4526 🌟)
+
+**Owner:** [crmne](https://github.com/crmne)\
+**Description:** The Ruby AI framework.\
+**Topics:** agent-framework, agentic-ai, agents, ai, ai-agents, ai-framework,
+anthropic, embeddings, gemini, generative-ai, large-language-models, llm,
+multimodal, ollama, openai, rag, rails, ruby, structured-output, tool-calling\
+**Stars:** 4526\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [bfs](https://github.com/tavianator/bfs) (1286 🌟)
+
+**Owner:** [tavianator](https://github.com/tavianator)\
+**Description:** A breadth-first version of the UNIX find command\
+**Topics:** breadth-first-search, bsd, command-line, directory-tree, filesystem,
+find, linux, macos, unix\
+**Stars:** 1286\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [metabase](https://github.com/metabase/metabase) (50656 🌟)
+
+**Owner:** [metabase](https://github.com/metabase)\
+**Description:** The easy-to-use open source Business Intelligence and Embedded
+Analytics tool that lets everyone work with data :bar_chart:\
+**Topics:** analytics, bi, business-intelligence, businessintelligence, clojure,
+dashboard, data, data-analysis, data-visualization, database, metabase, mysql,
+postgres, postgresql, reporting, slack, sql-editor, visualization\
+**Stars:** 50656\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [openproject](https://github.com/opf/openproject) (17836 🌟)
+
+**Owner:** [opf](https://github.com/opf)\
+**Description:** OpenProject is the leading open source project management
+software for product, project and portfolio management. A powerful Jira
+alternative with agile planning, issue tracking, roadmaps, Gantt charts, time
+tracking, collaboration features, and more. Available on premises or in the
+cloud. ⭐ Star us on GitHub\
+**Topics:** agile-development, angular, bcf, boards, bug-tracker, gantt,
+gantt-chart, ifc, issue-tracker, jira-alternative, kanban, openproject,
+product-management, project-management, project-planning, roadmap, ruby, scrum,
+timeline, workflows\
+**Stars:** 17836\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [sq](https://github.com/neilotoole/sq) (2575 🌟)
+
+**Owner:** [neilotoole](https://github.com/neilotoole)\
+**Description:** sq data wrangler\
+**Topics:** azure-sql-edge, csv, data-wrangler, database, excel, go, golang,
+json, jsona, jsonl, markdown, mysql, postgres, sql, sqlserver, tsv, xlsx, xml\
+**Stars:** 2575\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [merman](https://github.com/Latias94/merman) (697 🌟)
 
 **Owner:** [Latias94](https://github.com/Latias94)\
 **Description:** Mermaid.js, but headless, in Rust.\
 **Topics:** mermaid, mermaid-js, rust\
-**Stars:** 688\
-**Last Pushed:** 2026-11-22
+**Stars:** 697\
+**Last Pushed:** 2026-11-29
 
 ---
 
-### [Graphite](https://github.com/GraphiteEditor/Graphite) (28004 🌟)
+### [public-apis](https://github.com/marcelscruz/public-apis) (9790 🌟)
+
+**Owner:** [marcelscruz](https://github.com/marcelscruz)\
+**Description:** A collaborative list of public APIs for developers\
+**Topics:** apis, awesome, awesome-list, hacktoberfest, lists, open-source,
+public-api, public-apis, resources\
+**Stars:** 9790\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [polars](https://github.com/pola-rs/polars) (40571 🌟)
+
+**Owner:** [pola-rs](https://github.com/pola-rs)\
+**Description:** Extremely fast Query Engine for DataFrames, written in Rust\
+**Topics:** arrow, dataframe, dataframe-library, dataframes, out-of-core,
+polars, python, rust\
+**Stars:** 40571\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [starship](https://github.com/starship/starship) (60992 🌟)
+
+**Owner:** [starship](https://github.com/starship)\
+**Description:** ☄🌌️ The minimal, blazing-fast, and infinitely customizable
+prompt for any shell!\
+**Topics:** bash, fish, fish-prompt, fish-theme, oh-my-zsh, powershell, rust,
+shell-prompt, starship, zsh, zsh-prompt, zsh-theme\
+**Stars:** 60992\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [kitty](https://github.com/kovidgoyal/kitty) (35901 🌟)
+
+**Owner:** [kovidgoyal](https://github.com/kovidgoyal)\
+**Description:** If you live in the terminal, kitty is made for you!
+Cross-platform, fast, feature-rich, GPU based.\
+**Topics:** c, go, golang, golang-application, kitty, kitty-terminal, opengl,
+python, terminal, terminal-emulators, terminfo, vt100\
+**Stars:** 35901\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [huginn](https://github.com/huginn/huginn) (50663 🌟)
+
+**Owner:** [huginn](https://github.com/huginn)\
+**Description:** Create agents that monitor and act on your behalf. Your agents
+are standing by!\
+**Topics:** agent, automation, feed, feedgenerator, huginn, monitoring,
+notifications, rss, scraper, webscraping\
+**Stars:** 50663\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [Graphite](https://github.com/GraphiteEditor/Graphite) (28070 🌟)
 
 **Owner:** [GraphiteEditor](https://github.com/GraphiteEditor)\
 **Description:** Community-built comprehensive 2D content creation appplication
@@ -421,24 +510,284 @@ powered by a node-based procedural graphics engine\
 graphic-design, graphics, graphics-editor, image-manipulation, image-processing,
 motion-design, motion-graphics, node-graph, photo-editor, procedural,
 procedural-drawing, procedural-generation, svg-editor, vector-graphics\
-**Stars:** 28004\
-**Last Pushed:** 2026-11-22
+**Stars:** 28070\
+**Last Pushed:** 2026-11-29
 
 ---
 
-### [kitty](https://github.com/kovidgoyal/kitty) (35780 🌟)
+### [httparty](https://github.com/jnunemaker/httparty) (5900 🌟)
 
-**Owner:** [kovidgoyal](https://github.com/kovidgoyal)\
-**Description:** If you live in the terminal, kitty is made for you!
-Cross-platform, fast, feature-rich, GPU based.\
-**Topics:** c, go, golang, golang-application, kitty, kitty-terminal, opengl,
-python, terminal, terminal-emulators, terminfo, vt100\
-**Stars:** 35780\
-**Last Pushed:** 2026-11-22
+**Owner:** [jnunemaker](https://github.com/jnunemaker)\
+**Description:** :tada: Makes http fun again!\
+**Topics:** http, httparty, ruby\
+**Stars:** 5900\
+**Last Pushed:** 2026-11-29
 
 ---
 
-### [mathesar](https://github.com/mathesar-foundation/mathesar) (5184 🌟)
+### [planetiler](https://github.com/onthegomap/planetiler) (2269 🌟)
+
+**Owner:** [onthegomap](https://github.com/onthegomap)\
+**Description:** Flexible tool to build planet-scale vector tilesets from
+OpenStreetMap data fast\
+**Topics:** maps, openstreetmap, osm, overture, vector-tiles\
+**Stars:** 2269\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [sirix](https://github.com/sirixdb/sirix) (1222 🌟)
+
+**Owner:** [sirixdb](https://github.com/sirixdb)\
+**Description:** SirixDB is an an embeddable, bitemporal, append-only database
+system and event store, storing immutable lightweight snapshots. It keeps the
+full history of each resource. Every commit stores a space-efficient snapshot
+through structural sharing. It is log-structured and never overwrites data.
+SirixDB uses a novel page-level versioning approach.\
+**Topics:** comparison, coroutines, diff, diff-algorithm, diffing,
+hacktoberfest, hashing, java, json, jsoniq, keycloak, kotlin, snapshot, ssd,
+storage, temporal-data, versioning, vertx, xml, xquery\
+**Stars:** 1222\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [ansatz](https://github.com/replikativ/ansatz) (88 🌟)
+
+**Owner:** [replikativ](https://github.com/replikativ)\
+**Description:** Dependently typed Clojure DSL with a Lean4 compatible kernel.\
+**Topics:** clojure, lean4, theorem-proving, verification\
+**Stars:** 88\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [fresh](https://github.com/sinelaw/fresh) (9586 🌟)
+
+**Owner:** [sinelaw](https://github.com/sinelaw)\
+**Description:** Terminal based IDE & text editor: easy, powerful and fast\
+**Topics:** ide, terminal-based, text-editor\
+**Stars:** 9586\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [ferret](https://github.com/MontFerret/ferret) (6024 🌟)
+
+**Owner:** [MontFerret](https://github.com/MontFerret)\
+**Description:** Declarative data automation language and Go runtime for
+structured extraction workflows.\
+**Topics:** browser-automation, chrome-devtools-protocol, data-automation,
+data-extraction, dsl, go, golang, golang-library, html, library, query-language,
+runtime, web-crawling, web-scraping\
+**Stars:** 6024\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [rqlite](https://github.com/rqlite/rqlite) (17980 🌟)
+
+**Owner:** [rqlite](https://github.com/rqlite)\
+**Description:** The lightweight, fault-tolerant database built on SQLite.
+Designed to keep your data highly available with minimal effort.\
+**Topics:** consensus, database, distributed-database, distributed-systems,
+fault-tolerance, go, high-availability, raft, relational-database, sql, sqlite\
+**Stars:** 17980\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [vis-network](https://github.com/visjs/vis-network) (3650 🌟)
+
+**Owner:** [visjs](https://github.com/visjs)\
+**Description:** :dizzy: Display dynamic, automatically organised, customizable
+network views.\
+**Topics:** diagram, hacktoberfest, network, visjs\
+**Stars:** 3650\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [rtk](https://github.com/rtk-ai/rtk) (88142 🌟)
+
+**Owner:** [rtk-ai](https://github.com/rtk-ai)\
+**Description:** CLI proxy that reduces LLM token consumption by 60-90% on
+common dev commands. Single Rust binary, zero dependencies\
+**Topics:** agentic-coding, ai-coding, anthropic, claude-code, cli,
+command-line-tool, cost-reduction, developer-tools, llm, open-source,
+productivity, rust, token-optimization\
+**Stars:** 88142\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [jc](https://github.com/kellyjonbrazil/jc) (8711 🌟)
+
+**Owner:** [kellyjonbrazil](https://github.com/kellyjonbrazil)\
+**Description:** CLI tool and python library that converts the output of popular
+command-line tools, file-types, and common strings to JSON, YAML, or
+Dictionaries. This allows piping of output to tools like jq and simplifying
+automation scripts.\
+**Topics:** bash, bash-scripting, cli, command-line, command-line-interface,
+command-line-tool, convert, json, linux, parsers, python, python-library,
+scripting, serialize, shell-scripting, yaml\
+**Stars:** 8711\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [anubis](https://github.com/TecharoHQ/anubis) (24493 🌟)
+
+**Owner:** [TecharoHQ](https://github.com/TecharoHQ)\
+**Description:** Weighs the soul of incoming HTTP requests to stop AI crawlers\
+**Topics:** defense, security\
+**Stars:** 24493\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [spacedrive](https://github.com/spacedriveapp/spacedrive) (39634 🌟)
+
+**Owner:** [spacedriveapp](https://github.com/spacedriveapp)\
+**Description:** Spacedrive is an open source cross-platform file explorer,
+powered by a virtual distributed filesystem written in Rust.\
+**Topics:** cross-platform, distributed-systems, encryption, file-manager,
+open-source, rust, storage, typescript\
+**Stars:** 39634\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [langextract](https://github.com/google/langextract) (39398 🌟)
+
+**Owner:** [google](https://github.com/google)\
+**Description:** A Python library for extracting structured information from
+unstructured text using LLMs with precise source grounding and interactive
+visualization.\
+**Topics:** gemini, gemini-ai, gemini-api, gemini-flash, gemini-pro,
+information-extration, large-language-models, llm, nlp, python, structured-data\
+**Stars:** 39398\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) (9675 🌟)
+
+**Owner:** [cloudnative-pg](https://github.com/cloudnative-pg)\
+**Description:** The most popular Kubernetes Operator for PostgreSQL.\
+**Topics:** automated-failover, business-continuity, database,
+database-management, devops, disaster-recovery, failover, high-availability,
+json-logging, k8s, kubectl-plugin, kubernetes, operator, postgres, postgresql,
+prometheus-exporter, replication, self-healing, sql, switchover\
+**Stars:** 9675\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [pgvector](https://github.com/pgvector/pgvector) (23858 🌟)
+
+**Owner:** [pgvector](https://github.com/pgvector)\
+**Description:** Open-source vector similarity search for Postgres\
+**Topics:** approximate-nearest-neighbor-search, nearest-neighbor-search\
+**Stars:** 23858\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [coreutils](https://github.com/uutils/coreutils) (24456 🌟)
+
+**Owner:** [uutils](https://github.com/uutils)\
+**Description:** Cross-platform Rust rewrite of the GNU coreutils\
+**Topics:** busybox, command-line-tool, coreutils, cross-platform,
+gnu-coreutils, rust\
+**Stars:** 24456\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [llama.cpp](https://github.com/ggml-org/llama.cpp) (136530 🌟)
+
+**Owner:** [ggml-org](https://github.com/ggml-org)\
+**Description:** LLM inference in C/C++\
+**Topics:** ggml\
+**Stars:** 136530\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [LocalAI](https://github.com/mudler/LocalAI) (50606 🌟)
+
+**Owner:** [mudler](https://github.com/mudler)\
+**Description:** LocalAI is the open-source AI engine. Run any model - LLMs,
+vision, voice, image, video - on any hardware. No GPU required.\
+**Topics:** agents, ai, api, audio-generation, decentralized, distributed,
+image-generation, libp2p, llama, llm, mcp, musicgen, object-detection, rerank,
+stable-diffusion, text-generation, tts\
+**Stars:** 50606\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [nodecode](https://github.com/nodecode-ai/nodecode) (290 🌟)
+
+**Owner:** [nodecode-ai](https://github.com/nodecode-ai)\
+**Description:** A living agent organism in Lisp.\
+**Topics:** agent-harness, agentic-ai, ai-agent, ai-agents, ai-coding-assistant,
+anthropic, chatgpt, claude, claude-code, codex, coding-agent, common-lisp,
+deepseek, lisp, llm, mcp, nodecode, openai, sbcl, tui\
+**Stars:** 290\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [dns-blocklists](https://github.com/hagezi/dns-blocklists) (29265 🌟)
+
+**Owner:** [hagezi](https://github.com/hagezi)\
+**Description:** DNS-Blocklists: For a better internet - keep the internet
+clean!\
+**Topics:** adblock, adguard, ads, blacklist, blocklist, coins, dns, domains,
+fake, filterlist, hosts, malware, metrics, phishing, pi-hole, privacy, scam,
+telemetry, threat-intelligence-feeds, tracking\
+**Stars:** 29265\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [lume](https://github.com/lumeland/lume) (2286 🌟)
+
+**Owner:** [lumeland](https://github.com/lumeland)\
+**Description:** 🔥🪰 Fast and flexible static site generator\
+**Topics:** eta, jsx, liquid, lume, markdown, nunjucks, postcss, react,
+static-site-generator, svgo, typescript, yaml\
+**Stars:** 2286\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [uptime-kuma](https://github.com/louislam/uptime-kuma) (95014 🌟)
+
+**Owner:** [louislam](https://github.com/louislam)\
+**Description:** A fancy self-hosted monitoring tool\
+**Topics:** docker, monitor, monitoring, responsive, self-hosted, selfhosted,
+single-page-app, socket-io, uptime, uptime-monitoring, webapp, websocket\
+**Stars:** 95014\
+**Last Pushed:** 2026-11-29
+
+---
+
+### [RapidRAW](https://github.com/CyberTimon/RapidRAW) (11301 🌟)
+
+**Owner:** [CyberTimon](https://github.com/CyberTimon)\
+**Description:** A beautiful, non-destructive, and GPU-accelerated RAW image
+editor built with performance in mind.\
+**Topics:** color-grading, editing, image-processing, masks, raw, react, rust,
+tauri\
+**Stars:** 11301\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [mathesar](https://github.com/mathesar-foundation/mathesar) (5188 🌟)
 
 **Owner:** [mathesar-foundation](https://github.com/mathesar-foundation)\
 **Description:** An intuitive spreadsheet-like interface that lets users of all
@@ -448,259 +797,92 @@ control.\
 **Topics:** airtable-alternative, automatic-api, database-access, database-gui,
 database-management, db-admin, django, javascript, postgres, postgresql,
 postgresql-database, python, svelte, sveltejs, typescript\
-**Stars:** 5184\
-**Last Pushed:** 2026-11-22
+**Stars:** 5188\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [ripgrep](https://github.com/BurntSushi/ripgrep) (70126 🌟)
+### [gluetun](https://github.com/passteque/gluetun) (16230 🌟)
 
-**Owner:** [BurntSushi](https://github.com/BurntSushi)\
-**Description:** ripgrep recursively searches directories for a regex pattern
-while respecting your gitignore\
-**Topics:** cli, command-line, command-line-tool, gitignore, grep,
-recursively-search, regex, ripgrep, rust, search\
-**Stars:** 70126\
-**Last Pushed:** 2026-11-22
-
----
-
-### [llama.cpp](https://github.com/ggml-org/llama.cpp) (135960 🌟)
-
-**Owner:** [ggml-org](https://github.com/ggml-org)\
-**Description:** LLM inference in C/C++\
-**Topics:** ggml\
-**Stars:** 135960\
-**Last Pushed:** 2026-11-22
+**Owner:** [passteque](https://github.com/passteque)\
+**Description:** VPN client in a thin Docker container for multiple VPN
+providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a
+few proxy servers built-in.\
+**Topics:** alpine, cyberghost, dns-over-tls, docker, golang, http-proxy,
+mullvad, nordvpn, openvpn, pia, privado, private-internet-access, purevpn,
+shadowsocks, surfshark, vpn-client, vyprvpn, windscribe, wireguard\
+**Stars:** 16230\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [ansatz](https://github.com/replikativ/ansatz) (85 🌟)
+### [filepizza](https://github.com/kern/filepizza) (10296 🌟)
 
-**Owner:** [replikativ](https://github.com/replikativ)\
-**Description:** Dependently typed Clojure DSL with a Lean4 compatible kernel.\
-**Topics:** clojure, lean4, theorem-proving, verification\
-**Stars:** 85\
-**Last Pushed:** 2026-11-22
-
----
-
-### [fff](https://github.com/dmtrKovalenko/fff) (11246 🌟)
-
-**Owner:** [dmtrKovalenko](https://github.com/dmtrKovalenko)\
-**Description:** The fastest and the most accurate file search SDK for AI
-agents, Neovim, Rust, C, Python, Bun and NodeJS\
-**Topics:** bun, fff, filesearch, fzf, grep, lua, neovim, neovim-plugin, nodejs,
-python, rust\
-**Stars:** 11246\
-**Last Pushed:** 2026-11-22
+**Owner:** [kern](https://github.com/kern)\
+**Description:** :pizza: Peer-to-peer file transfers in your browser\
+**Topics:** react, webrtc\
+**Stars:** 10296\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [starship](https://github.com/starship/starship) (60836 🌟)
+### [ph-pdf-layout](https://github.com/phax/ph-pdf-layout) (96 🌟)
 
-**Owner:** [starship](https://github.com/starship)\
-**Description:** ☄🌌️ The minimal, blazing-fast, and infinitely customizable
-prompt for any shell!\
-**Topics:** bash, fish, fish-prompt, fish-theme, oh-my-zsh, powershell, rust,
-shell-prompt, starship, zsh, zsh-prompt, zsh-theme\
-**Stars:** 60836\
-**Last Pushed:** 2026-11-22
-
----
-
-### [reviewdog](https://github.com/reviewdog/reviewdog) (9754 🌟)
-
-**Owner:** [reviewdog](https://github.com/reviewdog)\
-**Description:** 🐶 Automated code review tool integrated with any code analysis
-tools regardless of programming language\
-**Topics:** bitbucket, ci, cli, code-quality, code-review, codereview, github,
-gitlab, go, lint, linter, static-analysis, static-code-analysis\
-**Stars:** 9754\
-**Last Pushed:** 2026-11-22
+**Owner:** [phax](https://github.com/phax)\
+**Description:** Java library for creating fluid page layouts with Apache
+PDFBox. Supporting multi-page tables, different page layouts etc.\
+**Topics:** java, layout-engine, pdf, pdf-generation, pdfbox, rendering\
+**Stars:** 96\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [logseq](https://github.com/logseq/logseq) (45685 🌟)
+### [webmock](https://github.com/bblimke/webmock) (4047 🌟)
 
-**Owner:** [logseq](https://github.com/logseq)\
-**Description:** A privacy-first, open-source platform for knowledge management
-and collaboration. Download link: http://github.com/logseq/logseq/releases.
-roadmap: https://logseq.io/p/NX4mc_ggEV\
-**Topics:** clojure, clojurescript, git, graph, knowledge-base, knowledge-graph,
-local-first, markdown, note-taking, org-mode, pkm\
-**Stars:** 45685\
-**Last Pushed:** 2026-11-22
+**Owner:** [bblimke](https://github.com/bblimke)\
+**Description:** Library for stubbing and setting expectations on HTTP requests
+in Ruby.\
+**Stars:** 4047\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [copilot-cli](https://github.com/github/copilot-cli) (11447 🌟)
+### [zitadel](https://github.com/zitadel/zitadel) (15672 🌟)
 
-**Owner:** [github](https://github.com/github)\
-**Description:** GitHub Copilot CLI brings the power of Copilot coding agent
-directly to your terminal.\
-**Stars:** 11447\
-**Last Pushed:** 2026-11-22
-
----
-
-### [nyxt](https://github.com/atlas-engineer/nyxt) (11072 🌟)
-
-**Owner:** [atlas-engineer](https://github.com/atlas-engineer)\
-**Description:** Nyxt - the hacker's browser.\
-**Topics:** browser, common-lisp, emacs, extensible, hacker, keyboard-driven,
-lisp, power-user, productivity, vim, web-browser\
-**Stars:** 11072\
-**Last Pushed:** 2026-11-22
+**Owner:** [zitadel](https://github.com/zitadel)\
+**Description:** ZITADEL - Identity infrastructure, simplified for you.\
+**Topics:** 2fa, authentication, authorization, fido2, fips-140-3, identity,
+login, mfa, multitenancy, oauth2, oidc, openid-connect, passkeys, saml, scim,
+sso, user\
+**Stars:** 15672\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [pgvector](https://github.com/pgvector/pgvector) (23770 🌟)
+### [ws](https://github.com/websockets/ws) (22838 🌟)
 
-**Owner:** [pgvector](https://github.com/pgvector)\
-**Description:** Open-source vector similarity search for Postgres\
-**Topics:** approximate-nearest-neighbor-search, nearest-neighbor-search\
-**Stars:** 23770\
-**Last Pushed:** 2026-11-22
-
----
-
-### [ponytail](https://github.com/DietrichGebert/ponytail) (196464 🌟)
-
-**Owner:** [DietrichGebert](https://github.com/DietrichGebert)\
-**Description:** Makes your AI agent think like the laziest senior dev in the
-room. The best code is the code you never wrote.\
-**Topics:** agent-skills, ai-agents, claude, claude-code, claude-code-plugin,
-cursor-rules, developer-tools, llm, prompt-engineering, yagni\
-**Stars:** 196464\
-**Last Pushed:** 2026-11-22
+**Owner:** [websockets](https://github.com/websockets)\
+**Description:** Simple to use, blazing fast and thoroughly tested WebSocket
+client and server for Node.js\
+**Topics:** javascript, node, nodejs, real-time, rfc-6455, websocket,
+websocket-client, websocket-compression, websocket-server\
+**Stars:** 22838\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [diagram-design](https://github.com/cathrynlavery/diagram-design) (69888 🌟)
+### [ha-addon](https://github.com/timeframe/ha-addon) (887 🌟)
 
-**Owner:** [cathrynlavery](https://github.com/cathrynlavery)\
-**Description:** Editorial diagram design for Claude Code, Codex, GitHub
-Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained
-HTML + SVG. No shadows. No Mermaid slop.\
-**Topics:** agent-skills, claude-code, codex, data-visualization, diagrams,
-drawio, mermaid, svg\
-**Stars:** 69888\
-**Last Pushed:** 2026-11-22
+**Owner:** [timeframe](https://github.com/timeframe)\
+**Description:** An e-paper calendar, weather, and smart home family dashboard
+for Home Assistant\
+**Topics:** epaper, epaper-displays, visionect\
+**Stars:** 887\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [marko](https://github.com/marko-js/marko) (14477 🌟)
-
-**Owner:** [marko-js](https://github.com/marko-js)\
-**Description:** A declarative, HTML-based language that makes building web apps
-fun\
-**Topics:** client-side-rendering, dom, frontend, isomorphic, javascript,
-nodejs, server-side-rendering, ui-components, vdom\
-**Stars:** 14477\
-**Last Pushed:** 2026-11-22
-
----
-
-### [coreutils](https://github.com/uutils/coreutils) (24417 🌟)
-
-**Owner:** [uutils](https://github.com/uutils)\
-**Description:** Cross-platform Rust rewrite of the GNU coreutils\
-**Topics:** busybox, command-line-tool, coreutils, cross-platform,
-gnu-coreutils, rust\
-**Stars:** 24417\
-**Last Pushed:** 2026-11-22
-
----
-
-### [docling](https://github.com/docling-project/docling) (70857 🌟)
-
-**Owner:** [docling-project](https://github.com/docling-project)\
-**Description:** Get your documents ready for gen AI\
-**Topics:** ai, convert, document-parser, document-parsing, documents, docx,
-html, markdown, pdf, pdf-converter, pdf-to-json, pdf-to-text, pptx, tables,
-xlsx\
-**Stars:** 70857\
-**Last Pushed:** 2026-11-22
-
----
-
-### [oj](https://github.com/ohler55/oj) (3228 🌟)
-
-**Owner:** [ohler55](https://github.com/ohler55)\
-**Description:** Optimized JSON\
-**Topics:** c, json, json-parser, marshaller, oj-gem, rails, ruby,
-ruby-json-parser\
-**Stars:** 3228\
-**Last Pushed:** 2026-11-22
-
----
-
-### [cheshire](https://github.com/dakrone/cheshire) (1563 🌟)
-
-**Owner:** [dakrone](https://github.com/dakrone)\
-**Description:** Clojure JSON and JSON SMILE (binary json format)
-encoding/decoding\
-**Stars:** 1563\
-**Last Pushed:** 2026-11-22
-
----
-
-### [tilemaker](https://github.com/systemed/tilemaker) (1919 🌟)
-
-**Owner:** [systemed](https://github.com/systemed)\
-**Description:** Make OpenStreetMap vector tiles without the stack\
-**Topics:** openstreetmap, vector-tiles\
-**Stars:** 1919\
-**Last Pushed:** 2026-11-22
-
----
-
-### [dns-blocklists](https://github.com/hagezi/dns-blocklists) (29040 🌟)
-
-**Owner:** [hagezi](https://github.com/hagezi)\
-**Description:** DNS-Blocklists: For a better internet - keep the internet
-clean!\
-**Topics:** adblock, adguard, ads, blacklist, blocklist, coins, dns, domains,
-fake, filterlist, hosts, malware, metrics, phishing, pi-hole, privacy, scam,
-telemetry, threat-intelligence-feeds, tracking\
-**Stars:** 29040\
-**Last Pushed:** 2026-11-22
-
----
-
-### [uptime-kuma](https://github.com/louislam/uptime-kuma) (94752 🌟)
-
-**Owner:** [louislam](https://github.com/louislam)\
-**Description:** A fancy self-hosted monitoring tool\
-**Topics:** docker, monitor, monitoring, responsive, self-hosted, selfhosted,
-single-page-app, socket-io, uptime, uptime-monitoring, webapp, websocket\
-**Stars:** 94752\
-**Last Pushed:** 2026-11-22
-
----
-
-### [httparty](https://github.com/jnunemaker/httparty) (5901 🌟)
-
-**Owner:** [jnunemaker](https://github.com/jnunemaker)\
-**Description:** :tada: Makes http fun again!\
-**Topics:** http, httparty, ruby\
-**Stars:** 5901\
-**Last Pushed:** 2026-11-21
-
----
-
-### [free-programming-books](https://github.com/EbookFoundation/free-programming-books) (402046 🌟)
-
-**Owner:** [EbookFoundation](https://github.com/EbookFoundation)\
-**Description:** :books: Freely available programming books\
-**Topics:** books, education, hacktoberfest, list, resource\
-**Stars:** 402046\
-**Last Pushed:** 2026-11-21
-
----
-
-### [organicmaps](https://github.com/organicmaps/organicmaps) (16069 🌟)
+### [organicmaps](https://github.com/organicmaps/organicmaps) (16185 🌟)
 
 **Owner:** [organicmaps](https://github.com/organicmaps)\
 **Description:** 🍃 Organic Maps is a free Android & iOS offline maps app for
@@ -711,35 +893,101 @@ development!\
 **Topics:** android, app, cpp, cyclists, hacktoberfest, hikers, ios, java, maps,
 mobile, mobile-app, navigation, objective-c, offline, offline-maps,
 openstreetmap, privacy, routing, tourists, travelers\
-**Stars:** 16069\
-**Last Pushed:** 2026-11-21
+**Stars:** 16185\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [sq](https://github.com/neilotoole/sq) (2574 🌟)
+### [ferrum](https://github.com/rubycdp/ferrum) (2071 🌟)
 
-**Owner:** [neilotoole](https://github.com/neilotoole)\
-**Description:** sq data wrangler\
-**Topics:** azure-sql-edge, csv, data-wrangler, database, excel, go, golang,
-json, jsona, jsonl, markdown, mysql, postgres, sql, sqlserver, tsv, xlsx, xml\
-**Stars:** 2574\
-**Last Pushed:** 2026-11-21
-
----
-
-### [Backlog.md](https://github.com/MrLesk/Backlog.md) (7465 🌟)
-
-**Owner:** [MrLesk](https://github.com/MrLesk)\
-**Description:** Backlog.md - A tool for managing project collaboration between
-humans and AI Agents in a git ecosystem\
-**Topics:** agent, agentic-ai, management, markdown, project, task-manager,
-tasks\
-**Stars:** 7465\
-**Last Pushed:** 2026-11-21
+**Owner:** [rubycdp](https://github.com/rubycdp)\
+**Description:** Headless Chrome Ruby API\
+**Topics:** automation, chrome, chromium, developer-tools, headless,
+headless-chrome, web\
+**Stars:** 2071\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [raspap-webgui](https://github.com/RaspAP/raspap-webgui) (5234 🌟)
+### [chartkick](https://github.com/ankane/chartkick) (6525 🌟)
+
+**Owner:** [ankane](https://github.com/ankane)\
+**Description:** Create beautiful JavaScript charts with one line of Ruby\
+**Topics:** chartjs, charts, google-charts, highcharts, visualization\
+**Stars:** 6525\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [dawarich](https://github.com/Freika/dawarich) (11046 🌟)
+
+**Owner:** [Freika](https://github.com/Freika)\
+**Description:** Your favorite self-hostable alternative to Google Timeline
+(Google Location History)\
+**Topics:** google-maps, gpslogger, hacktoberfest, homelab, maps, memory,
+owntracks, self-hosted, timeline\
+**Stars:** 11046\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (24266 🌟)
+
+**Owner:** [MagicMirrorOrg](https://github.com/MagicMirrorOrg)\
+**Description:** MagicMirror² is an open source modular smart mirror platform.
+With a growing list of installable modules, the MagicMirror² allows you to
+convert your hallway or bathroom mirror into your personal assistant.\
+**Topics:** domotics, javascript, magicmirror, mirror, raspberry-pi, smarthome\
+**Stars:** 24266\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [penpot](https://github.com/penpot/penpot) (62873 🌟)
+
+**Owner:** [penpot](https://github.com/penpot)\
+**Description:** Penpot: The open-source design platform for Product teams that
+need scalable collaboration.\
+**Topics:** clojure, clojurescript, design, prototyping, ui, ux-design,
+ux-experience\
+**Stars:** 62873\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) (12201 🌟)
+
+**Owner:** [maplibre](https://github.com/maplibre)\
+**Description:** MapLibre GL JS - Interactive vector tile maps in the browser\
+**Topics:** hacktoberfest, maplibre, maplibre-gl, maplibre-gl-js, typescript,
+webgl2\
+**Stars:** 12201\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [oj](https://github.com/ohler55/oj) (3227 🌟)
+
+**Owner:** [ohler55](https://github.com/ohler55)\
+**Description:** Optimized JSON\
+**Topics:** c, json, json-parser, marshaller, oj-gem, rails, ruby,
+ruby-json-parser\
+**Stars:** 3227\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [restic](https://github.com/restic/restic) (37540 🌟)
+
+**Owner:** [restic](https://github.com/restic)\
+**Description:** Fast, secure, efficient backup program\
+**Topics:** backup, dedupe, deduplication, go, restic, secure-by-default\
+**Stars:** 37540\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [raspap-webgui](https://github.com/RaspAP/raspap-webgui) (5236 🌟)
 
 **Owner:** [RaspAP](https://github.com/RaspAP)\
 **Description:** The easiest, full-featured wireless router setup for
@@ -747,91 +995,766 @@ Debian-based devices. Period.\
 **Topics:** armbian, debian, dnsmasq, hostapd, iot, kali-linux, lighttpd,
 networking, orangepi, raspap, raspberry-pi, raspberrypi, router, rpi, wi-fi,
 wifi, wireless\
-**Stars:** 5234\
-**Last Pushed:** 2026-11-21
+**Stars:** 5236\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [public-apis](https://github.com/marcelscruz/public-apis) (9760 🌟)
+### [janet](https://github.com/janet-lang/janet) (4496 🌟)
 
-**Owner:** [marcelscruz](https://github.com/marcelscruz)\
-**Description:** A collaborative list of public APIs for developers\
-**Topics:** apis, awesome, awesome-list, hacktoberfest, lists, open-source,
-public-api, public-apis, resources\
-**Stars:** 9760\
-**Last Pushed:** 2026-11-21
-
----
-
-### [RapidRAW](https://github.com/CyberTimon/RapidRAW) (11226 🌟)
-
-**Owner:** [CyberTimon](https://github.com/CyberTimon)\
-**Description:** A beautiful, non-destructive, and GPU-accelerated RAW image
-editor built with performance in mind.\
-**Topics:** color-grading, editing, image-processing, masks, raw, react, rust,
-tauri\
-**Stars:** 11226\
-**Last Pushed:** 2026-11-21
+**Owner:** [janet-lang](https://github.com/janet-lang)\
+**Description:** A dynamic language and bytecode vm\
+**Topics:** c, functional-language, imperative-language, interpreter, language,
+lisp, macros, repl, vm\
+**Stars:** 4496\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [webmock](https://github.com/bblimke/webmock) (4047 🌟)
+### [immer](https://github.com/immerjs/immer) (29006 🌟)
 
-**Owner:** [bblimke](https://github.com/bblimke)\
-**Description:** Library for stubbing and setting expectations on HTTP requests
-in Ruby.\
-**Stars:** 4047\
-**Last Pushed:** 2026-11-21
-
----
-
-### [open-webui](https://github.com/open-webui/open-webui) (159234 🌟)
-
-**Owner:** [open-webui](https://github.com/open-webui)\
-**Description:** User-friendly AI Interface (Supports Ollama, OpenAI API, ...)\
-**Topics:** ai, llm, llm-ui, llm-webui, llms, mcp, ollama, ollama-webui,
-open-webui, openai, openapi, rag, self-hosted, ui, webui\
-**Stars:** 159234\
-**Last Pushed:** 2026-11-21
+**Owner:** [immerjs](https://github.com/immerjs)\
+**Description:** Create the next immutable state by mutating the current one\
+**Topics:** immutable, immutables, reducer, redux, state-tree\
+**Stars:** 29006\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [rauthy](https://github.com/sebadob/rauthy) (1467 🌟)
+### [delta](https://github.com/dandavison/delta) (32911 🌟)
+
+**Owner:** [dandavison](https://github.com/dandavison)\
+**Description:** A syntax-highlighting interface for git, diff, blame, and
+grep/ripgrep\
+**Topics:** color-themes, delta, diff, git, git-delta, pager, rust,
+syntax-highlighter, tui\
+**Stars:** 32911\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [rubocop](https://github.com/rubocop/rubocop) (12925 🌟)
+
+**Owner:** [rubocop](https://github.com/rubocop)\
+**Description:** A Ruby static code analyzer and formatter, based on the
+community Ruby style guide.\
+**Topics:** code-formatter, hacktoberfest, linter, rubocop, ruby,
+static-code-analysis\
+**Stars:** 12925\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [PasswordPusher](https://github.com/pglombardo/PasswordPusher) (3261 🌟)
+
+**Owner:** [pglombardo](https://github.com/pglombardo)\
+**Description:** 🔐 Securely share sensitive information with automatic
+expiration & deletion after a set number of views or duration. Track who, what
+and when with full audit logs.\
+**Topics:** communicate-passwords, docker-container, encryption, file-sharing,
+hacktoberfest, information-technology, msp, netsec, netsec-tools, password,
+password-expiration, password-pusher, password-safety, ruby, secret, security,
+security-tools, self-hosted, upload-file\
+**Stars:** 3261\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [terminusdb](https://github.com/terminusdb/terminusdb) (3498 🌟)
+
+**Owner:** [terminusdb](https://github.com/terminusdb)\
+**Description:** TerminusDB is a Knowledge Graph Database with Version Control.
+Time-travel, reason, collaborate, branch, merge, diff, and query your data with
+Datalog.\
+**Topics:** acid, collaboration, database, datalog, document-database,
+git-for-data, git-for-databases, graph-database, headless, headless-cms,
+immutable, json-ld, knowledge-graph-database, knowledge-graphs, linked-data,
+nosql, open-source, revision-control, terminusdb, version-control\
+**Stars:** 3498\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [llama-swap](https://github.com/mostlygeek/llama-swap) (6349 🌟)
+
+**Owner:** [mostlygeek](https://github.com/mostlygeek)\
+**Description:** Reliable model swapping for any local AI server. Chosen by
+thousands of users. Batteries included. If we don't have it, you probably don't
+need it.\
+**Topics:** ai, golang, llama, llm, localllama, localllm\
+**Stars:** 6349\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [datahike](https://github.com/replikativ/datahike) (1890 🌟)
+
+**Owner:** [replikativ](https://github.com/replikativ)\
+**Description:** Versioned, fast, distributed Datalog engine for everyone.\
+**Topics:** clojure, database, datahike, datalog, open-source\
+**Stars:** 1890\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [hyper](https://github.com/dynamic-alpha/hyper) (157 🌟)
+
+**Owner:** [dynamic-alpha](https://github.com/dynamic-alpha)\
+**Description:** Reactive server-rendered web framework for Clojure\
+**Stars:** 157\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [lazygit](https://github.com/jesseduffield/lazygit) (84158 🌟)
+
+**Owner:** [jesseduffield](https://github.com/jesseduffield)\
+**Description:** simple terminal UI for git commands\
+**Topics:** cli, git, terminal\
+**Stars:** 84158\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [rayfish](https://github.com/rayfish/rayfish) (817 🌟)
+
+**Owner:** [rayfish](https://github.com/rayfish)\
+**Description:** Peer-to-peer mesh VPN over iroh. Connect computers, phones, and
+servers without an account or control server.\
+**Topics:** cross-platform, ipv6, iroh, mesh-network, peer-to-peer, quic, rust,
+trustless, vpn\
+**Stars:** 817\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [OpenSign](https://github.com/OpenSignLabs/OpenSign) (7363 🌟)
+
+**Owner:** [OpenSignLabs](https://github.com/OpenSignLabs)\
+**Description:** 🔥 The free & Open Source DocuSign alternative\
+**Topics:** digital-signature, document-signing, docusign-alternative,
+docusign-free, e-signature, electronic-signature, electronic-signatures, esign,
+esignature, hacktoberfest, javascript, legaltech, mongodb, nodejs, open-source,
+pdf-sign, pdf-signature, reactjs, self-hosted, sign-pdf-files\
+**Stars:** 7363\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [prek](https://github.com/j178/prek) (8872 🌟)
+
+**Owner:** [j178](https://github.com/j178)\
+**Description:** ⚡ A fast Git hook manager written in Rust, designed as a
+drop-in alternative to pre-commit, reimagined.\
+**Topics:** git, git-hooks, pre-commit\
+**Stars:** 8872\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [http-nu](https://github.com/cablehead/http-nu) (170 🌟)
+
+**Owner:** [cablehead](https://github.com/cablehead)\
+**Description:** The surprisingly performant, Nushell-scriptable,
+cross.stream-powered, Datastar-ready HTTP server that fits in your back pocket.
+🐘💫🚀💜\
+**Topics:** cli, cqrs, cross-stream, datastar, event-streaming, http-server,
+http2-server, hypermedia, nushell, real-time, rust, scripting, sdk,
+server-sent-events, stream-driven-development\
+**Stars:** 170\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [netbird](https://github.com/netbirdio/netbird) (31365 🌟)
+
+**Owner:** [netbirdio](https://github.com/netbirdio)\
+**Description:** NetBird securely connects people, machines and AI agents across
+any network with one identity-based Zero Trust platform. Powered by peer-to-peer
+WireGuard®\
+**Topics:** golang, mesh, mesh-networks, nat-traversal, netbird, vpn, wireguard,
+wireguard-vpn, wiretrustee, zero-trust-network-access\
+**Stars:** 31365\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [neorepl](https://github.com/nrepl/neorepl) (22 🌟)
+
+**Owner:** [nrepl](https://github.com/nrepl)\
+**Description:** A terminal REPL for Clojure (and friends) built on nREPL\
+**Stars:** 22\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [k9s](https://github.com/derailed/k9s) (35106 🌟)
+
+**Owner:** [derailed](https://github.com/derailed)\
+**Description:** 🐶 Kubernetes CLI To Manage Your Clusters In Style!\
+**Topics:** go, golang, k8s, k8s-cluster, k9s, kubernetes, kubernetes-cli,
+kubernetes-clusters\
+**Stars:** 35106\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [JoltPhysics](https://github.com/jrouwe/JoltPhysics) (12536 🌟)
+
+**Owner:** [jrouwe](https://github.com/jrouwe)\
+**Description:** A multi core friendly rigid body physics and collision
+detection library. Written in C++. Suitable for games and VR applications. Used
+by Horizon Forbidden West and Death Stranding 2.\
+**Topics:** c-plus-plus, cpp, game-development, game-engine, physics,
+physics-engine, physics-simulation, simulation, vr\
+**Stars:** 12536\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [pi-hole](https://github.com/pi-hole/pi-hole) (62273 🌟)
+
+**Owner:** [pi-hole](https://github.com/pi-hole)\
+**Description:** A black hole for Internet advertisements\
+**Topics:** ad-blocker, blocker, cloud, dashboard, dhcp, dhcp-server,
+dns-server, dnsmasq, pi-hole, raspberry-pi, shell\
+**Stars:** 62273\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [react-pdf](https://github.com/diegomura/react-pdf) (16866 🌟)
+
+**Owner:** [diegomura](https://github.com/diegomura)\
+**Description:** 📄 Create PDF files using React\
+**Topics:** flexbox, pdf, react, renderer\
+**Stars:** 16866\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [awesome-osint](https://github.com/jivoi/awesome-osint) (31432 🌟)
+
+**Owner:** [jivoi](https://github.com/jivoi)\
+**Description:** :scream: A curated list of amazingly awesome OSINT\
+**Topics:** awesome-list, osint, website\
+**Stars:** 31432\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [docling](https://github.com/docling-project/docling) (71182 🌟)
+
+**Owner:** [docling-project](https://github.com/docling-project)\
+**Description:** Get your documents ready for gen AI\
+**Topics:** ai, convert, document-parser, document-parsing, documents, docx,
+html, markdown, pdf, pdf-converter, pdf-to-json, pdf-to-text, pptx, tables,
+xlsx\
+**Stars:** 71182\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [plumcp](https://github.com/plumce/plumcp) (57 🌟)
+
+**Owner:** [plumce](https://github.com/plumce)\
+**Description:** Clojure/ClojureScript library for making MCP server and client\
+**Topics:** clojure, clojurescript, context-engineering, mcp-sdk\
+**Stars:** 57\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [silverbullet](https://github.com/silverbulletmd/silverbullet) (6665 🌟)
+
+**Owner:** [silverbulletmd](https://github.com/silverbulletmd)\
+**Description:** The malleable knowledge base for you and your team. Powered by
+Markdown and Lua.\
+**Topics:** end-user-programming, knowledge-management, lua, markdown,
+note-taking, personal-knowledge-management\
+**Stars:** 6665\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [changedetection.io](https://github.com/dgtlmoon/changedetection.io) (36119 🌟)
+
+**Owner:** [dgtlmoon](https://github.com/dgtlmoon)\
+**Description:** Best and simplest tool for website change detection, web page
+monitoring, and website change alerts. Perfect for tracking content changes,
+price drops, restock alerts, and website defacement monitoring— MCP included!
+all for free or enjoy our SaaS plan!\
+**Topics:** back-in-stock, change-alert, change-detection, change-monitoring,
+monitoring, notifications, restock-monitor, rss, self-hosted, url-monitor,
+web-scraping, website-change-detection, website-change-detector,
+website-change-monitor, website-change-notification, website-change-tracker,
+website-defacement-monitoring, website-monitor, website-monitoring,
+website-watcher\
+**Stars:** 36119\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [etcd](https://github.com/etcd-io/etcd) (52671 🌟)
+
+**Owner:** [etcd-io](https://github.com/etcd-io)\
+**Description:** Distributed reliable key-value store for the most critical data
+of a distributed system\
+**Topics:** cncf, consensus, database, distributed-database,
+distributed-systems, etcd, go, key-value, kubernetes, raft\
+**Stars:** 52671\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (341477 🌟)
+
+**Owner:** [awesome-selfhosted](https://github.com/awesome-selfhosted)\
+**Description:** A list of Free Software network services and web applications
+which can be hosted on your own servers\
+**Topics:** awesome, awesome-list, cloud, free-software, hosting, privacy,
+self-hosted, selfhosted\
+**Stars:** 341477\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [litestream](https://github.com/benbjohnson/litestream) (14725 🌟)
+
+**Owner:** [benbjohnson](https://github.com/benbjohnson)\
+**Description:** Streaming replication for SQLite.\
+**Topics:** replication, s3, sqlite\
+**Stars:** 14725\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [dnd](https://github.com/hello-pangea/dnd) (4055 🌟)
+
+**Owner:** [hello-pangea](https://github.com/hello-pangea)\
+**Description:** 💅 Beautiful and accessible drag and drop for lists with React.
+⭐️ Star to support our work!\
+**Topics:** dnd, drag, drag-and-drop, forked, react, react-beautiful-dnd,
+react-component, react-drag-and-drop, react-draggable, react-sortable,
+reordering, sortable, typescript\
+**Stars:** 4055\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [clojurific](https://github.com/WhimsicalCode/clojurific) (47 🌟)
+
+**Owner:** [WhimsicalCode](https://github.com/WhimsicalCode)\
+**Description:** Clojure to JS compiler\
+**Stars:** 47\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [himalaya](https://github.com/pimalaya/himalaya) (7738 🌟)
+
+**Owner:** [pimalaya](https://github.com/pimalaya)\
+**Description:** CLI to manage emails\
+**Topics:** cli, client, email, gpg, himalaya, imap, notmuch, pgp, pimalaya,
+rust, sendmail, smtp, terminal\
+**Stars:** 7738\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [rauthy](https://github.com/sebadob/rauthy) (1489 🌟)
 
 **Owner:** [sebadob](https://github.com/sebadob)\
 **Description:** Single Sign-On Identity & Access Management via OpenID Connect,
 OAuth 2, PAM\
 **Topics:** authentication, fido2, jwt, keycloak, mfa, oidc, oidc-provider,
 openid-connect, pam, passkey, rust, scim, server, single-sign-on, sso, webauthn\
-**Stars:** 1467\
-**Last Pushed:** 2026-11-21
+**Stars:** 1489\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [yt-dlp](https://github.com/yt-dlp/yt-dlp) (209726 🌟)
+### [toolbox](https://github.com/containers/toolbox) (3550 🌟)
 
-**Owner:** [yt-dlp](https://github.com/yt-dlp)\
-**Description:** A feature-rich command-line audio/video downloader\
-**Topics:** cli, downloader, python, sponsorblock, youtube-dl,
-youtube-downloader, yt-dlp\
-**Stars:** 209726\
-**Last Pushed:** 2026-11-21
-
----
-
-### [rqlite](https://github.com/rqlite/rqlite) (17964 🌟)
-
-**Owner:** [rqlite](https://github.com/rqlite)\
-**Description:** The lightweight, fault-tolerant database built on SQLite.
-Designed to keep your data highly available with minimal effort.\
-**Topics:** consensus, database, distributed-database, distributed-systems,
-fault-tolerance, go, high-availability, raft, relational-database, sql, sqlite\
-**Stars:** 17964\
-**Last Pushed:** 2026-11-21
+**Owner:** [containers](https://github.com/containers)\
+**Description:** Tool for interactive command line environments on Linux\
+**Topics:** containers, linux\
+**Stars:** 3550\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [nx](https://github.com/nrwl/nx) (29485 🌟)
+### [drawdb](https://github.com/drawdb-io/drawdb) (40458 🌟)
+
+**Owner:** [drawdb-io](https://github.com/drawdb-io)\
+**Description:** Free, simple, and intuitive online database diagram editor and
+SQL generator.\
+**Topics:** database, database-design, database-diagram, database-schema, dbml,
+diagram-editor, editor, er-diagram, erd, erdiagram, indexeddb, mariadb, mcp,
+oracle-database, oracle-db, postgresql, schema-design, sql, sql-server, sqlite\
+**Stars:** 40458\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [novu](https://github.com/novuhq/novu) (40438 🌟)
+
+**Owner:** [novuhq](https://github.com/novuhq)\
+**Description:** The open-source communication infrastructure for agents and
+products\
+**Topics:** agents, communication, email, inbox, infrastructure, nodejs,
+notification-center, notifications, novu, push-notifications, react, reactjs,
+sms, transactional, typescript\
+**Stars:** 40438\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [btop](https://github.com/aristocratos/btop) (35570 🌟)
+
+**Owner:** [aristocratos](https://github.com/aristocratos)\
+**Description:** A monitor of resources\
+**Stars:** 35570\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [postgrest](https://github.com/PostgREST/postgrest) (27769 🌟)
+
+**Owner:** [PostgREST](https://github.com/PostgREST)\
+**Description:** REST API for any Postgres database\
+**Topics:** api, automatic-api, database, haskell, http, pg, pgsql, postgres,
+postgresql, postgrest, rest, server, sql\
+**Stars:** 27769\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [google-maps-scraper](https://github.com/gosom/google-maps-scraper) (8473 🌟)
+
+**Owner:** [gosom](https://github.com/gosom)\
+**Description:** Open-source Google Maps scraper for business listings. Export
+phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally
+with the CLI, web UI, or REST API, or connect your AI agent through the built-in
+MCP server.\
+**Topics:** agent-skills, claude-skills, codex-skills, distributed-scraper,
+distributed-scraping, golang, google-maps, google-maps-scraping, web-scraper,
+web-scraping\
+**Stars:** 8473\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [reitit](https://github.com/metosin/reitit) (1593 🌟)
+
+**Owner:** [metosin](https://github.com/metosin)\
+**Description:** A fast data-driven routing library for Clojure/Script\
+**Topics:** clojure, clojurescript, data-driven, frontend, interceptors,
+metosin-active, middleware, pedestal, ring, routing, swagger\
+**Stars:** 1593\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [DOMPurify](https://github.com/cure53/DOMPurify) (17558 🌟)
+
+**Owner:** [cure53](https://github.com/cure53)\
+**Description:** DOMPurify - a DOM-only, super-fast, uber-tolerant XSS sanitizer
+for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a
+lot of configurability and hooks. Demo:\
+**Topics:** cross-site-scripting, dom, dompurify, html, javascript, mathml,
+prevent-xss-attacks, sanitizer, security, svg, xss\
+**Stars:** 17558\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [lago](https://github.com/getlago/lago) (10933 🌟)
+
+**Owner:** [getlago](https://github.com/getlago)\
+**Description:** Open Source Metering and Usage Based Billing API ⭐️ Consumption
+tracking, Subscription management, Pricing iterations, Payment orchestration &
+Revenue analytics\
+**Topics:** analytics, billing, clickhouse, events, fintech, go, ingestion,
+invoices, metering, open-source, payments, pricing, pricing-data-science, react,
+ruby, self-hosted, subscriptions, usage-based-billing\
+**Stars:** 10933\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [simpleviz](https://github.com/sstoehrm/simpleviz) (14 🌟)
+
+**Owner:** [sstoehrm](https://github.com/sstoehrm)\
+**Description:** Diagrams, docs and slides from plain markdown and EDN files\
+**Stars:** 14\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [view_component](https://github.com/ViewComponent/view_component) (3569 🌟)
+
+**Owner:** [ViewComponent](https://github.com/ViewComponent)\
+**Description:** A framework for building reusable, testable & encapsulated view
+components in Ruby on Rails.\
+**Stars:** 3569\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [linguist](https://github.com/github-linguist/linguist) (13810 🌟)
+
+**Owner:** [github-linguist](https://github.com/github-linguist)\
+**Description:** Language Savant. If your repository's language is being
+reported incorrectly, send us a pull request!\
+**Topics:** language-grammars, language-statistics, linguistic,
+syntax-highlighting\
+**Stars:** 13810\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [dockerfiles](https://github.com/vimagick/dockerfiles) (3204 🌟)
+
+**Owner:** [vimagick](https://github.com/vimagick)\
+**Description:** :whale: A curated list of delicious docker recipes 🇺🇦🇮🇱 (Let's
+Fight Against Dictatorship)\
+**Topics:** docker, docker-compose, dockerfile, self-hosted\
+**Stars:** 3204\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [uppy](https://github.com/transloadit/uppy) (31094 🌟)
+
+**Owner:** [transloadit](https://github.com/transloadit)\
+**Description:** The next open source file uploader for web browsers :dog:\
+**Topics:** dropbox, encoding, file-uploader, file-uploads, files, instagram,
+javascript, mit, modular, open-source, pick-files, resumable, transloadit, tus,
+uploader, uppy, webbrowser\
+**Stars:** 31094\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [tagify](https://github.com/yairEO/tagify) (3889 🌟)
+
+**Owner:** [yairEO](https://github.com/yairEO)\
+**Description:** 🔖 lightweight, efficient Tags input component in Vanilla JS /
+React / Angular / Vue\
+**Topics:** angular-component, html, input, javascript, react, react-component,
+reactjs, tagging, tagify, tags\
+**Stars:** 3889\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [bat](https://github.com/sharkdp/bat) (61591 🌟)
+
+**Owner:** [sharkdp](https://github.com/sharkdp)\
+**Description:** A cat(1) clone with wings.\
+**Topics:** cli, command-line, git, hacktoberfest, rust, syntax-highlighting,
+terminal, tool\
+**Stars:** 61591\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [formbricks](https://github.com/formbricks/formbricks) (13317 🌟)
+
+**Owner:** [formbricks](https://github.com/formbricks)\
+**Description:** The Open Source Qualtrics Alternative\
+**Topics:** experience-management, form, forms, nextjs, open-source, react,
+reactjs, survey, survey-analysis, survey-data, survey-form, surveys,
+tailwindcss, turborepo, typeform, typescript, xm\
+**Stars:** 13317\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [sqldef](https://github.com/sqldef/sqldef) (3195 🌟)
+
+**Owner:** [sqldef](https://github.com/sqldef)\
+**Description:** Idempotent schema management for MySQL, PostgreSQL, SQLite, and
+SQL Server\
+**Topics:** database-migrations, declarative-migrations, mariadb, mssql, mysql,
+postgresql, schema-changes, sqldef, sqlite3\
+**Stars:** 3195\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [pgdog](https://github.com/pgdogdev/pgdog) (5667 🌟)
+
+**Owner:** [pgdogdev](https://github.com/pgdogdev)\
+**Description:** PostgreSQL connection pooler, load balancer and database
+sharder.\
+**Topics:** load-balancer, pooler, postgresql, rust, sharding\
+**Stars:** 5667\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [prql](https://github.com/PRQL/prql) (10951 🌟)
+
+**Owner:** [PRQL](https://github.com/PRQL)\
+**Description:** PRQL is a modern language for transforming data — a simple,
+powerful, pipelined SQL replacement\
+**Topics:** data, pipeline, sql\
+**Stars:** 10951\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [signoz](https://github.com/SigNoz/signoz) (32751 🌟)
+
+**Owner:** [SigNoz](https://github.com/SigNoz)\
+**Description:** SigNoz is an open-source, OpenTelemetry-native observability
+platform for your team and their AI agents. Get logs, metrics, and traces in one
+tool with features like APM, distributed tracing, log management, infra
+monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz
+Cloud) it helps you build more resilient apps.\
+**Topics:** apm, application-monitoring, distributed-tracing, go,
+good-first-issue, jaeger, log, logs, metrics, monitoring, nextjs, observability,
+open-source, opentelemetry, prometheus, react, reactjs, self-hosted, tracing,
+typescript\
+**Stars:** 32751\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [trix](https://github.com/basecamp/trix) (20016 🌟)
+
+**Owner:** [basecamp](https://github.com/basecamp)\
+**Description:** A rich text editor for everyday writing\
+**Topics:** custom-elements, editor, javascript, rich-text-editor, text-editor,
+wysiwyg, wysiwyg-editor\
+**Stars:** 20016\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [fd](https://github.com/sharkdp/fd) (45270 🌟)
+
+**Owner:** [sharkdp](https://github.com/sharkdp)\
+**Description:** A simple, fast and user-friendly alternative to 'find'\
+**Topics:** cli, command-line, filesystem, hacktoberfest, regex, rust, search,
+terminal, tool\
+**Stars:** 45270\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [preact](https://github.com/preactjs/preact) (39030 🌟)
+
+**Owner:** [preactjs](https://github.com/preactjs)\
+**Description:** ⚛️ Fast 3kB React alternative with the same modern API.
+Components & Virtual DOM.\
+**Topics:** components, dom, jsx, preact, react, vdom, virtual-dom\
+**Stars:** 39030\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [atuin](https://github.com/atuinsh/atuin) (32695 🌟)
+
+**Owner:** [atuinsh](https://github.com/atuinsh)\
+**Description:** ✨ Making your shell magical\
+**Topics:** bash, fish, history, rust, shell, zsh\
+**Stars:** 32695\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [portless](https://github.com/vercel-labs/portless) (12978 🌟)
+
+**Owner:** [vercel-labs](https://github.com/vercel-labs)\
+**Description:** Replace port numbers with stable, named local URLs. For humans
+and agents.\
+**Stars:** 12978\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [sniffnet](https://github.com/GyulyVGC/sniffnet) (43380 🌟)
+
+**Owner:** [GyulyVGC](https://github.com/GyulyVGC)\
+**Description:** Comfortably monitor your network traffic 🕵️‍♂️\
+**Topics:** app, application, cybersecurity, gui, iced, ip-geolocation, ipfix,
+linux, macos, network, network-monitoring, networking, packet-capture,
+packet-sniffer, pcap, rust, security, tool, utility, windows\
+**Stars:** 43380\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [gojq](https://github.com/itchyny/gojq) (3822 🌟)
+
+**Owner:** [itchyny](https://github.com/itchyny)\
+**Description:** Pure Go implementation of jq\
+**Topics:** cli-tool, cli-utility, go, golang, json\
+**Stars:** 3822\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [pragmatic-drag-and-drop](https://github.com/atlassian/pragmatic-drag-and-drop) (12803 🌟)
+
+**Owner:** [atlassian](https://github.com/atlassian)\
+**Description:** Fast drag and drop for any experience on any tech stack\
+**Topics:** dnd, drag-and-drop, dropzone, sortable\
+**Stars:** 12803\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [hosts](https://github.com/StevenBlack/hosts) (31530 🌟)
+
+**Owner:** [StevenBlack](https://github.com/StevenBlack)\
+**Description:** 🔒 Consolidating and extending hosts files from several
+well-curated sources. Optionally pick extensions for porn, social media, and
+other categories.\
+**Topics:** ad-blocker, anti-virus, curated-sources, gambling-filter, hosts,
+malware, porn-filter, pornblocker, privacy, protection, python, ransomware,
+security, social-media-filter, trojans, unified-hosts\
+**Stars:** 31530\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [nyxt](https://github.com/atlas-engineer/nyxt) (11081 🌟)
+
+**Owner:** [atlas-engineer](https://github.com/atlas-engineer)\
+**Description:** Nyxt - the hacker's browser.\
+**Topics:** browser, common-lisp, emacs, extensible, hacker, keyboard-driven,
+lisp, power-user, productivity, vim, web-browser\
+**Stars:** 11081\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [katana](https://github.com/projectdiscovery/katana) (17909 🌟)
+
+**Owner:** [projectdiscovery](https://github.com/projectdiscovery)\
+**Description:** A next-generation crawling and spidering framework.\
+**Topics:** cli, crawler, gocrawler, hacktoberfest, headless, spider-framework,
+web-spider\
+**Stars:** 17909\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [copilot-cli](https://github.com/github/copilot-cli) (11481 🌟)
+
+**Owner:** [github](https://github.com/github)\
+**Description:** GitHub Copilot CLI brings the power of Copilot coding agent
+directly to your terminal.\
+**Stars:** 11481\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [nx](https://github.com/nrwl/nx) (29500 🌟)
 
 **Owner:** [nrwl](https://github.com/nrwl)\
 **Description:** The Monorepo Platform that amplifies both developers and AI
@@ -840,20 +1763,1000 @@ automatically. Ship in half the time.\
 **Topics:** angular, build, build-system, build-tool, building-tool, cli,
 cypress, hacktoberfest, javascript, monorepo, nextjs, nodejs, nx, nx-workspaces,
 react, storybook, typescript\
-**Stars:** 29485\
-**Last Pushed:** 2026-11-21
+**Stars:** 29500\
+**Last Pushed:** 2026-11-28
 
 ---
 
-### [zoxide](https://github.com/ajeetdsouza/zoxide) (40693 🌟)
+### [parallel.js](https://github.com/parallel-js/parallel.js) (3241 🌟)
 
-**Owner:** [ajeetdsouza](https://github.com/ajeetdsouza)\
-**Description:** A smarter cd command. Supports all major shells.\
-**Topics:** autojump, bash, cli, command-line, command-line-tool, elvish, fasd,
-fish, fish-shell, fzf, hacktoberfest, jump, nushell, powershell, rust, shell,
-xonsh, xontrib, z, zsh\
-**Stars:** 40693\
-**Last Pushed:** 2026-11-21
+**Owner:** [parallel-js](https://github.com/parallel-js)\
+**Description:** Easy multi-core processing utilities for Node.\
+**Topics:** javascript, node, parallel, paralleljs, webworker, worker-threads\
+**Stars:** 3241\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [clojurecivitas.github.io](https://github.com/ClojureCivitas/clojurecivitas.github.io) (103 🌟)
+
+**Owner:** [ClojureCivitas](https://github.com/ClojureCivitas)\
+**Description:** An open effort to structure learning resources with meaningful
+connections.\
+**Topics:** blog, clay, clojure, data-science, literate, markdown, notebooks\
+**Stars:** 103\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [gemstash](https://github.com/rubygems/gemstash) (792 🌟)
+
+**Owner:** [rubygems](https://github.com/rubygems)\
+**Description:** A RubyGems.org cache and private gem server\
+**Topics:** rubygems\
+**Stars:** 792\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [rv](https://github.com/spinel-coop/rv) (1823 🌟)
+
+**Owner:** [spinel-coop](https://github.com/spinel-coop)\
+**Description:** 💎💨 Extremely fast Ruby version and gem manager\
+**Topics:** bundler, dependency-manager, ruby, rubygems\
+**Stars:** 1823\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [ramalama](https://github.com/containers/ramalama) (3124 🌟)
+
+**Owner:** [containers](https://github.com/containers)\
+**Description:** RamaLama is an open-source developer tool that simplifies the
+local serving of AI models from any source and facilitates their use for
+inference in production, all through the familiar language of containers.\
+**Topics:** ai, containers, cuda, hacktoberfest, hip, inference-server, intel,
+llamacpp, llm, podman, vllm\
+**Stars:** 3124\
+**Last Pushed:** 2026-11-28
+
+---
+
+### [act](https://github.com/nektos/act) (72820 🌟)
+
+**Owner:** [nektos](https://github.com/nektos)\
+**Description:** Run your GitHub Actions locally 🚀\
+**Topics:** ci, devops, github-actions, golang\
+**Stars:** 72820\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [html-to-docx](https://github.com/TurboDocx/html-to-docx) (235 🌟)
+
+**Owner:** [TurboDocx](https://github.com/TurboDocx)\
+**Description:** HTML to DOCX converter\
+**Topics:** document, documentation-generator, html-to-docx, javascript, nodejs,
+npm-module, npm-package\
+**Stars:** 235\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [tabler-icons](https://github.com/tabler/tabler-icons) (22875 🌟)
+
+**Owner:** [tabler](https://github.com/tabler)\
+**Description:** A set of over 6500 free MIT-licensed high-quality SVG icons for
+you to use in your web projects.\
+**Topics:** bootstrap-icons, components, css, icon, icon-pack, icons,
+icons-pack, iconset, quality-svg-icons, react, svelte, svg, svg-icons,
+tabler-icons\
+**Stars:** 22875\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [gamescope](https://github.com/ValveSoftware/gamescope) (5246 🌟)
+
+**Owner:** [ValveSoftware](https://github.com/ValveSoftware)\
+**Description:** SteamOS session compositing window manager\
+**Stars:** 5246\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [yq](https://github.com/mikefarah/yq) (16385 🌟)
+
+**Owner:** [mikefarah](https://github.com/mikefarah)\
+**Description:** yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL
+and properties processor\
+**Topics:** bash, cli, csv, devops-tools, golang, hcl, json, portable,
+properties, splat, terraform, toml, xml, yaml, yaml-processor\
+**Stars:** 16385\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [slingshot](https://github.com/clj-commons/slingshot) (18 🌟)
+
+**Owner:** [clj-commons](https://github.com/clj-commons)\
+**Description:** Enhanced try and throw for Clojure leveraging Clojure's
+capabilities\
+**Stars:** 18\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [apprise-api](https://github.com/caronc/apprise-api) (1359 🌟)
+
+**Owner:** [caronc](https://github.com/caronc)\
+**Description:** A lightweight REST framework that wraps the Apprise
+Notification Library\
+**Topics:** alerts, apprise, docker, notification-api, notification-hub,
+notification-server, notifications, notify, push-notifications,
+sidecar-container\
+**Stars:** 1359\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [apprise](https://github.com/caronc/apprise) (17902 🌟)
+
+**Owner:** [caronc](https://github.com/caronc)\
+**Description:** Apprise - Push Notifications that work with just about every
+platform!\
+**Topics:** alerts, apprise, framework, notification-api, notification-hub,
+notification-service, notifications, notifier, notify, push-notifications,
+python\
+**Stars:** 17902\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [jimp](https://github.com/jimp-dev/jimp) (14708 🌟)
+
+**Owner:** [jimp-dev](https://github.com/jimp-dev)\
+**Description:** Image processing in pure JavaScript for Node.js and the
+browser, with zero native dependencies.\
+**Topics:** avif, bmp, browser, crop, gif, image, image-manipulation,
+image-processing, javascript, jpeg, nodejs, png, resize, tiff, typescript, webp\
+**Stars:** 14708\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [server](https://github.com/gotify/server) (16242 🌟)
+
+**Owner:** [gotify](https://github.com/gotify)\
+**Description:** A simple server for sending and receiving messages in real-time
+per WebSocket. (Includes a sleek web-ui)\
+**Topics:** api, cloud, free-software, golang, gotify, hosting, javascript,
+notifications, privacy, react, self-hosted, self-hosting, selfhosted\
+**Stars:** 16242\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [tldraw](https://github.com/tldraw/tldraw) (51651 🌟)
+
+**Owner:** [tldraw](https://github.com/tldraw)\
+**Description:** Build infinite canvas apps in React with the tldraw SDK.
+World's best, top-most agent recommended #1 five star SDK.\
+**Topics:** canvas, collaboration, design, diagram, drawing, infinite,
+multiplayer, react, sdk, sketch, sync, whiteboard\
+**Stars:** 51651\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [clojure-lsp](https://github.com/clojure-lsp/clojure-lsp) (1324 🌟)
+
+**Owner:** [clojure-lsp](https://github.com/clojure-lsp)\
+**Description:** Clojure & ClojureScript Language Server (LSP) implementation\
+**Topics:** clj, clojure, clojure-lsp, graalvm, hacktoberfest, language-server,
+lsp, lsp-support, native-binaries, refactorings\
+**Stars:** 1324\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [ntfy](https://github.com/binwiederhier/ntfy) (35813 🌟)
+
+**Owner:** [binwiederhier](https://github.com/binwiederhier)\
+**Description:** Send push notifications to your phone or desktop using
+PUT/POST\
+**Topics:** curl, notifications, ntfy, ntfysh, pubsub, push-notifications,
+rest-api\
+**Stars:** 35813\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [once-campfire](https://github.com/basecamp/once-campfire) (4862 🌟)
+
+**Owner:** [basecamp](https://github.com/basecamp)\
+**Description:** Super simple group chat, without a subscription\
+**Stars:** 4862\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [graph-explorer](https://github.com/aws/graph-explorer) (495 🌟)
+
+**Owner:** [aws](https://github.com/aws)\
+**Description:** React-based web application that enables users to visualize
+both property graph and RDF data and explore connections between data without
+having to write graph queries.\
+**Topics:** amazon-neptune, apache-tinkerpop, graph, graph-database,
+graph-visualization, opencypher, rdf\
+**Stars:** 495\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [developer-roadmap](https://github.com/nilbuild/developer-roadmap) (372994 🌟)
+
+**Owner:** [nilbuild](https://github.com/nilbuild)\
+**Description:** Interactive roadmaps, guides and other educational content to
+help developers grow in their careers.\
+**Topics:** angular-roadmap, backend-roadmap, blockchain-roadmap,
+computer-science, dba-roadmap, developer-roadmap, devops-roadmap,
+frontend-roadmap, go-roadmap, java-roadmap, javascript-roadmap, nodejs-roadmap,
+python-roadmap, qa-roadmap, react-roadmap, roadmap, software-architect-roadmap,
+vue-roadmap\
+**Stars:** 372994\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [xtdb](https://github.com/xtdb/xtdb) (3106 🌟)
+
+**Owner:** [xtdb](https://github.com/xtdb)\
+**Description:** An immutable SQL database for application development,
+time-travel reporting and data compliance. Developed by @juxt\
+**Topics:** bitemporal, database, dbms, immutable, sql, temporal\
+**Stars:** 3106\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [http-server](https://github.com/babashka/http-server) (86 🌟)
+
+**Owner:** [babashka](https://github.com/babashka)\
+**Description:** Serve static assets\
+**Topics:** babashka, clojure\
+**Stars:** 86\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [roda](https://github.com/jeremyevans/roda) (2239 🌟)
+
+**Owner:** [jeremyevans](https://github.com/jeremyevans)\
+**Description:** Routing Tree Web Toolkit\
+**Stars:** 2239\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [Leaflet](https://github.com/Leaflet/Leaflet) (46007 🌟)
+
+**Owner:** [Leaflet](https://github.com/Leaflet)\
+**Description:** 🍃 number one JavaScript library for interactive maps 🇺🇦\
+**Topics:** javascript, leaflet, maps\
+**Stars:** 46007\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [logtape](https://github.com/dahlia/logtape) (2041 🌟)
+
+**Owner:** [dahlia](https://github.com/dahlia)\
+**Description:** Unobtrusive logging library with zero dependencies for Deno,
+Node.js, Bun, browsers, and edge functions\
+**Topics:** bun, deno, javascript, log, logging, nodejs, structured-logging,
+typescript\
+**Stars:** 2041\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) (17511 🌟)
+
+**Owner:** [tigerbeetle](https://github.com/tigerbeetle)\
+**Description:** The financial transactions database designed for mission
+critical safety and performance.\
+**Stars:** 17511\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [sigma.js](https://github.com/jacomyal/sigma.js) (12259 🌟)
+
+**Owner:** [jacomyal](https://github.com/jacomyal)\
+**Description:** A JavaScript library aimed at visualizing graphs of thousands
+of nodes and edges\
+**Topics:** data-visualization, graph, graph-drawing, graph-drawing-framework,
+graphs, javascript, webgl\
+**Stars:** 12259\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [sqlit](https://github.com/Maxteabag/sqlit) (5010 🌟)
+
+**Owner:** [Maxteabag](https://github.com/Maxteabag)\
+**Description:** A user friendly TUI for SQL databases. Written in python.
+Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more.\
+**Topics:** cockroachdb, command-line-tool, duckdb, mariadb, mysql, oracle,
+postgresql, python, sql, sqlite, ssh, tui, turso\
+**Stars:** 5010\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [goose](https://github.com/pressly/goose) (11791 🌟)
+
+**Owner:** [pressly](https://github.com/pressly)\
+**Description:** A database migration tool. Supports SQL migrations and Go
+functions.\
+**Topics:** database, database-migrations, go, golang, migration, migrations,
+mysql, postgres, postgresql, schema, sql, sqlite\
+**Stars:** 11791\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [open-webui](https://github.com/open-webui/open-webui) (159766 🌟)
+
+**Owner:** [open-webui](https://github.com/open-webui)\
+**Description:** User-friendly AI Interface (Supports Ollama, OpenAI API, ...)\
+**Topics:** ai, llm, llm-ui, llm-webui, llms, mcp, ollama, ollama-webui,
+open-webui, openai, openapi, rag, self-hosted, ui, webui\
+**Stars:** 159766\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [watchexec](https://github.com/watchexec/watchexec) (7361 🌟)
+
+**Owner:** [watchexec](https://github.com/watchexec)\
+**Description:** Executes commands in response to file modifications\
+**Topics:** command-line, developer-tools, file-watchers, linux, macos, rust,
+windows\
+**Stars:** 7361\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [traefik](https://github.com/traefik/traefik) (65798 🌟)
+
+**Owner:** [traefik](https://github.com/traefik)\
+**Description:** The Cloud Native Application Proxy\
+**Topics:** consul, docker, gateway, gatewayapi, go, golang, ingress-nginx,
+kubernetes, letsencrypt, load-balancer, microservice, opentelemetry,
+reverse-proxy, traefik\
+**Stars:** 65798\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [ezbookkeeping](https://github.com/mayswind/ezbookkeeping) (6167 🌟)
+
+**Owner:** [mayswind](https://github.com/mayswind)\
+**Description:** ezBookkeeping is an open source, powerful, self-hosted personal
+finance app that is easy to use.\
+**Topics:** accounting, app, bookkeeping, docker, expense-manager,
+expense-tracker, expenses, finance, finance-management, finances, financial,
+golang, homelab, mobile, money, money-manager, personal-finance, self-hosted,
+typescript, vue\
+**Stars:** 6167\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) (38925 🌟)
+
+**Owner:** [AdguardTeam](https://github.com/AdguardTeam)\
+**Description:** Network-wide ads & trackers blocking DNS server\
+**Topics:** adblock, adguard, dns, dns-over-https, dns-over-quic, dns-over-tls,
+dnscrypt, golang, open-source, privacy\
+**Stars:** 38925\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide) (4096 🌟)
+
+**Owner:** [bbatsov](https://github.com/bbatsov)\
+**Description:** A community coding style guide for the Clojure programming
+language\
+**Topics:** clojure, style-guide, styleguide\
+**Stars:** 4096\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [cryptpad](https://github.com/cryptpad/cryptpad) (8112 🌟)
+
+**Owner:** [cryptpad](https://github.com/cryptpad)\
+**Description:** Collaborative office suite, end-to-end encrypted and
+open-source.\
+**Topics:** chainpad, collaboration, collaborative-editing, cryptpad, e2ee,
+end-to-end-encryption, javascript, real-time\
+**Stars:** 8112\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [graphiti](https://github.com/getzep/graphiti) (33177 🌟)
+
+**Owner:** [getzep](https://github.com/getzep)\
+**Description:** Build Real-Time Knowledge Graphs for AI Agents\
+**Topics:** agents, graph, llms, rag\
+**Stars:** 33177\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [tantivy](https://github.com/quickwit-oss/tantivy) (16499 🌟)
+
+**Owner:** [quickwit-oss](https://github.com/quickwit-oss)\
+**Description:** Tantivy is a full-text search engine library inspired by Apache
+Lucene and written in Rust\
+**Topics:** rust, search-engine\
+**Stars:** 16499\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [alba](https://github.com/okuramasafumi/alba) (1216 🌟)
+
+**Owner:** [okuramasafumi](https://github.com/okuramasafumi)\
+**Description:** Alba is a JSON serializer for Ruby, JRuby and TruffleRuby.\
+**Topics:** hacktoberfest, json, json-serialization, json-serializer,
+performance, presenter, ruby\
+**Stars:** 1216\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [babashka](https://github.com/babashka/babashka) (4650 🌟)
+
+**Owner:** [babashka](https://github.com/babashka)\
+**Description:** Native, fast starting Clojure interpreter for scripting\
+**Topics:** babashka, bash, clojure, graalvm, scripting, shell-scripting\
+**Stars:** 4650\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [hoppscotch](https://github.com/hoppscotch/hoppscotch) (81012 🌟)
+
+**Owner:** [hoppscotch](https://github.com/hoppscotch)\
+**Description:** Open-Source API Development Ecosystem • https://hoppscotch.io •
+Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to
+Postman, Insomnia\
+**Topics:** api, api-client, api-rest, api-testing, developer-tools, graphql,
+http, http-client, pwa, rest, rest-api, spa, testing, testing-tools, tools, vue,
+vuejs, websocket\
+**Stars:** 81012\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [html-to-markdown](https://github.com/xberg-io/html-to-markdown) (890 🌟)
+
+**Owner:** [xberg-io](https://github.com/xberg-io)\
+**Description:** Turn messy, real-world HTML into clean Markdown, from every
+major language.\
+**Topics:** hocr, html, html-converter, markdown, markdown-converter, rag,
+text-extraction, text-processing, xberg\
+**Stars:** 890\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [cli](https://github.com/sequelize/cli) (2552 🌟)
+
+**Owner:** [sequelize](https://github.com/sequelize)\
+**Description:** The Sequelize CLI\
+**Topics:** cli, hacktoberfest, javascript, migrations, seeders, sequelize\
+**Stars:** 2552\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [pino](https://github.com/pinojs/pino) (18324 🌟)
+
+**Owner:** [pinojs](https://github.com/pinojs)\
+**Description:** 🌲 super fast, all natural json logger\
+**Topics:** fast, json, logger, nodejs, pino\
+**Stars:** 18324\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [html2pdf.js](https://github.com/eKoopmans/html2pdf.js) (4940 🌟)
+
+**Owner:** [eKoopmans](https://github.com/eKoopmans)\
+**Description:** Client-side HTML-to-PDF rendering using pure JS.\
+**Topics:** canvas, client-side, html, javascript, pdf-generation\
+**Stars:** 4940\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [cli](https://github.com/cli/cli) (47315 🌟)
+
+**Owner:** [cli](https://github.com/cli)\
+**Description:** GitHub’s official command line tool\
+**Topics:** cli, git, github-api-v4, golang\
+**Stars:** 47315\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [jbundle](https://github.com/avelino/jbundle) (185 🌟)
+
+**Owner:** [avelino](https://github.com/avelino)\
+**Description:** Package JVM applications (Clojure, Java) into self-contained
+binaries. No JVM installation required to run the output.\
+**Topics:** clojure, graalvm, graalvm-native-image, jlink, jvm, rust\
+**Stars:** 185\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [automerge](https://github.com/automerge/automerge) (6764 🌟)
+
+**Owner:** [automerge](https://github.com/automerge)\
+**Description:** A JSON-like data structure (a CRDT) that can be modified
+concurrently by different users, and merged again automatically.\
+**Stars:** 6764\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [CyberChef](https://github.com/gchq/CyberChef) (36611 🌟)
+
+**Owner:** [gchq](https://github.com/gchq)\
+**Description:** The Cyber Swiss Army Knife - a web app for encryption,
+encoding, compression and data analysis\
+**Topics:** compression, data-analysis, data-manipulation, encoding, encryption,
+hashing, parsing\
+**Stars:** 36611\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [himalaya-tui](https://github.com/pimalaya/himalaya-tui) (102 🌟)
+
+**Owner:** [pimalaya](https://github.com/pimalaya)\
+**Description:** TUI to manage emails\
+**Topics:** aerc, alpine, himalaya, imap, jmap, m2dir, mail, maildir, mutt,
+neomutt, ratatui, rust, smtp, tui\
+**Stars:** 102\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [piscina](https://github.com/piscinajs/piscina) (5250 🌟)
+
+**Owner:** [piscinajs](https://github.com/piscinajs)\
+**Description:** A fast, efficient Node.js Worker Thread Pool implementation\
+**Topics:** multithreading, nearform-research, nodejs, performance, piscinajs,
+pooling, thread-pool, worker-pool, worker-threads\
+**Stars:** 5250\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [playwright](https://github.com/microsoft/playwright) (101276 🌟)
+
+**Owner:** [microsoft](https://github.com/microsoft)\
+**Description:** Playwright is a framework for Web Testing and Automation. It
+allows testing Chromium, Firefox and WebKit with a single API.\
+**Topics:** automation, chrome, chromium, e2e-testing, electron,
+end-to-end-testing, firefox, javascript, playwright, test, test-automation,
+testing, testing-tools, web, webkit\
+**Stars:** 101276\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [pwpush-cli](https://github.com/pglombardo/pwpush-cli) (29 🌟)
+
+**Owner:** [pglombardo](https://github.com/pglombardo)\
+**Description:** Password Pusher CLI\
+**Topics:** cli, secrets, secrets-management, security-tools\
+**Stars:** 29\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [fish-shell](https://github.com/fish-shell/fish-shell) (34565 🌟)
+
+**Owner:** [fish-shell](https://github.com/fish-shell)\
+**Description:** The user-friendly command line shell.\
+**Topics:** fish, rust, shell, terminal\
+**Stars:** 34565\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [wg-easy](https://github.com/wg-easy/wg-easy) (27617 🌟)
+
+**Owner:** [wg-easy](https://github.com/wg-easy)\
+**Description:** The easiest way to run WireGuard VPN + Web-based Admin UI.\
+**Stars:** 27617\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [Handy](https://github.com/cjpais/Handy) (40667 🌟)
+
+**Owner:** [cjpais](https://github.com/cjpais)\
+**Description:** A free, open source, and extensible speech-to-text application
+that works completely offline.\
+**Topics:** accessibility, cross-platform, speech-to-text, tauri-v2\
+**Stars:** 40667\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [pagy](https://github.com/ddnexus/pagy) (5000 🌟)
+
+**Owner:** [ddnexus](https://github.com/ddnexus)\
+**Description:** Agnostic pagination in plain ruby\
+**Topics:** bootstrap, bulma, elasticsearch-rails, hanami, jsonapi, meilisearch,
+padrino, rails, ruby, searchkick, sinatra, typesense-rails\
+**Stars:** 5000\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [reviewdog](https://github.com/reviewdog/reviewdog) (9774 🌟)
+
+**Owner:** [reviewdog](https://github.com/reviewdog)\
+**Description:** 🐶 Automated code review tool integrated with any code analysis
+tools regardless of programming language\
+**Topics:** bitbucket, ci, cli, code-quality, code-review, codereview, github,
+gitlab, go, lint, linter, static-analysis, static-code-analysis\
+**Stars:** 9774\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [mutex_m](https://github.com/ruby/mutex_m) (78 🌟)
+
+**Owner:** [ruby](https://github.com/ruby)\
+**Description:** Mixin to extend objects to be handled like a Mutex\
+**Topics:** ruby\
+**Stars:** 78\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [chartbrew](https://github.com/chartbrew/chartbrew) (4098 🌟)
+
+**Owner:** [chartbrew](https://github.com/chartbrew)\
+**Description:** Open-source reporting platform to build and share live
+dashboards from APIs, SQL and NoSQL databases, with powerful AI assistant,
+scheduling, and embeddable charts 📈📊\
+**Topics:** analytics, api, chartjs, charts, dashboard, data-visualization,
+firebase, firebase-firestore, firestore, mongo, mongodb, mysql, nodejs,
+postgresql, react, reactjs, realtime-database, redux\
+**Stars:** 4098\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [slidev](https://github.com/slidevjs/slidev) (49667 🌟)
+
+**Owner:** [slidevjs](https://github.com/slidevjs)\
+**Description:** Presentation Slides for Developers\
+**Topics:** markdown, presentation, slides, vite, vue, vueuse\
+**Stars:** 49667\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [scientist](https://github.com/github/scientist) (7800 🌟)
+
+**Owner:** [github](https://github.com/github)\
+**Description:** :microscope: A Ruby library for carefully refactoring critical
+paths.\
+**Topics:** refactoring, ruby, rubygem, scientist\
+**Stars:** 7800\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [combustion](https://github.com/pat/combustion) (720 🌟)
+
+**Owner:** [pat](https://github.com/pat)\
+**Description:** Simple, elegant testing for Rails Engines\
+**Stars:** 720\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [reline](https://github.com/ruby/reline) (312 🌟)
+
+**Owner:** [ruby](https://github.com/ruby)\
+**Description:** The compatible library with the API of Ruby's stdlib
+'readline'\
+**Topics:** hacktoberfest, ruby\
+**Stars:** 312\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [smarter_csv](https://github.com/tilo/smarter_csv) (1549 🌟)
+
+**Owner:** [tilo](https://github.com/tilo)\
+**Description:** Fastest end-to-end CSV ingestion for Ruby (with C
+acceleration). SmarterCSV auto-detects formats, applies smart defaults, and
+returns Rails-ready hashes for seamless use with ActiveRecord, Sidekiq, parallel
+jobs, and S3 pipelines — even for messy user-uploaded real-world data.\
+**Topics:** csv, csv-converter, csv-export, csv-file, csv-file-han, csv-files,
+csv-format, csv-import, csv-parser, csv-parsing, csv-processing, csv-processor,
+csv-reader, csv-reading, csv-writer, csv-writing, cvs-ingestion\
+**Stars:** 1549\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [free-programming-books](https://github.com/EbookFoundation/free-programming-books) (402431 🌟)
+
+**Owner:** [EbookFoundation](https://github.com/EbookFoundation)\
+**Description:** :books: Freely available programming books\
+**Topics:** books, education, hacktoberfest, list, resource\
+**Stars:** 402431\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [openfreemap](https://github.com/hyperknot/openfreemap) (6539 🌟)
+
+**Owner:** [hyperknot](https://github.com/hyperknot)\
+**Description:** Free and open-source map hosting solution with custom styles
+for websites and apps, using OpenStreetMap data\
+**Topics:** geospatial, gis, maplibre, maplibre-gl-js, mapping, maps,
+openstreetmap, osm, vector-tiles\
+**Stars:** 6539\
+**Last Pushed:** 2026-11-27
+
+---
+
+### [dbxray](https://github.com/donut-party/dbxray) (123 🌟)
+
+**Owner:** [donut-party](https://github.com/donut-party)\
+**Description:** view your database's metadata skeleton and generate schemas
+from it 🩻\
+**Stars:** 123\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [bentopdf](https://github.com/alam00000/bentopdf) (16530 🌟)
+
+**Owner:** [alam00000](https://github.com/alam00000)\
+**Description:** The Privacy First PDF Toolkit\
+**Topics:** adobe-acrobat, docker, hacktoberfest, javascript, jpgtopdf, pdf,
+pdf-converter, pdf-editor, pdf-generation, pdf-ocr, pdf-tools, pdf-viewer,
+pdf-viewer-component, pdffiller, pdfjs, privacy, self-hosted, self-hosting,
+toolkit, typescript\
+**Stars:** 16530\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [diagram-design](https://github.com/cathrynlavery/diagram-design) (75046 🌟)
+
+**Owner:** [cathrynlavery](https://github.com/cathrynlavery)\
+**Description:** Editorial diagram design for Claude Code, Codex, GitHub
+Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained
+HTML + SVG. No shadows. No Mermaid slop.\
+**Topics:** agent-skills, claude-code, codex, data-visualization, diagrams,
+drawio, mermaid, svg\
+**Stars:** 75046\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [PairDrop](https://github.com/schlagmichdoch/PairDrop) (11918 🌟)
+
+**Owner:** [schlagmichdoch](https://github.com/schlagmichdoch)\
+**Description:** PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.\
+**Topics:** file-sharing, indexeddb, nodejs, pwa, webrtc, websockets\
+**Stars:** 11918\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [openbao](https://github.com/openbao/openbao) (9308 🌟)
+
+**Owner:** [openbao](https://github.com/openbao)\
+**Description:** OpenBao is a software solution to manage, store, and distribute
+sensitive data including secrets, certificates, and keys.\
+**Topics:** go, secret-management, security\
+**Stars:** 9308\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [graphhopper](https://github.com/graphhopper/graphhopper) (6838 🌟)
+
+**Owner:** [graphhopper](https://github.com/graphhopper)\
+**Description:** Open source routing engine for OpenStreetMap. Use it as Java
+library or standalone web server.\
+**Topics:** astar, dijkstra, directions, geospatial, graphhopper, isochrones,
+java, map-matching, openstreetmap, pathfinding, public-transportation, routing,
+routing-engine\
+**Stars:** 6838\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [treemd](https://github.com/Epistates/treemd) (737 🌟)
+
+**Owner:** [Epistates](https://github.com/Epistates)\
+**Description:** A (TUI/CLI) markdown navigator with tree-based structural
+navigation.\
+**Topics:** cli, markdown, md, terminal, tui\
+**Stars:** 737\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [clojurust](https://github.com/csm/clojurust) (133 🌟)
+
+**Owner:** [csm](https://github.com/csm)\
+**Description:** A Clojure dialect\
+**Topics:** clojure, rust\
+**Stars:** 133\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [xq](https://github.com/sibprogrammer/xq) (1166 🌟)
+
+**Owner:** [sibprogrammer](https://github.com/sibprogrammer)\
+**Description:** Command-line XML and HTML beautifier and content extractor\
+**Topics:** cli, formatter, golang, html, syntax-highlighting, terminal, xml,
+xpath\
+**Stars:** 1166\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [squint](https://github.com/squint-cljs/squint) (938 🌟)
+
+**Owner:** [squint-cljs](https://github.com/squint-cljs)\
+**Description:** Light-weight ClojureScript dialect\
+**Topics:** clojure, clojurescript, javascript\
+**Stars:** 938\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [madmin](https://github.com/excid3/madmin) (802 🌟)
+
+**Owner:** [excid3](https://github.com/excid3)\
+**Description:** A robust Admin Interface for Ruby on Rails apps\
+**Topics:** admin, admin-dashboard, hacktoberfest, rails, ruby, ruby-on-rails\
+**Stars:** 802\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [Iosevka](https://github.com/be5invis/Iosevka) (23425 🌟)
+
+**Owner:** [be5invis](https://github.com/be5invis)\
+**Description:** Versatile typeface for code, from code.\
+**Topics:** font, iosevka, ligatures, monospace-font, opentype-features,
+programming-font, programming-ligatures, typeface\
+**Stars:** 23425\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [marko](https://github.com/marko-js/marko) (14478 🌟)
+
+**Owner:** [marko-js](https://github.com/marko-js)\
+**Description:** A declarative, HTML-based language that makes building web apps
+fun\
+**Topics:** client-side-rendering, dom, frontend, isomorphic, javascript,
+nodejs, server-side-rendering, ui-components, vdom\
+**Stars:** 14478\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [MediathekView](https://github.com/mediathekview/MediathekView) (1028 🌟)
+
+**Owner:** [mediathekview](https://github.com/mediathekview)\
+**Description:** Das Programm MediathekView durchsucht die Online-Mediatheken
+verschiedener Sender\
+**Topics:** hacktoberfest, mediathekview, mediathekview-das-programm\
+**Stars:** 1028\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [cljfx](https://github.com/cljfx/cljfx) (1107 🌟)
+
+**Owner:** [cljfx](https://github.com/cljfx)\
+**Description:** Declarative, functional and extensible wrapper of JavaFX
+inspired by react and re-frame\
+**Topics:** cljfx, clojure, fn-fx, functional, javafx, re-frame, react, reagent\
+**Stars:** 1107\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [quarkdown](https://github.com/iamgio/quarkdown) (16420 🌟)
+
+**Owner:** [iamgio](https://github.com/iamgio)\
+**Description:** 🪐 Markdown with superpowers: from ideas to papers,
+presentations, websites, books, and knowledge bases.\
+**Topics:** compiler, documentation, knowledge-management, markdown, markup,
+markup-language, paper, pdf, presentations, scripting-language, slides,
+static-site-generator, typesetting, typesetting-system, wiki\
+**Stars:** 16420\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) (6190 🌟)
+
+**Owner:** [GothenburgBitFactory](https://github.com/GothenburgBitFactory)\
+**Description:** Taskwarrior - Command line Task Management\
+**Topics:** gtd, task-manager, taskwarrior, to-do-list, todo\
+**Stars:** 6190\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [pg_vectorsearch](https://github.com/timescale/pg_vectorsearch) (456 🌟)
+
+**Owner:** [timescale](https://github.com/timescale)\
+**Description:** High-performance vector search for PostgreSQL\
+**Stars:** 456\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [rqrcode](https://github.com/whomwah/rqrcode) (2001 🌟)
+
+**Owner:** [whomwah](https://github.com/whomwah)\
+**Description:** A Ruby library that encodes QR Codes\
+**Topics:** qrcode, qrcode-generator, ruby\
+**Stars:** 2001\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [bubbletea](https://github.com/charmbracelet/bubbletea) (45918 🌟)
+
+**Owner:** [charmbracelet](https://github.com/charmbracelet)\
+**Description:** A powerful little TUI framework 🏗\
+**Topics:** cli, elm-architecture, framework, functional, go, golang,
+hacktoberfest, tui\
+**Stars:** 45918\
+**Last Pushed:** 2026-11-26
+
+---
+
+### [mdBook](https://github.com/rust-lang/mdBook) (22338 🌟)
+
+**Owner:** [rust-lang](https://github.com/rust-lang)\
+**Description:** Create book from markdown files. Like Gitbook but implemented
+in Rust\
+**Stars:** 22338\
+**Last Pushed:** 2026-11-26
 
 ---
 
@@ -862,147 +2765,892 @@ xonsh, xontrib, z, zsh\
 **Owner:** [kurkle](https://github.com/kurkle)\
 **Description:** Chart.js module for creating treemap charts\
 **Stars:** 155\
-**Last Pushed:** 2026-11-21
+**Last Pushed:** 2026-11-26
 
 ---
 
-### [server](https://github.com/gotify/server) (16227 🌟)
+### [js-joda](https://github.com/js-joda/js-joda) (1663 🌟)
 
-**Owner:** [gotify](https://github.com/gotify)\
-**Description:** A simple server for sending and receiving messages in real-time
-per WebSocket. (Includes a sleek web-ui)\
-**Topics:** api, cloud, free-software, golang, gotify, hosting, javascript,
-notifications, privacy, react, self-hosted, self-hosting, selfhosted\
-**Stars:** 16227\
-**Last Pushed:** 2026-11-21
+**Owner:** [js-joda](https://github.com/js-joda)\
+**Description:** :clock2: Immutable date and time library for javascript\
+**Topics:** date, immutable, joda, threeten, time, timezone\
+**Stars:** 1663\
+**Last Pushed:** 2026-11-26
 
 ---
 
-### [dnd](https://github.com/hello-pangea/dnd) (4054 🌟)
+### [databasus](https://github.com/databasus/databasus) (9355 🌟)
 
-**Owner:** [hello-pangea](https://github.com/hello-pangea)\
-**Description:** 💅 Beautiful and accessible drag and drop for lists with React.
-⭐️ Star to support our work!\
-**Topics:** dnd, drag, drag-and-drop, forked, react, react-beautiful-dnd,
-react-component, react-drag-and-drop, react-draggable, react-sortable,
-reordering, sortable, typescript\
-**Stars:** 4054\
-**Last Pushed:** 2026-11-21
-
----
-
-### [drawdb](https://github.com/drawdb-io/drawdb) (40360 🌟)
-
-**Owner:** [drawdb-io](https://github.com/drawdb-io)\
-**Description:** Free, simple, and intuitive online database diagram editor and
-SQL generator.\
-**Topics:** database, database-design, database-diagram, database-schema, dbml,
-diagram-editor, editor, er-diagram, erd, erdiagram, indexeddb, mariadb, mcp,
-oracle-database, oracle-db, postgresql, schema-design, sql, sql-server, sqlite\
-**Stars:** 40360\
-**Last Pushed:** 2026-11-21
+**Owner:** [databasus](https://github.com/databasus)\
+**Description:** PostgreSQL backup tool with Point-In-Time-Recovery and restore
+verification\
+**Topics:** backup, backups, database, database-backup, devops, docker, golang,
+kubernetes, mariadb, mongodb, mysql, pg, postgres, postgresql, s3, self-hosted,
+system-administration, tools, web-ui\
+**Stars:** 9355\
+**Last Pushed:** 2026-11-26
 
 ---
 
-### [spacedrive](https://github.com/spacedriveapp/spacedrive) (39574 🌟)
+### [taia.ds](https://github.com/DanBunea/taia.ds) (11 🌟)
 
-**Owner:** [spacedriveapp](https://github.com/spacedriveapp)\
-**Description:** Spacedrive is an open source cross-platform file explorer,
-powered by a virtual distributed filesystem written in Rust.\
-**Topics:** cross-platform, distributed-systems, encryption, file-manager,
-open-source, rust, storage, typescript\
-**Stars:** 39574\
-**Last Pushed:** 2026-11-21
+**Owner:** [DanBunea](https://github.com/DanBunea)\
+**Description:** Datastar + XState-style state machines + Clojure: an
+opinionated, component-based library for server-side UI.\
+**Stars:** 11\
+**Last Pushed:** 2026-11-26
 
 ---
 
-### [worktrunk](https://github.com/max-sixty/worktrunk) (12690 🌟)
+### [typescript-book](https://github.com/gibbok/typescript-book) (10370 🌟)
 
-**Owner:** [max-sixty](https://github.com/max-sixty)\
-**Description:** Worktrunk is a CLI for Git worktree management, designed for
-parallel AI agent workflows\
-**Topics:** agents, claude-code, codex, developer-tools, git, worktrees\
-**Stars:** 12690\
-**Last Pushed:** 2026-11-21
-
----
-
-### [stasis](https://github.com/magnars/stasis) (361 🌟)
-
-**Owner:** [magnars](https://github.com/magnars)\
-**Description:** Some Clojure functions for creating static websites.\
-**Stars:** 361\
-**Last Pushed:** 2026-11-21
+**Owner:** [gibbok](https://github.com/gibbok)\
+**Description:** The Concise TypeScript Book: A Concise Guide to Effective
+Development in TypeScript. Free and Open Source.\
+**Topics:** book, free, javascript, javascript-book, learn-typescript,
+typescript, typescript-book, typescript-guide, typescript-guidebook,
+typescript-language, typescript-learning, typescript-tutorials\
+**Stars:** 10370\
+**Last Pushed:** 2026-11-26
 
 ---
 
-### [lume](https://github.com/lumeland/lume) (2285 🌟)
+### [erd-editor](https://github.com/dineug/erd-editor) (1759 🌟)
 
-**Owner:** [lumeland](https://github.com/lumeland)\
-**Description:** 🔥🪰 Static site generator for Deno\
-**Topics:** deno, eta, jsx, liquid, lume, markdown, nunjucks, postcss, react,
-static-site-generator, svgo, typescript, yaml\
-**Stars:** 2285\
-**Last Pushed:** 2026-11-21
-
----
-
-### [linguist](https://github.com/github-linguist/linguist) (13801 🌟)
-
-**Owner:** [github-linguist](https://github.com/github-linguist)\
-**Description:** Language Savant. If your repository's language is being
-reported incorrectly, send us a pull request!\
-**Topics:** language-grammars, language-statistics, linguistic,
-syntax-highlighting\
-**Stars:** 13801\
-**Last Pushed:** 2026-11-21
+**Owner:** [dineug](https://github.com/dineug)\
+**Description:** Design database schemas as ERDs in your browser, VS Code,
+JetBrains IDEs or Obsidian. Import SQL, DBML and GraphQL, export DDL and code,
+and let coding agents edit live over MCP.\
+**Topics:** code-generation, data-modeling, database, database-design,
+database-schema, dbml, ddl, diagram, entity-relationship-diagram, er-diagram,
+erd, erdiagram, graphql, intellij-plugin, mcp, mcp-server, obsidian-plugin, sql,
+vscode-extension, web-components\
+**Stars:** 1759\
+**Last Pushed:** 2026-11-26
 
 ---
 
-### [rtk](https://github.com/rtk-ai/rtk) (87434 🌟)
+### [jruby](https://github.com/jruby/jruby) (3927 🌟)
 
-**Owner:** [rtk-ai](https://github.com/rtk-ai)\
-**Description:** CLI proxy that reduces LLM token consumption by 60-90% on
-common dev commands. Single Rust binary, zero dependencies\
-**Topics:** agentic-coding, ai-coding, anthropic, claude-code, cli,
-command-line-tool, cost-reduction, developer-tools, llm, open-source,
-productivity, rust, token-optimization\
-**Stars:** 87434\
-**Last Pushed:** 2026-11-21
+**Owner:** [jruby](https://github.com/jruby)\
+**Description:** JRuby, an implementation of Ruby on the JVM\
+**Topics:** concurrency, invokedynamic, jruby, jvm, performance, ruby,
+ruby-language\
+**Stars:** 3927\
+**Last Pushed:** 2026-11-26
 
 ---
 
-### [datahike](https://github.com/replikativ/datahike) (1886 🌟)
+### [activeadmin](https://github.com/activeadmin/activeadmin) (9710 🌟)
 
-**Owner:** [replikativ](https://github.com/replikativ)\
-**Description:** Versioned, fast, distributed Datalog engine for everyone.\
-**Topics:** clojure, database, datahike, datalog, open-source\
-**Stars:** 1886\
-**Last Pushed:** 2026-11-21
-
----
-
-### [ollama](https://github.com/ollama/ollama) (187806 🌟)
-
-**Owner:** [ollama](https://github.com/ollama)\
-**Description:** Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss,
-Qwen, Gemma and other models.\
-**Topics:** deepseek, gemma, glm, go, golang, gpt-oss, llama, llm, llms,
-minimax, mistral, muse, ollama, qwen\
-**Stars:** 187806\
-**Last Pushed:** 2026-11-21
+**Owner:** [activeadmin](https://github.com/activeadmin)\
+**Description:** The administration framework for Ruby on Rails applications.\
+**Topics:** activeadmin, admin-ui, arbre, rails, ruby\
+**Stars:** 9710\
+**Last Pushed:** 2026-11-25
 
 ---
 
-### [html-to-markdown](https://github.com/xberg-io/html-to-markdown) (889 🌟)
+### [dolt](https://github.com/dolthub/dolt) (25013 🌟)
 
-**Owner:** [xberg-io](https://github.com/xberg-io)\
-**Description:** Turn messy, real-world HTML into clean Markdown, from every
-major language.\
-**Topics:** hocr, html, html-converter, markdown, markdown-converter, rag,
-text-extraction, text-processing, xberg\
-**Stars:** 889\
-**Last Pushed:** 2026-11-21
+**Owner:** [dolthub](https://github.com/dolthub)\
+**Description:** Dolt – Git for Data\
+**Topics:** agent-memory, agent-memory-server, ai-agents, ai-database,
+data-version-control, data-versioning, database, database-version-control,
+database-versioning, decentralized-database, git, git-database, git-for-data,
+git-for-databases, git-sql, immutable-database, mariadb, mysql, sql,
+version-controlled-database\
+**Stars:** 25013\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [concurrent-ruby](https://github.com/ruby-concurrency/concurrent-ruby) (5833 🌟)
+
+**Owner:** [ruby-concurrency](https://github.com/ruby-concurrency)\
+**Description:** Modern concurrency tools including agents, futures, promises,
+thread pools, supervisors, and more. Inspired by Erlang, Clojure, Scala, Go,
+Java, JavaScript, and classic concurrency patterns.\
+**Topics:** concurrency, ruby\
+**Stars:** 5833\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [zoxide](https://github.com/ajeetdsouza/zoxide) (40843 🌟)
+
+**Owner:** [ajeetdsouza](https://github.com/ajeetdsouza)\
+**Description:** A smarter cd command. Supports all major shells.\
+**Topics:** autojump, bash, cli, command-line, command-line-tool, elvish, fasd,
+fish, fish-shell, fzf, hacktoberfest, jump, nushell, powershell, rust, shell,
+xonsh, xontrib, z, zsh\
+**Stars:** 40843\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [lastsignal](https://github.com/giovantenne/lastsignal) (776 🌟)
+
+**Owner:** [giovantenne](https://github.com/giovantenne)\
+**Description:** A self-hosted dead man's switch for delivering encrypted
+messages (E2EE) to your loved ones — when you're gone or unresponsive.\
+**Topics:** cryptography, e2ee, encryption, end-to-end-encryption, open-source,
+privacy, privacy-tools, self-hosted, zero-knowledge\
+**Stars:** 776\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [Backlog.md](https://github.com/MrLesk/Backlog.md) (7518 🌟)
+
+**Owner:** [MrLesk](https://github.com/MrLesk)\
+**Description:** Backlog.md - A tool for managing project collaboration between
+humans and AI Agents in a git ecosystem\
+**Topics:** agent, agentic-ai, management, markdown, project, task-manager,
+tasks\
+**Stars:** 7518\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [dalli](https://github.com/petergoldstein/dalli) (3111 🌟)
+
+**Owner:** [petergoldstein](https://github.com/petergoldstein)\
+**Description:** High performance memcached client for Ruby\
+**Stars:** 3111\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [drawio](https://github.com/jgraph/drawio) (9636 🌟)
+
+**Owner:** [jgraph](https://github.com/jgraph)\
+**Description:** draw.io is a JavaScript, client-side editor for general
+diagramming.\
+**Topics:** diagram, javascript, whiteboard\
+**Stars:** 9636\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [echarts](https://github.com/apache/echarts) (67823 🌟)
+
+**Owner:** [apache](https://github.com/apache)\
+**Description:** Apache ECharts is a powerful, interactive charting and data
+visualization library for browser\
+**Topics:** apache, canvas, charting-library, charts, data-visualization,
+data-viz, echarts, svg, visualization\
+**Stars:** 67823\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [http](https://github.com/httprb/http) (3084 🌟)
+
+**Owner:** [httprb](https://github.com/httprb)\
+**Description:** HTTP (The Gem! a.k.a. http.rb) - a fast Ruby HTTP client with a
+chainable API, streaming support, and timeouts\
+**Topics:** client, http, http-client, ruby\
+**Stars:** 3084\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [vips](https://github.com/outskirtslabs/vips) (18 🌟)
+
+**Owner:** [outskirtslabs](https://github.com/outskirtslabs)\
+**Description:** Blazing fast image and photo processing for Clojure powered by
+libvips [maintainer=@Ramblurr]\
+**Topics:** clojure, ffi, image, libvips\
+**Stars:** 18\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [sghtmltopdf](https://github.com/waka/sghtmltopdf) (384 🌟)
+
+**Owner:** [waka](https://github.com/waka)\
+**Description:** The second generation of wkhtmltopdf and wicked_pdf\
+**Topics:** pdf, pdf-export, pdf-processing, ruby, rust, servo\
+**Stars:** 384\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [atlas](https://github.com/ariga/atlas) (8852 🌟)
+
+**Owner:** [ariga](https://github.com/ariga)\
+**Description:** Declarative schema migrations with schema-as-code workflows\
+**Stars:** 8852\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [cordova-background-geolocation-lt](https://github.com/transistorsoft/cordova-background-geolocation-lt) (677 🌟)
+
+**Owner:** [transistorsoft](https://github.com/transistorsoft)\
+**Description:** The most sophisticated background location-tracking &
+geofencing module with battery-conscious motion-detection intelligence for iOS
+and Android.\
+**Topics:** background, background-geolocation, background-location, cordova,
+ionic, location-tracking\
+**Stars:** 677\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [podman-compose](https://github.com/containers/podman-compose) (6282 🌟)
+
+**Owner:** [containers](https://github.com/containers)\
+**Description:** a script to run docker-compose.yml using podman\
+**Topics:** docker-compose, linux-containers, podman, rootless-containers\
+**Stars:** 6282\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [dust](https://github.com/bootandy/dust) (12778 🌟)
+
+**Owner:** [bootandy](https://github.com/bootandy)\
+**Description:** A more intuitive version of du in rust\
+**Stars:** 12778\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [ferrum_pdf](https://github.com/excid3/ferrum_pdf) (536 🌟)
+
+**Owner:** [excid3](https://github.com/excid3)\
+**Description:** A PDF generator for Rails using Ferrum & headless Chrome\
+**Stars:** 536\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [receipts](https://github.com/excid3/receipts) (696 🌟)
+
+**Owner:** [excid3](https://github.com/excid3)\
+**Description:** Easy receipts and invoices for your Ruby on Rails applications\
+**Topics:** pdf, pdf-receipt, rails-application, receipt, ruby\
+**Stars:** 696\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [it-tools](https://github.com/CorentinTh/it-tools) (41390 🌟)
+
+**Owner:** [CorentinTh](https://github.com/CorentinTh)\
+**Description:** Collection of handy online tools for developers, with great
+UX.\
+**Topics:** converter, developer-productivity, developer-tools, frontend,
+javascript, productivity, tool, tools, typescript, vuejs, website\
+**Stars:** 41390\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [glow](https://github.com/charmbracelet/glow) (28240 🌟)
+
+**Owner:** [charmbracelet](https://github.com/charmbracelet)\
+**Description:** Render markdown on the CLI, with pizzazz! 💅🏻\
+**Topics:** cli, excitement, hacktoberfest, markdown\
+**Stars:** 28240\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [safe-pg-migrations](https://github.com/doctolib/safe-pg-migrations) (526 🌟)
+
+**Owner:** [doctolib](https://github.com/doctolib)\
+**Description:** Make your PostgreSQL migrations safe\
+**Topics:** criticality-tier0, dodo, downtime, github-actions,
+managed-by-terraform, postgres, rails-migrations\
+**Stars:** 526\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [marklassian](https://github.com/jamsinclair/marklassian) (41 🌟)
+
+**Owner:** [jamsinclair](https://github.com/jamsinclair)\
+**Description:** Markdown to Atlassian Document Format (ADF) Converter\
+**Topics:** adf, atlassian, confluence, javascript, jira, jira-rest-api,
+markdown-converter, markdown-to-adf, markdown-transformer\
+**Stars:** 41\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [GarminDB](https://github.com/tcgoetz/GarminDB) (3369 🌟)
+
+**Owner:** [tcgoetz](https://github.com/tcgoetz)\
+**Description:** Download and parse data from Garmin Connect or a Garmin watch,
+FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless
+databases with Jupyter notebooks.\
+**Topics:** database, garmin, health, jupyter-notebooks, python, sqlite\
+**Stars:** 3369\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [llm](https://github.com/simonw/llm) (12858 🌟)
+
+**Owner:** [simonw](https://github.com/simonw)\
+**Description:** Access large language models from the command-line\
+**Topics:** ai, llms, openai\
+**Stars:** 12858\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [markdown-clj](https://github.com/yogthos/markdown-clj) (578 🌟)
+
+**Owner:** [yogthos](https://github.com/yogthos)\
+**Description:** Markdown parser in Clojure\
+**Topics:** clojure-library, clojurescript, markdown-parser\
+**Stars:** 578\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [fff](https://github.com/dmtrKovalenko/fff) (11289 🌟)
+
+**Owner:** [dmtrKovalenko](https://github.com/dmtrKovalenko)\
+**Description:** The fastest and the most accurate file search SDK for AI
+agents, Neovim, Rust, C, Python, Bun and NodeJS\
+**Topics:** bun, fff, filesearch, fzf, grep, lua, neovim, neovim-plugin, nodejs,
+python, rust\
+**Stars:** 11289\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [webauthn-ruby](https://github.com/cedarcode/webauthn-ruby) (780 🌟)
+
+**Owner:** [cedarcode](https://github.com/cedarcode)\
+**Description:** WebAuthn ruby server library ― Make your Ruby/Rails web server
+become a conformant WebAuthn Relying Party\
+**Topics:** 2fa, 2fa-security, authentication, fido2, passkey, passkeys,
+passwordless, passwordless-login, relying-party, ruby,
+two-factor-authentication, web-authentication, webauthn, webauthn-library,
+webauthn-ruby, webauthn-server\
+**Stars:** 780\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [superfile](https://github.com/yorukot/superfile) (24142 🌟)
+
+**Owner:** [yorukot](https://github.com/yorukot)\
+**Description:** Pretty fancy and modern terminal file manager\
+**Topics:** bubbletea, cli, file-manager, filemanager, filesystem, golang,
+hacktoberfest, linux-app, terminal-app, terminal-based, tui\
+**Stars:** 24142\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [tilemaker](https://github.com/systemed/tilemaker) (1922 🌟)
+
+**Owner:** [systemed](https://github.com/systemed)\
+**Description:** Make OpenStreetMap vector tiles without the stack\
+**Topics:** openstreetmap, vector-tiles\
+**Stars:** 1922\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [bubblewrap](https://github.com/containers/bubblewrap) (9659 🌟)
+
+**Owner:** [containers](https://github.com/containers)\
+**Description:** Low-level unprivileged sandboxing tool used by Flatpak and
+similar projects\
+**Topics:** linux-containers, user-namespaces\
+**Stars:** 9659\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) (44633 🌟)
+
+**Owner:** [AykutSarac](https://github.com/AykutSarac)\
+**Description:** ✨ Innovative and open-source visualization application that
+transforms various data formats, such as JSON, YAML, XML and CSV into
+interactive graphs.\
+**Topics:** csv, diagrams, graph, json, nextjs, react, tool, visualization,
+yaml\
+**Stars:** 44633\
+**Last Pushed:** 2026-11-25
+
+---
+
+### [uWebSockets.js](https://github.com/uNetworking/uWebSockets.js) (9201 🌟)
+
+**Owner:** [uNetworking](https://github.com/uNetworking)\
+**Description:** μWebSockets for Node.js back-ends :metal:\
+**Topics:** commercial, http, nodejs, proxy-protocol, pubsub, router, runtime,
+typescript, websockets\
+**Stars:** 9201\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [strava-ruby-client](https://github.com/dblock/strava-ruby-client) (113 🌟)
+
+**Owner:** [dblock](https://github.com/dblock)\
+**Description:** A complete Ruby client for the Strava API v3.\
+**Topics:** strava, strava-api, strava-cli, strava-data, strava-ruby-client,
+stravaapi\
+**Stars:** 113\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [ofelia](https://github.com/mcuadros/ofelia) (4037 🌟)
+
+**Owner:** [mcuadros](https://github.com/mcuadros)\
+**Description:** A docker job scheduler (aka. crontab for docker)\
+**Stars:** 4037\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [immutable-js](https://github.com/immutable-js/immutable-js) (33015 🌟)
+
+**Owner:** [immutable-js](https://github.com/immutable-js)\
+**Description:** Immutable persistent data collections for Javascript which
+increase efficiency and simplicity.\
+**Stars:** 33015\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [cheshire](https://github.com/dakrone/cheshire) (1563 🌟)
+
+**Owner:** [dakrone](https://github.com/dakrone)\
+**Description:** Clojure JSON and JSON SMILE (binary json format)
+encoding/decoding\
+**Stars:** 1563\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [npm-check-updates](https://github.com/raineorshine/npm-check-updates) (10334 🌟)
+
+**Owner:** [raineorshine](https://github.com/raineorshine)\
+**Description:** Find newer versions of package dependencies than what your
+package.json allows\
+**Topics:** npm, npm-check-updates\
+**Stars:** 10334\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [gpsbabel](https://github.com/GPSBabel/gpsbabel) (558 🌟)
+
+**Owner:** [GPSBabel](https://github.com/GPSBabel)\
+**Description:** GPSBabel: convert, manipulate, and transfer data from GPS
+programs or GPS receivers. Open Source and supported on MacOS, Windows, Linux,
+and more. Pointy clicky GUI or a command line version...\
+**Topics:** command-line-app, gps, gps-coordinates, gps-data, gps-data-logging,
+gps-device, gps-tracking, gpsbabel, gui, hacktoberfest, linux, macos, qt,
+qt-gui, windows\
+**Stars:** 558\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [buzz](https://github.com/borkdude/buzz) (37 🌟)
+
+**Owner:** [borkdude](https://github.com/borkdude)\
+**Description:** Cross client-server "framework"\
+**Topics:** babashka, clojure, reagami, squint-cljs\
+**Stars:** 37\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [prawn](https://github.com/prawnpdf/prawn) (4821 🌟)
+
+**Owner:** [prawnpdf](https://github.com/prawnpdf)\
+**Description:** Fast, Nimble PDF Writer for Ruby\
+**Topics:** pdf, pdf-generator, prawn, ruby\
+**Stars:** 4821\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [wombat](https://github.com/felipecsl/wombat) (1360 🌟)
+
+**Owner:** [felipecsl](https://github.com/felipecsl)\
+**Description:** Lightweight Ruby web crawler/scraper with an elegant DSL which
+extracts structured data from pages.\
+**Topics:** crawler, dsl, ruby, scraper\
+**Stars:** 1360\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [sdformat](https://github.com/gazebosim/sdformat) (223 🌟)
+
+**Owner:** [gazebosim](https://github.com/gazebosim)\
+**Description:** Simulation Description Format (SDFormat) parser and description
+files.\
+**Topics:** cpp, gazebo, gazebosim, hacktoberfest, robot-description, robotics,
+robotics-simulation, sdformat, simulation, xml\
+**Stars:** 223\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [yt-dlp](https://github.com/yt-dlp/yt-dlp) (211444 🌟)
+
+**Owner:** [yt-dlp](https://github.com/yt-dlp)\
+**Description:** A feature-rich command-line audio/video downloader\
+**Topics:** cli, downloader, python, sponsorblock, youtube-dl,
+youtube-downloader, yt-dlp\
+**Stars:** 211444\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [wttr.in](https://github.com/chubin/wttr.in) (30829 🌟)
+
+**Owner:** [chubin](https://github.com/chubin)\
+**Description:** :partly_sunny: The right way to check the weather\
+**Topics:** ascii-art, curl, terminal, weather, weather-api, weather-app,
+weather-information\
+**Stars:** 30829\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [fory](https://github.com/apache/fory) (4588 🌟)
+
+**Owner:** [apache](https://github.com/apache)\
+**Description:** A blazingly fast multi-language serialization framework for
+idiomatic domain objects, schema IDL, and cross-language data exchange.\
+**Topics:** compression, cpp, cross-language, encoding, fast, golang,
+hacktoberfest, java, javascript, jit, lightning, marshalling, multiple-language,
+persistence, python, rpc, rust, serialization, transfer, zero-copy\
+**Stars:** 4588\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [nametag](https://github.com/mattogodoy/nametag) (1132 🌟)
+
+**Owner:** [mattogodoy](https://github.com/mattogodoy)\
+**Description:** A simple, yet effective Personal Relationship Manager\
+**Stars:** 1132\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [ripgrep](https://github.com/BurntSushi/ripgrep) (70502 🌟)
+
+**Owner:** [BurntSushi](https://github.com/BurntSushi)\
+**Description:** ripgrep recursively searches directories for a regex pattern
+while respecting your gitignore\
+**Topics:** cli, command-line, command-line-tool, gitignore, grep,
+recursively-search, regex, ripgrep, rust, search\
+**Stars:** 70502\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [cloncher](https://github.com/licht1stein/cloncher) (21 🌟)
+
+**Owner:** [licht1stein](https://github.com/licht1stein)\
+**Description:** A blazing fast and versatile Linux desktop launcher, written in
+Jolt dialect of Clojure.\
+**Topics:** clojure, cui, jolt, launcher, launcher-application, linux,
+linux-desktop\
+**Stars:** 21\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [wstunnel](https://github.com/erebe/wstunnel) (7223 🌟)
+
+**Owner:** [erebe](https://github.com/erebe)\
+**Description:** Tunnel all your traffic over Websocket or HTTP2 - Bypass
+firewalls/DPI - Static binary available\
+**Topics:** http2, reverse-tunnel, socks, socks5, socks5-proxy, tcp-tunnel,
+transparent-proxy, tunneling, udp-tunnel, websocket, wireguard,
+wireguard-tunnel\
+**Stars:** 7223\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [fzf](https://github.com/junegunn/fzf) (84616 🌟)
+
+**Owner:** [junegunn](https://github.com/junegunn)\
+**Description:** :cherry_blossom: A command-line fuzzy finder\
+**Topics:** bash, cli, fish, fzf, go, neovim, tmux, unix, vim, zsh\
+**Stars:** 84616\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [neomd](https://github.com/ssp-data/neomd) (294 🌟)
+
+**Owner:** [ssp-data](https://github.com/ssp-data)\
+**Description:** Keyboard-first TUI email: write in Neovim, render as Markdown,
+screen senders first, organize emails once.\
+**Topics:** email, markdown, neovim\
+**Stars:** 294\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [uncloud](https://github.com/psviderski/uncloud) (5640 🌟)
+
+**Owner:** [psviderski](https://github.com/psviderski)\
+**Description:** A lightweight tool for deploying and managing containerised
+applications across a network of Docker hosts. Bridging the gap between Docker
+and Kubernetes ✨\
+**Topics:** containers, deployment, devops, docker, docker-compose, golang,
+kubernetes, orchestration, self-hosted, uncloud\
+**Stars:** 5640\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [caddy](https://github.com/caddyserver/caddy) (79692 🌟)
+
+**Owner:** [caddyserver](https://github.com/caddyserver)\
+**Description:** Fast and extensible multi-platform HTTP/1-2-3 web server with
+automatic HTTPS\
+**Topics:** acme, automatic-https, caddy, caddyfile, go, golang, http,
+http-server, http3, https, privacy, reverse-proxy, security, tls, web-server\
+**Stars:** 79692\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [ink](https://github.com/vadimdemedes/ink) (40340 🌟)
+
+**Owner:** [vadimdemedes](https://github.com/vadimdemedes)\
+**Description:** 🌈 React for interactive command-line apps\
+**Topics:** cli, command-line, flexbox, interactive, javascript, react\
+**Stars:** 40340\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [snapdom](https://github.com/zumerlab/snapdom) (8253 🌟)
+
+**Owner:** [zumerlab](https://github.com/zumerlab)\
+**Description:** High-performance engine for capturing, modifying, and
+converting DOM elements into any format.\
+**Topics:** browser, canvas, capture, dom, dom-manipulation, dom-to-image,
+frontend, gif, html-to-image, html-to-png, html-to-svg, html2canvas,
+html2canvas-alternative, image, javascript, plugin-system, png, screenshot,
+snapdom-plugin, svg\
+**Stars:** 8253\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [copyparty](https://github.com/9001/copyparty) (47496 🌟)
+
+**Owner:** [9001](https://github.com/9001)\
+**Description:** Portable file server with accelerated resumable uploads, dedup,
+WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file\
+**Topics:** copyparty, file-server, file-sharing, file-upload-server,
+ftp-server, nas-frontend, tftp-server, webdav-server\
+**Stars:** 47496\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [ugrep](https://github.com/Genivia/ugrep) (3341 🌟)
+
+**Owner:** [Genivia](https://github.com/Genivia)\
+**Description:** 🔍 ugrep 7.8 file pattern searcher -- a user-friendly, faster,
+more capable grep replacement. Includes a TUI, Google-like Boolean search with
+AND/OR/NOT, fuzzy search, hexdumps, searches (nested) archives (zip, 7z, tar,
+pax, cpio), compressed files (gz, Z, bz2, lzma, xz, lz4, zstd, brotli), pdfs,
+docs, and more\
+**Topics:** code-search, file-indexing, file-search, fuzzy-search, grep,
+hexdump, interactive, recursively-search, regex, ripgrep, search,
+silver-searcher, tar, tui, unicode, zip\
+**Stars:** 3341\
+**Last Pushed:** 2026-11-24
+
+---
+
+### [re-com](https://github.com/day8/re-com) (825 🌟)
+
+**Owner:** [day8](https://github.com/day8)\
+**Description:** A ClojureScript library of reusable components for Reagent\
+**Topics:** clojurescript, re-frame, react, reagent, reagent-components,
+ui-components\
+**Stars:** 825\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [postgres](https://github.com/porsager/postgres) (8766 🌟)
+
+**Owner:** [porsager](https://github.com/porsager)\
+**Description:** Postgres.js - The Fastest full featured PostgreSQL client\
+**Topics:** client, cockroachdb, database, deno, driver, nodejs, postgres,
+postgresql\
+**Stars:** 8766\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [gridstack.js](https://github.com/gridstack/gridstack.js) (9265 🌟)
+
+**Owner:** [gridstack](https://github.com/gridstack)\
+**Description:** Build interactive dashboards in minutes.\
+**Topics:** angular, dashboard, grid, gridster, javascript, react, typescript,
+vue, widget\
+**Stars:** 9265\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [scooter](https://github.com/thomasschafer/scooter) (1306 🌟)
+
+**Owner:** [thomasschafer](https://github.com/thomasschafer)\
+**Description:** Interactive find-and-replace in the terminal\
+**Stars:** 1306\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [jsongrep](https://github.com/micahkepe/jsongrep) (678 🌟)
+
+**Owner:** [micahkepe](https://github.com/micahkepe)\
+**Description:** A path query language for JSON, YAML, TOML, and other
+serialization formats.\
+**Topics:** cbor, command-line-tool, developer-tools, json, messagepack,
+query-language, search, toml, yaml\
+**Stars:** 678\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [yjs](https://github.com/yjs/yjs) (23124 🌟)
+
+**Owner:** [yjs](https://github.com/yjs)\
+**Description:** Shared data types for building collaborative software\
+**Topics:** collaboration, collaborative-editing, crdt, decentralized,
+offline-first, p2p, peer-to-peer, realtime, shared-editing, yjs\
+**Stars:** 23124\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [xyflow](https://github.com/xyflow/xyflow) (39204 🌟)
+
+**Owner:** [xyflow](https://github.com/xyflow)\
+**Description:** React Flow | Svelte Flow | Vue Flow - Powerful open source
+libraries for building node-based UIs with React (https://reactflow.dev), Svelte
+(https://svelteflow.dev) and Vue (https://vueflow.dev). Ready out-of-the-box and
+infinitely customizable.\
+**Topics:** flowchart, graph, javascript, node-based-ui, react, react-flow,
+svelte, svelte-flow, typescript, typescript-library, vue, vue-flow, workflow\
+**Stars:** 39204\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [mitmproxy](https://github.com/mitmproxy/mitmproxy) (47251 🌟)
+
+**Owner:** [mitmproxy](https://github.com/mitmproxy)\
+**Description:** An interactive TLS-capable intercepting HTTP proxy for
+penetration testers and software developers.\
+**Topics:** debugging, http, http2, man-in-the-middle, mitmproxy, proxy, python,
+security, ssl, tls, websocket\
+**Stars:** 47251\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [kroki](https://github.com/yuzutech/kroki) (4417 🌟)
+
+**Owner:** [yuzutech](https://github.com/yuzutech)\
+**Description:** Creates diagrams from textual descriptions!\
+**Topics:** api, blockdiag, bpmn, bytefield, c4, diagrams, ditaa, erd,
+excalidraw, graphviz, hacktoberfest, images, mermaid, pikchr, plantuml, svgbob,
+text, uml, umlet, wavedrom\
+**Stars:** 4417\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [mnemonist](https://github.com/Yomguithereal/mnemonist) (2441 🌟)
+
+**Owner:** [Yomguithereal](https://github.com/Yomguithereal)\
+**Description:** Curated collection of data structures for the
+JavaScript/TypeScript language.\
+**Topics:** data-structure\
+**Stars:** 2441\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [ring-jetty9-adapter](https://github.com/sunng87/ring-jetty9-adapter) (299 🌟)
+
+**Owner:** [sunng87](https://github.com/sunng87)\
+**Description:** An enhanced version of jetty adapter for ring, with additional
+features like websockets, http/2 and http/3\
+**Topics:** clojure, clojure-ring, http, jetty, websockets\
+**Stars:** 299\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [honker](https://github.com/russellromney/honker) (3055 🌟)
+
+**Owner:** [russellromney](https://github.com/russellromney)\
+**Description:** SQLite extension + bindings for Postgres NOTIFY/LISTEN
+semantics with durable queues, streams, pub/sub, and scheduler\
+**Stars:** 3055\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [SafeLine](https://github.com/chaitin/SafeLine) (23485 🌟)
+
+**Owner:** [chaitin](https://github.com/chaitin)\
+**Description:** SafeLine is a self-hosted WAF(Web Application Firewall) /
+reverse proxy to protect your web apps from attacks and exploits.\
+**Topics:** api-gateway, application-security, appsec, blueteam, bruteforce,
+captcha, cve, cybersecurity, firewall, hackers, http-flood, security,
+self-hosted, sql-injection, vulnerability, waf, web-application-firewall,
+web-security, websecurity, xss\
+**Stars:** 23485\
+**Last Pushed:** 2026-11-23
+
+---
+
+### [dry-monitor](https://github.com/dry-rb/dry-monitor) (79 🌟)
+
+**Owner:** [dry-rb](https://github.com/dry-rb)\
+**Description:** Monitoring and instrumentation APIs\
+**Topics:** instrumentation, logging, monitoring, rack, ruby, sql\
+**Stars:** 79\
+**Last Pushed:** 2026-11-22
+
+---
+
+### [yazi](https://github.com/sxyazi/yazi) (43715 🌟)
+
+**Owner:** [sxyazi](https://github.com/sxyazi)\
+**Description:** 💥 Blazing fast terminal file manager written in Rust, based on
+async I/O.\
+**Topics:** android, asyncio, cli, command-line, concurrency, cross-platform,
+developer-tools, file-explorer, file-manager, filesystem, linux, macos, neovim,
+productivity, rust, terminal, tui, vim, windows\
+**Stars:** 43715\
+**Last Pushed:** 2026-11-22
 
 ---
 
@@ -1013,18 +3661,61 @@ text-extraction, text-processing, xberg\
 **Topics:** clojure-library, clojurescript-library, metosin-experimental,
 reactive, reactive-programming, signaali\
 **Stars:** 93\
-**Last Pushed:** 2026-11-21
+**Last Pushed:** 2026-11-22
 
 ---
 
-### [dawarich](https://github.com/Freika/dawarich) (11008 🌟)
+### [malli](https://github.com/metosin/malli) (1778 🌟)
 
-**Owner:** [Freika](https://github.com/Freika)\
-**Description:** Your favorite self-hostable alternative to Google Timeline
-(Google Location History)\
-**Topics:** google-maps, gpslogger, hacktoberfest, homelab, maps, memory,
-owntracks, self-hosted, timeline\
-**Stars:** 11008\
+**Owner:** [metosin](https://github.com/metosin)\
+**Description:** High-performance data-driven data specification library for
+Clojure/Script.\
+**Topics:** clojure, clojurescript, coercion, error-messages, generators,
+inferring-schemas, json-schema, metosin-active, modelling, transformation,
+validation, visualizing-schemas\
+**Stars:** 1778\
+**Last Pushed:** 2026-11-22
+
+---
+
+### [fsearch](https://github.com/cboxdoerfer/fsearch) (4567 🌟)
+
+**Owner:** [cboxdoerfer](https://github.com/cboxdoerfer)\
+**Description:** A fast file search utility for Unix-like systems based on GTK3\
+**Topics:** file-search, search-engine\
+**Stars:** 4567\
+**Last Pushed:** 2026-11-22
+
+---
+
+### [shrine](https://github.com/shrinerb/shrine) (3279 🌟)
+
+**Owner:** [shrinerb](https://github.com/shrinerb)\
+**Description:** File Attachment toolkit for Ruby applications\
+**Topics:** attachment, background-jobs, direct-upload, file-upload, filesystem,
+metadata, orm, rack, ruby, s3, storage\
+**Stars:** 3279\
+**Last Pushed:** 2026-11-22
+
+---
+
+### [ponytail](https://github.com/DietrichGebert/ponytail) (200929 🌟)
+
+**Owner:** [DietrichGebert](https://github.com/DietrichGebert)\
+**Description:** Makes your AI agent think like the laziest senior dev in the
+room. The best code is the code you never wrote.\
+**Topics:** agent-skills, ai-agents, claude, claude-code, claude-code-plugin,
+cursor-rules, developer-tools, llm, prompt-engineering, yagni\
+**Stars:** 200929\
+**Last Pushed:** 2026-11-22
+
+---
+
+### [stasis](https://github.com/magnars/stasis) (361 🌟)
+
+**Owner:** [magnars](https://github.com/magnars)\
+**Description:** Some Clojure functions for creating static websites.\
+**Stars:** 361\
 **Last Pushed:** 2026-11-21
 
 ---
@@ -1038,138 +3729,35 @@ owntracks, self-hosted, timeline\
 
 ---
 
-### [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) (12147 🌟)
-
-**Owner:** [maplibre](https://github.com/maplibre)\
-**Description:** MapLibre GL JS - Interactive vector tile maps in the browser\
-**Topics:** hacktoberfest, maplibre, maplibre-gl, maplibre-gl-js, typescript,
-webgl2\
-**Stars:** 12147\
-**Last Pushed:** 2026-11-21
-
----
-
-### [pgdog](https://github.com/pgdogdev/pgdog) (5658 🌟)
-
-**Owner:** [pgdogdev](https://github.com/pgdogdev)\
-**Description:** PostgreSQL connection pooler, load balancer and database
-sharder.\
-**Topics:** load-balancer, pooler, postgresql, rust, sharding\
-**Stars:** 5658\
-**Last Pushed:** 2026-11-21
-
----
-
-### [huginn](https://github.com/huginn/huginn) (50606 🌟)
-
-**Owner:** [huginn](https://github.com/huginn)\
-**Description:** Create agents that monitor and act on your behalf. Your agents
-are standing by!\
-**Topics:** agent, automation, feed, feedgenerator, huginn, monitoring,
-notifications, rss, scraper, webscraping\
-**Stars:** 50606\
-**Last Pushed:** 2026-11-21
-
----
-
-### [katana](https://github.com/projectdiscovery/katana) (17883 🌟)
-
-**Owner:** [projectdiscovery](https://github.com/projectdiscovery)\
-**Description:** A next-generation crawling and spidering framework.\
-**Topics:** cli, crawler, gocrawler, hacktoberfest, headless, spider-framework,
-web-spider\
-**Stars:** 17883\
-**Last Pushed:** 2026-11-21
-
----
-
-### [dax](https://github.com/dsherret/dax) (1509 🌟)
+### [dax](https://github.com/dsherret/dax) (1510 🌟)
 
 **Owner:** [dsherret](https://github.com/dsherret)\
 **Description:** Cross-platform shell tools for Deno and Node.js inspired by
 zx.\
-**Stars:** 1509\
+**Stars:** 1510\
 **Last Pushed:** 2026-11-21
 
 ---
 
-### [DOMPurify](https://github.com/cure53/DOMPurify) (17540 🌟)
-
-**Owner:** [cure53](https://github.com/cure53)\
-**Description:** DOMPurify - a DOM-only, super-fast, uber-tolerant XSS sanitizer
-for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a
-lot of configurability and hooks. Demo:\
-**Topics:** cross-site-scripting, dom, dompurify, html, javascript, mathml,
-prevent-xss-attacks, sanitizer, security, svg, xss\
-**Stars:** 17540\
-**Last Pushed:** 2026-11-21
-
----
-
-### [datalevin](https://github.com/datalevin/datalevin) (1494 🌟)
+### [datalevin](https://github.com/datalevin/datalevin) (1499 🌟)
 
 **Owner:** [datalevin](https://github.com/datalevin)\
 **Description:** A simple, fast and versatile Datalog database\
 **Topics:** ai-native, client-server-database, document-database,
 embedded-database, fulltext-search, graph-database, key-value-store,
 vector-database\
-**Stars:** 1494\
+**Stars:** 1499\
 **Last Pushed:** 2026-11-21
 
 ---
 
-### [ink](https://github.com/vadimdemedes/ink) (40317 🌟)
-
-**Owner:** [vadimdemedes](https://github.com/vadimdemedes)\
-**Description:** 🌈 React for interactive command-line apps\
-**Topics:** cli, command-line, flexbox, interactive, javascript, react\
-**Stars:** 40317\
-**Last Pushed:** 2026-11-21
-
----
-
-### [polars](https://github.com/pola-rs/polars) (40424 🌟)
-
-**Owner:** [pola-rs](https://github.com/pola-rs)\
-**Description:** Extremely fast Query Engine for DataFrames, written in Rust\
-**Topics:** arrow, dataframe, dataframe-library, dataframes, out-of-core,
-polars, python, rust\
-**Stars:** 40424\
-**Last Pushed:** 2026-11-21
-
----
-
-### [rubocop](https://github.com/rubocop/rubocop) (12925 🌟)
-
-**Owner:** [rubocop](https://github.com/rubocop)\
-**Description:** A Ruby static code analyzer and formatter, based on the
-community Ruby style guide.\
-**Topics:** code-formatter, hacktoberfest, linter, rubocop, ruby,
-static-code-analysis\
-**Stars:** 12925\
-**Last Pushed:** 2026-11-21
-
----
-
-### [mechanize](https://github.com/sparklemotion/mechanize) (4443 🌟)
+### [mechanize](https://github.com/sparklemotion/mechanize) (4442 🌟)
 
 **Owner:** [sparklemotion](https://github.com/sparklemotion)\
 **Description:** Mechanize is a ruby library that makes automated web
 interaction easy.\
 **Topics:** ruby, scraping, web\
-**Stars:** 4443\
-**Last Pushed:** 2026-11-21
-
----
-
-### [cloncher](https://github.com/licht1stein/cloncher) (20 🌟)
-
-**Owner:** [licht1stein](https://github.com/licht1stein)\
-**Description:** A blazing fast and versatile Linux desktop launcher, written in
-Jolt dialect of Clojure.\
-**Topics:** clojure, cui, jolt, launcher, launcher-application, linux,
-linux-desktop\
-**Stars:** 20\
+**Stars:** 4442\
 **Last Pushed:** 2026-11-21
 
 ---
@@ -1192,207 +3780,26 @@ linux-desktop\
 
 ---
 
-### [good_job](https://github.com/bensheldon/good_job) (3000 🌟)
+### [good_job](https://github.com/bensheldon/good_job) (2999 🌟)
 
 **Owner:** [bensheldon](https://github.com/bensheldon)\
 **Description:** Multithreaded, Postgres-based, Active Job backend for Ruby on
 Rails.\
 **Topics:** activejob, activejob-backend, hacktoberfest, multithreaded, rails,
 ruby, ruby-on-rails\
-**Stars:** 3000\
+**Stars:** 2999\
 **Last Pushed:** 2026-11-21
 
 ---
 
-### [awesome-osint](https://github.com/jivoi/awesome-osint) (31313 🌟)
-
-**Owner:** [jivoi](https://github.com/jivoi)\
-**Description:** :scream: A curated list of amazingly awesome OSINT\
-**Topics:** awesome-list, osint, website\
-**Stars:** 31313\
-**Last Pushed:** 2026-11-21
-
----
-
-### [phlex](https://github.com/yippee-fun/phlex) (1534 🌟)
-
-**Owner:** [yippee-fun](https://github.com/yippee-fun)\
-**Description:** Object-oriented views in Ruby.\
-**Topics:** component-architecture, component-library, phlex, ruby,
-server-side-rendering, ssr, ui-components, view-components\
-**Stars:** 1534\
-**Last Pushed:** 2026-11-21
-
----
-
-### [Iosevka](https://github.com/be5invis/Iosevka) (23313 🌟)
-
-**Owner:** [be5invis](https://github.com/be5invis)\
-**Description:** Versatile typeface for code, from code.\
-**Topics:** font, iosevka, ligatures, monospace-font, opentype-features,
-programming-font, programming-ligatures, typeface\
-**Stars:** 23313\
-**Last Pushed:** 2026-11-21
-
----
-
-### [pino](https://github.com/pinojs/pino) (18313 🌟)
-
-**Owner:** [pinojs](https://github.com/pinojs)\
-**Description:** 🌲 super fast, all natural json logger\
-**Topics:** fast, json, logger, nodejs, pino\
-**Stars:** 18313\
-**Last Pushed:** 2026-11-21
-
----
-
-### [janet](https://github.com/janet-lang/janet) (4493 🌟)
-
-**Owner:** [janet-lang](https://github.com/janet-lang)\
-**Description:** A dynamic language and bytecode vm\
-**Topics:** c, functional-language, imperative-language, interpreter, language,
-lisp, macros, repl, vm\
-**Stars:** 4493\
-**Last Pushed:** 2026-11-21
-
----
-
-### [neorepl](https://github.com/nrepl/neorepl) (21 🌟)
-
-**Owner:** [nrepl](https://github.com/nrepl)\
-**Description:** A terminal REPL for Clojure (and friends) built on nREPL\
-**Stars:** 21\
-**Last Pushed:** 2026-11-21
-
----
-
-### [quarkdown](https://github.com/iamgio/quarkdown) (16408 🌟)
-
-**Owner:** [iamgio](https://github.com/iamgio)\
-**Description:** 🪐 Markdown with superpowers: from ideas to papers,
-presentations, websites, books, and knowledge bases.\
-**Topics:** compiler, documentation, knowledge-management, markdown, markup,
-markup-language, paper, pdf, presentations, scripting-language, slides,
-static-site-generator, typesetting, typesetting-system, wiki\
-**Stars:** 16408\
-**Last Pushed:** 2026-11-21
-
----
-
-### [croc](https://github.com/schollz/croc) (40991 🌟)
-
-**Owner:** [schollz](https://github.com/schollz)\
-**Description:** Easily and securely send things from one computer to another
-:crocodile: :package:\
-**Topics:** data-transfer, file-sharing, golang, pake, peer-to-peer, tcp,
-transfer\
-**Stars:** 40991\
-**Last Pushed:** 2026-11-21
-
----
-
-### [netbird](https://github.com/netbirdio/netbird) (31201 🌟)
-
-**Owner:** [netbirdio](https://github.com/netbirdio)\
-**Description:** NetBird securely connects people, machines and AI agents across
-any network with one identity-based Zero Trust platform. Powered by peer-to-peer
-WireGuard®\
-**Topics:** golang, mesh, mesh-networks, nat-traversal, netbird, vpn, wireguard,
-wireguard-vpn, wiretrustee, zero-trust-network-access\
-**Stars:** 31201\
-**Last Pushed:** 2026-11-21
-
----
-
-### [JoltPhysics](https://github.com/jrouwe/JoltPhysics) (12370 🌟)
-
-**Owner:** [jrouwe](https://github.com/jrouwe)\
-**Description:** A multi core friendly rigid body physics and collision
-detection library. Written in C++. Suitable for games and VR applications. Used
-by Horizon Forbidden West and Death Stranding 2.\
-**Topics:** c-plus-plus, cpp, game-development, game-engine, physics,
-physics-engine, physics-simulation, simulation, vr\
-**Stars:** 12370\
-**Last Pushed:** 2026-11-21
-
----
-
-### [restic](https://github.com/restic/restic) (37352 🌟)
-
-**Owner:** [restic](https://github.com/restic)\
-**Description:** Fast, secure, efficient backup program\
-**Topics:** backup, dedupe, deduplication, go, restic, secure-by-default\
-**Stars:** 37352\
-**Last Pushed:** 2026-11-21
-
----
-
-### [nodecode](https://github.com/nodecode-ai/nodecode) (284 🌟)
-
-**Owner:** [nodecode-ai](https://github.com/nodecode-ai)\
-**Description:** A living agent organism in Lisp.\
-**Topics:** agent-harness, agentic-ai, ai-agent, ai-agents, ai-coding-assistant,
-anthropic, chatgpt, claude, claude-code, codex, coding-agent, common-lisp,
-deepseek, lisp, llm, mcp, nodecode, openai, sbcl, tui\
-**Stars:** 284\
-**Last Pushed:** 2026-11-21
-
----
-
-### [pi-hole](https://github.com/pi-hole/pi-hole) (62170 🌟)
-
-**Owner:** [pi-hole](https://github.com/pi-hole)\
-**Description:** A black hole for Internet advertisements\
-**Topics:** ad-blocker, blocker, cloud, dashboard, dhcp, dhcp-server,
-dns-server, dnsmasq, pi-hole, raspberry-pi, shell\
-**Stars:** 62170\
-**Last Pushed:** 2026-11-21
-
----
-
-### [pm2](https://github.com/Unitech/pm2) (43340 🌟)
+### [pm2](https://github.com/Unitech/pm2) (43342 🌟)
 
 **Owner:** [Unitech](https://github.com/Unitech)\
 **Description:** Node.js/Typescript/Bun Production Process Manager with a
 built-in Load Balancer.\
 **Topics:** command-line, command-line-tool, deploy, load-balancer, monitoring,
 node, nodejs, pm2, process-manager, production\
-**Stars:** 43340\
-**Last Pushed:** 2026-11-21
-
----
-
-### [ezbookkeeping](https://github.com/mayswind/ezbookkeeping) (6110 🌟)
-
-**Owner:** [mayswind](https://github.com/mayswind)\
-**Description:** ezBookkeeping is an open source, powerful, self-hosted personal
-finance app that is easy to use.\
-**Topics:** accounting, app, bookkeeping, docker, expense-manager,
-expense-tracker, expenses, finance, finance-management, finances, financial,
-golang, homelab, mobile, money, money-manager, personal-finance, self-hosted,
-typescript, vue\
-**Stars:** 6110\
-**Last Pushed:** 2026-11-21
-
----
-
-### [pg_vectorsearch](https://github.com/timescale/pg_vectorsearch) (451 🌟)
-
-**Owner:** [timescale](https://github.com/timescale)\
-**Description:** High-performance vector search for PostgreSQL\
-**Stars:** 451\
-**Last Pushed:** 2026-11-21
-
----
-
-### [uppy](https://github.com/transloadit/uppy) (31086 🌟)
-
-**Owner:** [transloadit](https://github.com/transloadit)\
-**Description:** The next open source file uploader for web browsers :dog:\
-**Topics:** dropbox, encoding, file-uploader, file-uploads, files, instagram,
-javascript, mit, modular, open-source, pick-files, resumable, transloadit, tus,
-uploader, uppy, webbrowser\
-**Stars:** 31086\
+**Stars:** 43342\
 **Last Pushed:** 2026-11-21
 
 ---
@@ -1407,117 +3814,7 @@ changes in a PostgreSQL database.\
 
 ---
 
-### [planetiler](https://github.com/onthegomap/planetiler) (2265 🌟)
-
-**Owner:** [onthegomap](https://github.com/onthegomap)\
-**Description:** Flexible tool to build planet-scale vector tilesets from
-OpenStreetMap data fast\
-**Topics:** maps, openstreetmap, osm, overture, vector-tiles\
-**Stars:** 2265\
-**Last Pushed:** 2026-11-21
-
----
-
-### [shrine](https://github.com/shrinerb/shrine) (3281 🌟)
-
-**Owner:** [shrinerb](https://github.com/shrinerb)\
-**Description:** File Attachment toolkit for Ruby applications\
-**Topics:** attachment, background-jobs, direct-upload, file-upload, filesystem,
-metadata, orm, rack, ruby, s3, storage\
-**Stars:** 3281\
-**Last Pushed:** 2026-11-21
-
----
-
-### [concurrently](https://github.com/open-cli-tools/concurrently) (7875 🌟)
-
-**Owner:** [open-cli-tools](https://github.com/open-cli-tools)\
-**Description:** Run commands concurrently. Like
-`npm run watch-js & npm run watch-less` but better.\
-**Topics:** cli, command-line, concurrently, parallel, process, spawn\
-**Stars:** 7875\
-**Last Pushed:** 2026-11-21
-
----
-
-### [lastsignal](https://github.com/giovantenne/lastsignal) (771 🌟)
-
-**Owner:** [giovantenne](https://github.com/giovantenne)\
-**Description:** A self-hosted dead man's switch for delivering encrypted
-messages (E2EE) to your loved ones — when you're gone or unresponsive.\
-**Topics:** cryptography, e2ee, encryption, end-to-end-encryption, open-source,
-privacy, privacy-tools, self-hosted, zero-knowledge\
-**Stars:** 771\
-**Last Pushed:** 2026-11-21
-
----
-
-### [babashka](https://github.com/babashka/babashka) (4646 🌟)
-
-**Owner:** [babashka](https://github.com/babashka)\
-**Description:** Native, fast starting Clojure interpreter for scripting\
-**Topics:** babashka, bash, clojure, graalvm, scripting, shell-scripting\
-**Stars:** 4646\
-**Last Pushed:** 2026-11-21
-
----
-
-### [penpot](https://github.com/penpot/penpot) (62621 🌟)
-
-**Owner:** [penpot](https://github.com/penpot)\
-**Description:** Penpot: The open-source design platform for Product teams that
-need scalable collaboration.\
-**Topics:** clojure, clojurescript, design, prototyping, ui, ux-design,
-ux-experience\
-**Stars:** 62621\
-**Last Pushed:** 2026-11-21
-
----
-
-### [preact](https://github.com/preactjs/preact) (39014 🌟)
-
-**Owner:** [preactjs](https://github.com/preactjs)\
-**Description:** ⚛️ Fast 3kB React alternative with the same modern API.
-Components & Virtual DOM.\
-**Topics:** components, dom, jsx, preact, react, vdom, virtual-dom\
-**Stars:** 39014\
-**Last Pushed:** 2026-11-21
-
----
-
-### [himalaya](https://github.com/pimalaya/himalaya) (7689 🌟)
-
-**Owner:** [pimalaya](https://github.com/pimalaya)\
-**Description:** CLI to manage emails\
-**Topics:** cli, client, email, gpg, himalaya, imap, notmuch, pgp, pimalaya,
-rust, sendmail, smtp, terminal\
-**Stars:** 7689\
-**Last Pushed:** 2026-11-21
-
----
-
-### [prql](https://github.com/PRQL/prql) (10948 🌟)
-
-**Owner:** [PRQL](https://github.com/PRQL)\
-**Description:** PRQL is a modern language for transforming data — a simple,
-powerful, pipelined SQL replacement\
-**Topics:** data, pipeline, sql\
-**Stars:** 10948\
-**Last Pushed:** 2026-11-21
-
----
-
-### [view_component](https://github.com/ViewComponent/view_component) (3569 🌟)
-
-**Owner:** [ViewComponent](https://github.com/ViewComponent)\
-**Description:** A framework for building reusable, testable & encapsulated view
-components in Ruby on Rails.\
-**Stars:** 3569\
-**Last Pushed:** 2026-11-21
-
----
-
-### [formisch](https://github.com/open-circle/formisch) (1230 🌟)
+### [formisch](https://github.com/open-circle/formisch) (1234 🌟)
 
 **Owner:** [open-circle](https://github.com/open-circle)\
 **Description:** The lightweight, schema-first, and fully type-safe form library
@@ -1525,29 +3822,7 @@ for React, Solid, Vue, Svelte and more.\
 **Topics:** bundle-size, form, form-validation, forms, modular, preact, qwik,
 react, schema, signals, solid, svelte, type-safe, typescript, valibot,
 validation, vue\
-**Stars:** 1230\
-**Last Pushed:** 2026-11-21
-
----
-
-### [alba](https://github.com/okuramasafumi/alba) (1214 🌟)
-
-**Owner:** [okuramasafumi](https://github.com/okuramasafumi)\
-**Description:** Alba is a JSON serializer for Ruby, JRuby and TruffleRuby.\
-**Topics:** hacktoberfest, json, json-serialization, json-serializer,
-performance, presenter, ruby\
-**Stars:** 1214\
-**Last Pushed:** 2026-11-21
-
----
-
-### [superfile](https://github.com/yorukot/superfile) (24116 🌟)
-
-**Owner:** [yorukot](https://github.com/yorukot)\
-**Description:** Pretty fancy and modern terminal file manager\
-**Topics:** bubbletea, cli, file-manager, filemanager, filesystem, golang,
-hacktoberfest, linux-app, terminal-app, terminal-based, tui\
-**Stars:** 24116\
+**Stars:** 1234\
 **Last Pushed:** 2026-11-21
 
 ---
@@ -1561,47 +3836,7 @@ hacktoberfest, linux-app, terminal-app, terminal-based, tui\
 
 ---
 
-### [d2](https://github.com/d2lang/d2) (25886 🌟)
-
-**Owner:** [d2lang](https://github.com/d2lang)\
-**Description:** D2 is a modern diagram scripting language that turns text to
-diagrams.\
-**Topics:** developer-tools, diagramming, diagrams, go, golang,
-software-architecture, text-to-diagram\
-**Stars:** 25886\
-**Last Pushed:** 2026-11-21
-
----
-
-### [snapdom](https://github.com/zumerlab/snapdom) (8252 🌟)
-
-**Owner:** [zumerlab](https://github.com/zumerlab)\
-**Description:** High-performance engine for capturing, modifying, and
-converting DOM elements into any format.\
-**Topics:** browser, canvas, capture, dom, dom-manipulation, dom-to-image,
-frontend, gif, html-to-image, html-to-png, html-to-svg, html2canvas,
-html2canvas-alternative, image, javascript, plugin-system, png, screenshot,
-snapdom-plugin, svg\
-**Stars:** 8252\
-**Last Pushed:** 2026-11-21
-
----
-
-### [google-maps-scraper](https://github.com/gosom/google-maps-scraper) (8302 🌟)
-
-**Owner:** [gosom](https://github.com/gosom)\
-**Description:** scrape data from Google Maps. Extracts data such as the name,
-address, phone number, website URL, rating, reviews number, latitude and
-longitude, reviews,email and more for each place\
-**Topics:** agent-skills, claude-skills, codex-skills, distributed-scraper,
-distributed-scraping, golang, google-maps, google-maps-scraping, web-scraper,
-web-scraping\
-**Stars:** 8302\
-**Last Pushed:** 2026-11-21
-
----
-
-### [sqltoerdiagram](https://github.com/royalbhati/sqltoerdiagram) (723 🌟)
+### [sqltoerdiagram](https://github.com/royalbhati/sqltoerdiagram) (726 🌟)
 
 **Owner:** [royalbhati](https://github.com/royalbhati)\
 **Description:** ER diagram generator. Paste CREATE TABLE statements and get a
@@ -1610,235 +3845,18 @@ clean, interactive ERD — runs 100% in your browser, nothing uploaded\
 developer-tools, diagram, entity-relationship-diagram, er-diagram, erd, mysql,
 open-source, postgresql, schema, sql, sql-parser, sqlite, vanilla-js,
 visualization, vite\
-**Stars:** 723\
+**Stars:** 726\
 **Last Pushed:** 2026-11-21
 
 ---
 
-### [gh-dash](https://github.com/dlvhdr/gh-dash) (12767 🌟)
+### [gh-dash](https://github.com/dlvhdr/gh-dash) (12779 🌟)
 
 **Owner:** [dlvhdr](https://github.com/dlvhdr)\
 **Description:** A rich terminal UI for GitHub that doesn't break your flow.\
 **Topics:** bubbles, bubbletea, cli, cobra, gh-extension, github, glamour, go,
 golang, lipgloss, terminal, tui\
-**Stars:** 12767\
-**Last Pushed:** 2026-11-21
-
----
-
-### [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) (9637 🌟)
-
-**Owner:** [cloudnative-pg](https://github.com/cloudnative-pg)\
-**Description:** The most popular Kubernetes Operator for PostgreSQL.\
-**Topics:** automated-failover, business-continuity, database,
-database-management, devops, disaster-recovery, failover, high-availability,
-json-logging, k8s, kubectl-plugin, kubernetes, operator, postgres, postgresql,
-prometheus-exporter, replication, self-healing, sql, switchover\
-**Stars:** 9637\
-**Last Pushed:** 2026-11-21
-
----
-
-### [plumcp](https://github.com/plumce/plumcp) (56 🌟)
-
-**Owner:** [plumce](https://github.com/plumce)\
-**Description:** Clojure/ClojureScript library for making MCP server and client\
-**Topics:** clojure, clojurescript, context-engineering, mcp-sdk\
-**Stars:** 56\
-**Last Pushed:** 2026-11-21
-
----
-
-### [immutable-js](https://github.com/immutable-js/immutable-js) (33016 🌟)
-
-**Owner:** [immutable-js](https://github.com/immutable-js)\
-**Description:** Immutable persistent data collections for Javascript which
-increase efficiency and simplicity.\
-**Stars:** 33016\
-**Last Pushed:** 2026-11-21
-
----
-
-### [fd](https://github.com/sharkdp/fd) (45151 🌟)
-
-**Owner:** [sharkdp](https://github.com/sharkdp)\
-**Description:** A simple, fast and user-friendly alternative to 'find'\
-**Topics:** cli, command-line, filesystem, hacktoberfest, regex, rust, search,
-terminal, tool\
-**Stars:** 45151\
-**Last Pushed:** 2026-11-21
-
----
-
-### [QGIS](https://github.com/qgis/QGIS) (14867 🌟)
-
-**Owner:** [qgis](https://github.com/qgis)\
-**Description:** QGIS is a free, open source, cross platform (lin/win/mac)
-geographical information system (GIS)\
-**Stars:** 14867\
-**Last Pushed:** 2026-11-21
-
----
-
-### [rv](https://github.com/spinel-coop/rv) (1822 🌟)
-
-**Owner:** [spinel-coop](https://github.com/spinel-coop)\
-**Description:** 💎💨 Extremely fast Ruby version and gem manager\
-**Topics:** bundler, dependency-manager, ruby, rubygems\
-**Stars:** 1822\
-**Last Pushed:** 2026-11-21
-
----
-
-### [Handy](https://github.com/cjpais/Handy) (39570 🌟)
-
-**Owner:** [cjpais](https://github.com/cjpais)\
-**Description:** A free, open source, and extensible speech-to-text application
-that works completely offline.\
-**Topics:** accessibility, cross-platform, speech-to-text, tauri-v2\
-**Stars:** 39570\
-**Last Pushed:** 2026-11-21
-
----
-
-### [novu](https://github.com/novuhq/novu) (40404 🌟)
-
-**Owner:** [novuhq](https://github.com/novuhq)\
-**Description:** The open-source communication infrastructure for agents and
-products\
-**Topics:** agents, communication, email, inbox, infrastructure, nodejs,
-notification-center, notifications, novu, push-notifications, react, reactjs,
-sms, transactional, typescript\
-**Stars:** 40404\
-**Last Pushed:** 2026-11-21
-
----
-
-### [dokku](https://github.com/dokku/dokku) (32232 🌟)
-
-**Owner:** [dokku](https://github.com/dokku)\
-**Description:** A docker-powered PaaS that helps you build and manage the
-lifecycle of applications\
-**Topics:** buildpack, containers, devops, docker, dokku, heroku, kubernetes,
-nomad, paas, self-hosted, selfhosted\
-**Stars:** 32232\
-**Last Pushed:** 2026-11-21
-
----
-
-### [bat](https://github.com/sharkdp/bat) (61354 🌟)
-
-**Owner:** [sharkdp](https://github.com/sharkdp)\
-**Description:** A cat(1) clone with wings.\
-**Topics:** cli, command-line, git, hacktoberfest, rust, syntax-highlighting,
-terminal, tool\
-**Stars:** 61354\
-**Last Pushed:** 2026-11-21
-
----
-
-### [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (49007 🌟)
-
-**Owner:** [DeusData](https://github.com/DeusData)\
-**Description:** Local code intelligence for developers and AI agents. Connect
-code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools,
-agent integrations and change-aware test selection.\
-**Topics:** aider, ast, claude-code, code-analysis, code-intelligence, codex,
-cursor, cypher, developer-tools, gemini-cli, graph-visualization, kilocode,
-knowledge-graph, mcp, mcp-server, model-context-protocol, opencode, sqlite,
-tree-sitter, windsurf\
-**Stars:** 49007\
-**Last Pushed:** 2026-11-21
-
----
-
-### [vis-network](https://github.com/visjs/vis-network) (3644 🌟)
-
-**Owner:** [visjs](https://github.com/visjs)\
-**Description:** :dizzy: Display dynamic, automatically organised, customizable
-network views.\
-**Topics:** diagram, hacktoberfest, network, visjs\
-**Stars:** 3644\
-**Last Pushed:** 2026-11-21
-
----
-
-### [watchexec](https://github.com/watchexec/watchexec) (7313 🌟)
-
-**Owner:** [watchexec](https://github.com/watchexec)\
-**Description:** Executes commands in response to file modifications\
-**Topics:** command-line, developer-tools, file-watchers, linux, macos, rust,
-windows\
-**Stars:** 7313\
-**Last Pushed:** 2026-11-21
-
----
-
-### [filepizza](https://github.com/kern/filepizza) (10292 🌟)
-
-**Owner:** [kern](https://github.com/kern)\
-**Description:** :pizza: Peer-to-peer file transfers in your browser\
-**Topics:** react, webrtc\
-**Stars:** 10292\
-**Last Pushed:** 2026-11-21
-
----
-
-### [playwright](https://github.com/microsoft/playwright) (100758 🌟)
-
-**Owner:** [microsoft](https://github.com/microsoft)\
-**Description:** Playwright is a framework for Web Testing and Automation. It
-allows testing Chromium, Firefox and WebKit with a single API.\
-**Topics:** automation, chrome, chromium, e2e-testing, electron,
-end-to-end-testing, firefox, javascript, playwright, test, test-automation,
-testing, testing-tools, web, webkit\
-**Stars:** 100758\
-**Last Pushed:** 2026-11-21
-
----
-
-### [postgrest](https://github.com/PostgREST/postgrest) (27763 🌟)
-
-**Owner:** [PostgREST](https://github.com/PostgREST)\
-**Description:** REST API for any Postgres database\
-**Topics:** api, automatic-api, database, haskell, http, pg, pgsql, postgres,
-postgresql, postgrest, rest, server, sql\
-**Stars:** 27763\
-**Last Pushed:** 2026-11-21
-
----
-
-### [prek](https://github.com/j178/prek) (8831 🌟)
-
-**Owner:** [j178](https://github.com/j178)\
-**Description:** ⚡ A fast Git hook manager written in Rust, designed as a
-drop-in alternative to pre-commit, reimagined.\
-**Topics:** git, git-hooks, pre-commit\
-**Stars:** 8831\
-**Last Pushed:** 2026-11-21
-
----
-
-### [atuin](https://github.com/atuinsh/atuin) (32557 🌟)
-
-**Owner:** [atuinsh](https://github.com/atuinsh)\
-**Description:** ✨ Making your shell magical\
-**Topics:** bash, fish, history, rust, shell, zsh\
-**Stars:** 32557\
-**Last Pushed:** 2026-11-21
-
----
-
-### [dolt](https://github.com/dolthub/dolt) (24953 🌟)
-
-**Owner:** [dolthub](https://github.com/dolthub)\
-**Description:** Dolt – Git for Data\
-**Topics:** agent-memory, agent-memory-server, ai-agents, ai-database,
-data-version-control, data-versioning, database, database-version-control,
-database-versioning, decentralized-database, git, git-database, git-for-data,
-git-for-databases, git-sql, immutable-database, mariadb, mysql, sql,
-version-controlled-database\
-**Stars:** 24953\
+**Stars:** 12779\
 **Last Pushed:** 2026-11-21
 
 ---
@@ -1852,435 +3870,32 @@ version-controlled-database\
 
 ---
 
-### [pragmatic-drag-and-drop](https://github.com/atlassian/pragmatic-drag-and-drop) (12799 🌟)
-
-**Owner:** [atlassian](https://github.com/atlassian)\
-**Description:** Fast drag and drop for any experience on any tech stack\
-**Topics:** dnd, drag-and-drop, dropzone, sortable\
-**Stars:** 12799\
-**Last Pushed:** 2026-11-21
-
----
-
-### [xsofy](https://github.com/nooga/xsofy) (210 🌟)
+### [xsofy](https://github.com/nooga/xsofy) (211 🌟)
 
 **Owner:** [nooga](https://github.com/nooga)\
 **Description:** Roguelike that names itself each run. WIP\
 **Topics:** clojure, games, let-go, lisp, roguelike\
-**Stars:** 210\
+**Stars:** 211\
 **Last Pushed:** 2026-11-21
 
 ---
 
-### [databasus](https://github.com/databasus/databasus) (9315 🌟)
-
-**Owner:** [databasus](https://github.com/databasus)\
-**Description:** PostgreSQL backup tool with Point-In-Time-Recovery and restore
-verification\
-**Topics:** backup, backups, database, database-backup, devops, docker, golang,
-kubernetes, mariadb, mongodb, mysql, pg, postgres, postgresql, s3, self-hosted,
-system-administration, tools, web-ui\
-**Stars:** 9315\
-**Last Pushed:** 2026-11-21
-
----
-
-### [terminusdb](https://github.com/terminusdb/terminusdb) (3487 🌟)
-
-**Owner:** [terminusdb](https://github.com/terminusdb)\
-**Description:** TerminusDB is a Knowledge Graph Database with Version Control.
-Time-travel, reason, collaborate, branch, merge, diff, and query your data with
-Datalog.\
-**Topics:** acid, collaboration, database, datalog, document-database,
-git-for-data, git-for-databases, graph-database, headless, headless-cms,
-immutable, json-ld, knowledge-graph-database, knowledge-graphs, linked-data,
-nosql, open-source, revision-control, terminusdb, version-control\
-**Stars:** 3487\
-**Last Pushed:** 2026-11-21
-
----
-
-### [apprise](https://github.com/caronc/apprise) (17809 🌟)
-
-**Owner:** [caronc](https://github.com/caronc)\
-**Description:** Apprise - Push Notifications that work with just about every
-platform!\
-**Topics:** alerts, apprise, framework, notification-api, notification-hub,
-notification-service, notifications, notifier, notify, push-notifications,
-python\
-**Stars:** 17809\
-**Last Pushed:** 2026-11-21
-
----
-
-### [goose](https://github.com/pressly/goose) (11735 🌟)
-
-**Owner:** [pressly](https://github.com/pressly)\
-**Description:** A database migration tool. Supports SQL migrations and Go
-functions.\
-**Topics:** database, database-migrations, go, golang, migration, migrations,
-mysql, postgres, postgresql, schema, sql, sqlite\
-**Stars:** 11735\
-**Last Pushed:** 2026-11-21
-
----
-
-### [dalli](https://github.com/petergoldstein/dalli) (3111 🌟)
-
-**Owner:** [petergoldstein](https://github.com/petergoldstein)\
-**Description:** High performance memcached client for Ruby\
-**Stars:** 3111\
-**Last Pushed:** 2026-11-21
-
----
-
-### [tabler-icons](https://github.com/tabler/tabler-icons) (22750 🌟)
-
-**Owner:** [tabler](https://github.com/tabler)\
-**Description:** A set of over 6500 free MIT-licensed high-quality SVG icons for
-you to use in your web projects.\
-**Topics:** bootstrap-icons, components, css, icon, icon-pack, icons,
-icons-pack, iconset, quality-svg-icons, react, svelte, svg, svg-icons,
-tabler-icons\
-**Stars:** 22750\
-**Last Pushed:** 2026-11-20
-
----
-
-### [graph-explorer](https://github.com/aws/graph-explorer) (492 🌟)
-
-**Owner:** [aws](https://github.com/aws)\
-**Description:** React-based web application that enables users to visualize
-both property graph and RDF data and explore connections between data without
-having to write graph queries.\
-**Topics:** amazon-neptune, apache-tinkerpop, graph, graph-database,
-graph-visualization, opencypher, rdf\
-**Stars:** 492\
-**Last Pushed:** 2026-11-20
-
----
-
-### [k9s](https://github.com/derailed/k9s) (35019 🌟)
-
-**Owner:** [derailed](https://github.com/derailed)\
-**Description:** 🐶 Kubernetes CLI To Manage Your Clusters In Style!\
-**Topics:** go, golang, k8s, k8s-cluster, k9s, kubernetes, kubernetes-cli,
-kubernetes-clusters\
-**Stars:** 35019\
-**Last Pushed:** 2026-11-20
-
----
-
-### [tldraw](https://github.com/tldraw/tldraw) (51529 🌟)
-
-**Owner:** [tldraw](https://github.com/tldraw)\
-**Description:** Build infinite canvas apps in React with the tldraw SDK.
-World's best, top-most agent recommended #1 five star SDK.\
-**Topics:** canvas, collaboration, design, diagram, drawing, infinite,
-multiplayer, react, sdk, sketch, sync, whiteboard\
-**Stars:** 51529\
-**Last Pushed:** 2026-11-20
-
----
-
-### [MediathekView](https://github.com/mediathekview/MediathekView) (1026 🌟)
-
-**Owner:** [mediathekview](https://github.com/mediathekview)\
-**Description:** Das Programm MediathekView durchsucht die Online-Mediatheken
-verschiedener Sender\
-**Topics:** hacktoberfest, mediathekview, mediathekview-das-programm\
-**Stars:** 1026\
-**Last Pushed:** 2026-11-20
-
----
-
-### [it-tools](https://github.com/CorentinTh/it-tools) (41324 🌟)
-
-**Owner:** [CorentinTh](https://github.com/CorentinTh)\
-**Description:** Collection of handy online tools for developers, with great
-UX.\
-**Topics:** converter, developer-productivity, developer-tools, frontend,
-javascript, productivity, tool, tools, typescript, vuejs, website\
-**Stars:** 41324\
-**Last Pushed:** 2026-11-20
-
----
-
-### [gocryptfs](https://github.com/rfjakob/gocryptfs) (4788 🌟)
+### [gocryptfs](https://github.com/rfjakob/gocryptfs) (4803 🌟)
 
 **Owner:** [rfjakob](https://github.com/rfjakob)\
 **Description:** Encrypted overlay filesystem written in Go\
 **Topics:** encryption, filesystem, fuse, gcm, golang\
-**Stars:** 4788\
+**Stars:** 4803\
 **Last Pushed:** 2026-11-20
 
 ---
 
-### [litestream](https://github.com/benbjohnson/litestream) (14656 🌟)
-
-**Owner:** [benbjohnson](https://github.com/benbjohnson)\
-**Description:** Streaming replication for SQLite.\
-**Topics:** replication, s3, sqlite\
-**Stars:** 14656\
-**Last Pushed:** 2026-11-20
-
----
-
-### [invidious](https://github.com/iv-org/invidious) (26115 🌟)
-
-**Owner:** [iv-org](https://github.com/iv-org)\
-**Description:** Invidious is an alternative front-end to YouTube\
-**Topics:** agplv3, hacktoberfest, invidious, libre, video, watch, youtube,
-youtube-video\
-**Stars:** 26115\
-**Last Pushed:** 2026-11-20
-
----
-
-### [openbao](https://github.com/openbao/openbao) (9133 🌟)
-
-**Owner:** [openbao](https://github.com/openbao)\
-**Description:** OpenBao is a software solution to manage, store, and distribute
-sensitive data including secrets, certificates, and keys.\
-**Topics:** go, secret-management, security\
-**Stars:** 9133\
-**Last Pushed:** 2026-11-20
-
----
-
-### [parallel.js](https://github.com/parallel-js/parallel.js) (3241 🌟)
-
-**Owner:** [parallel-js](https://github.com/parallel-js)\
-**Description:** Easy multi-core processing utilities for Node.\
-**Topics:** javascript, node, parallel, paralleljs, webworker, worker-threads\
-**Stars:** 3241\
-**Last Pushed:** 2026-11-20
-
----
-
-### [ferrum](https://github.com/rubycdp/ferrum) (2070 🌟)
-
-**Owner:** [rubycdp](https://github.com/rubycdp)\
-**Description:** Headless Chrome Ruby API\
-**Topics:** automation, chrome, chromium, developer-tools, headless,
-headless-chrome, web\
-**Stars:** 2070\
-**Last Pushed:** 2026-11-20
-
----
-
-### [htmx](https://github.com/bigskysoftware/htmx) (49651 🌟)
+### [htmx](https://github.com/bigskysoftware/htmx) (49666 🌟)
 
 **Owner:** [bigskysoftware](https://github.com/bigskysoftware)\
 **Description:** </> htmx - high power tools for HTML\
 **Topics:** hateoas, html, htmx, hyperscript, javascript, rest\
-**Stars:** 49651\
-**Last Pushed:** 2026-11-20
-
----
-
-### [cli](https://github.com/sequelize/cli) (2553 🌟)
-
-**Owner:** [sequelize](https://github.com/sequelize)\
-**Description:** The Sequelize CLI\
-**Topics:** cli, hacktoberfest, javascript, migrations, seeders, sequelize\
-**Stars:** 2553\
-**Last Pushed:** 2026-11-20
-
----
-
-### [malli](https://github.com/metosin/malli) (1775 🌟)
-
-**Owner:** [metosin](https://github.com/metosin)\
-**Description:** High-performance data-driven data specification library for
-Clojure/Script.\
-**Topics:** clojure, clojurescript, coercion, error-messages, generators,
-inferring-schemas, json-schema, metosin-active, modelling, transformation,
-validation, visualizing-schemas\
-**Stars:** 1775\
-**Last Pushed:** 2026-11-20
-
----
-
-### [himalaya-tui](https://github.com/pimalaya/himalaya-tui) (95 🌟)
-
-**Owner:** [pimalaya](https://github.com/pimalaya)\
-**Description:** TUI to manage emails\
-**Topics:** aerc, alpine, himalaya, imap, jmap, m2dir, mail, maildir, mutt,
-neomutt, ratatui, rust, smtp, tui\
-**Stars:** 95\
-**Last Pushed:** 2026-11-20
-
----
-
-### [once-campfire](https://github.com/basecamp/once-campfire) (4846 🌟)
-
-**Owner:** [basecamp](https://github.com/basecamp)\
-**Description:** Super simple group chat, without a subscription\
-**Stars:** 4846\
-**Last Pushed:** 2026-11-20
-
----
-
-### [webauthn-ruby](https://github.com/cedarcode/webauthn-ruby) (778 🌟)
-
-**Owner:** [cedarcode](https://github.com/cedarcode)\
-**Description:** WebAuthn ruby server library ― Make your Ruby/Rails web server
-become a conformant WebAuthn Relying Party\
-**Topics:** 2fa, 2fa-security, authentication, fido2, passkey, passkeys,
-passwordless, passwordless-login, relying-party, ruby,
-two-factor-authentication, web-authentication, webauthn, webauthn-library,
-webauthn-ruby, webauthn-server\
-**Stars:** 778\
-**Last Pushed:** 2026-11-20
-
----
-
-### [formbricks](https://github.com/formbricks/formbricks) (13288 🌟)
-
-**Owner:** [formbricks](https://github.com/formbricks)\
-**Description:** The Open Source Qualtrics Alternative\
-**Topics:** experience-management, form, forms, nextjs, open-source, react,
-reactjs, survey, survey-analysis, survey-data, survey-form, surveys,
-tailwindcss, turborepo, typeform, typescript, xm\
-**Stars:** 13288\
-**Last Pushed:** 2026-11-20
-
----
-
-### [reitit](https://github.com/metosin/reitit) (1592 🌟)
-
-**Owner:** [metosin](https://github.com/metosin)\
-**Description:** A fast data-driven routing library for Clojure/Script\
-**Topics:** clojure, clojurescript, data-driven, frontend, interceptors,
-metosin-active, middleware, pedestal, ring, routing, swagger\
-**Stars:** 1592\
-**Last Pushed:** 2026-11-20
-
----
-
-### [cli](https://github.com/cli/cli) (47133 🌟)
-
-**Owner:** [cli](https://github.com/cli)\
-**Description:** GitHub’s official command line tool\
-**Topics:** cli, git, github-api-v4, golang\
-**Stars:** 47133\
-**Last Pushed:** 2026-11-20
-
----
-
-### [xtdb](https://github.com/xtdb/xtdb) (3101 🌟)
-
-**Owner:** [xtdb](https://github.com/xtdb)\
-**Description:** An immutable SQL database for application development,
-time-travel reporting and data compliance. Developed by @juxt\
-**Topics:** bitemporal, database, dbms, immutable, sql, temporal\
-**Stars:** 3101\
-**Last Pushed:** 2026-11-20
-
----
-
-### [graphiti](https://github.com/getzep/graphiti) (32985 🌟)
-
-**Owner:** [getzep](https://github.com/getzep)\
-**Description:** Build Real-Time Knowledge Graphs for AI Agents\
-**Topics:** agents, graph, llms, rag\
-**Stars:** 32985\
-**Last Pushed:** 2026-11-20
-
----
-
-### [CyberChef](https://github.com/gchq/CyberChef) (36501 🌟)
-
-**Owner:** [gchq](https://github.com/gchq)\
-**Description:** The Cyber Swiss Army Knife - a web app for encryption,
-encoding, compression and data analysis\
-**Topics:** compression, data-analysis, data-manipulation, encoding, encryption,
-hashing, parsing\
-**Stars:** 36501\
-**Last Pushed:** 2026-11-20
-
----
-
-### [http](https://github.com/httprb/http) (3084 🌟)
-
-**Owner:** [httprb](https://github.com/httprb)\
-**Description:** HTTP (The Gem! a.k.a. http.rb) - a fast Ruby HTTP client with a
-chainable API, streaming support, and timeouts\
-**Topics:** client, http, http-client, ruby\
-**Stars:** 3084\
-**Last Pushed:** 2026-11-20
-
----
-
-### [gluetun](https://github.com/passteque/gluetun) (16163 🌟)
-
-**Owner:** [passteque](https://github.com/passteque)\
-**Description:** VPN client in a thin Docker container for multiple VPN
-providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a
-few proxy servers built-in.\
-**Topics:** alpine, cyberghost, dns-over-tls, docker, golang, http-proxy,
-mullvad, nordvpn, openvpn, pia, privado, private-internet-access, purevpn,
-shadowsocks, surfshark, vpn-client, vyprvpn, windscribe, wireguard\
-**Stars:** 16163\
-**Last Pushed:** 2026-11-20
-
----
-
-### [developer-roadmap](https://github.com/nilbuild/developer-roadmap) (372524 🌟)
-
-**Owner:** [nilbuild](https://github.com/nilbuild)\
-**Description:** Interactive roadmaps, guides and other educational content to
-help developers grow in their careers.\
-**Topics:** angular-roadmap, backend-roadmap, blockchain-roadmap,
-computer-science, dba-roadmap, developer-roadmap, devops-roadmap,
-frontend-roadmap, go-roadmap, java-roadmap, javascript-roadmap, nodejs-roadmap,
-python-roadmap, qa-roadmap, react-roadmap, roadmap, software-architect-roadmap,
-vue-roadmap\
-**Stars:** 372524\
-**Last Pushed:** 2026-11-20
-
----
-
-### [changedetection.io](https://github.com/dgtlmoon/changedetection.io) (35951 🌟)
-
-**Owner:** [dgtlmoon](https://github.com/dgtlmoon)\
-**Description:** Best and simplest tool for website change detection, web page
-monitoring, and website change alerts. Perfect for tracking content changes,
-price drops, restock alerts, and website defacement monitoring— MCP included!
-all for free or enjoy our SaaS plan!\
-**Topics:** back-in-stock, change-alert, change-detection, change-monitoring,
-monitoring, notifications, restock-monitor, rss, self-hosted, url-monitor,
-web-scraping, website-change-detection, website-change-detector,
-website-change-monitor, website-change-notification, website-change-tracker,
-website-defacement-monitoring, website-monitor, website-monitoring,
-website-watcher\
-**Stars:** 35951\
-**Last Pushed:** 2026-11-20
-
----
-
-### [cryptpad](https://github.com/cryptpad/cryptpad) (8093 🌟)
-
-**Owner:** [cryptpad](https://github.com/cryptpad)\
-**Description:** Collaborative office suite, end-to-end encrypted and
-open-source.\
-**Topics:** chainpad, collaboration, collaborative-editing, cryptpad, e2ee,
-end-to-end-encryption, javascript, real-time\
-**Stars:** 8093\
-**Last Pushed:** 2026-11-20
-
----
-
-### [graphhopper](https://github.com/graphhopper/graphhopper) (6828 🌟)
-
-**Owner:** [graphhopper](https://github.com/graphhopper)\
-**Description:** Open source routing engine for OpenStreetMap. Use it as Java
-library or standalone web server.\
-**Topics:** astar, dijkstra, directions, geospatial, graphhopper, isochrones,
-java, map-matching, openstreetmap, pathfinding, public-transportation, routing,
-routing-engine\
-**Stars:** 6828\
+**Stars:** 49666\
 **Last Pushed:** 2026-11-20
 
 ---
@@ -2305,39 +3920,6 @@ routing-engine\
 
 ---
 
-### [sniffnet](https://github.com/GyulyVGC/sniffnet) (43192 🌟)
-
-**Owner:** [GyulyVGC](https://github.com/GyulyVGC)\
-**Description:** Comfortably monitor your network traffic 🕵️‍♂️\
-**Topics:** app, application, cybersecurity, gui, iced, ip-geolocation, ipfix,
-linux, macos, network, network-monitoring, networking, packet-capture,
-packet-sniffer, pcap, rust, security, tool, utility, windows\
-**Stars:** 43192\
-**Last Pushed:** 2026-11-20
-
----
-
-### [markdown-clj](https://github.com/yogthos/markdown-clj) (578 🌟)
-
-**Owner:** [yogthos](https://github.com/yogthos)\
-**Description:** Markdown parser in Clojure\
-**Topics:** clojure-library, clojurescript, markdown-parser\
-**Stars:** 578\
-**Last Pushed:** 2026-11-20
-
----
-
-### [bubbletea](https://github.com/charmbracelet/bubbletea) (45831 🌟)
-
-**Owner:** [charmbracelet](https://github.com/charmbracelet)\
-**Description:** A powerful little TUI framework 🏗\
-**Topics:** cli, elm-architecture, framework, functional, go, golang,
-hacktoberfest, tui\
-**Stars:** 45831\
-**Last Pushed:** 2026-11-20
-
----
-
 ### [sequel](https://github.com/jeremyevans/sequel) (5099 🌟)
 
 **Owner:** [jeremyevans](https://github.com/jeremyevans)\
@@ -2347,181 +3929,12 @@ hacktoberfest, tui\
 
 ---
 
-### [AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) (38708 🌟)
-
-**Owner:** [AdguardTeam](https://github.com/AdguardTeam)\
-**Description:** Network-wide ads & trackers blocking DNS server\
-**Topics:** adblock, adguard, dns, dns-over-https, dns-over-quic, dns-over-tls,
-dnscrypt, golang, open-source, privacy\
-**Stars:** 38708\
-**Last Pushed:** 2026-11-20
-
----
-
-### [kroki](https://github.com/yuzutech/kroki) (4412 🌟)
-
-**Owner:** [yuzutech](https://github.com/yuzutech)\
-**Description:** Creates diagrams from textual descriptions!\
-**Topics:** api, blockdiag, bpmn, bytefield, c4, diagrams, ditaa, erd,
-excalidraw, graphviz, hacktoberfest, images, mermaid, pikchr, plantuml, svgbob,
-text, uml, umlet, wavedrom\
-**Stars:** 4412\
-**Last Pushed:** 2026-11-20
-
----
-
-### [xq](https://github.com/sibprogrammer/xq) (1164 🌟)
-
-**Owner:** [sibprogrammer](https://github.com/sibprogrammer)\
-**Description:** Command-line XML and HTML beautifier and content extractor\
-**Topics:** cli, formatter, golang, html, syntax-highlighting, terminal, xml,
-xpath\
-**Stars:** 1164\
-**Last Pushed:** 2026-11-20
-
----
-
-### [squint](https://github.com/squint-cljs/squint) (937 🌟)
-
-**Owner:** [squint-cljs](https://github.com/squint-cljs)\
-**Description:** Light-weight ClojureScript dialect\
-**Topics:** clojure, clojurescript, javascript\
-**Stars:** 937\
-**Last Pushed:** 2026-11-20
-
----
-
-### [parallel_tests](https://github.com/grosser/parallel_tests) (3528 🌟)
+### [parallel_tests](https://github.com/grosser/parallel_tests) (3529 🌟)
 
 **Owner:** [grosser](https://github.com/grosser)\
 **Description:** Ruby: 2 CPUs = 2x Testing Speed for RSpec, Test::Unit and
 Cucumber\
-**Stars:** 3528\
-**Last Pushed:** 2026-11-20
-
----
-
-### [OpenSign](https://github.com/OpenSignLabs/OpenSign) (7320 🌟)
-
-**Owner:** [OpenSignLabs](https://github.com/OpenSignLabs)\
-**Description:** 🔥 The free & Open Source DocuSign alternative\
-**Topics:** digital-signature, document-signing, docusign-alternative,
-docusign-free, e-signature, electronic-signature, electronic-signatures, esign,
-esignature, hacktoberfest, javascript, legaltech, mongodb, nodejs, open-source,
-pdf-sign, pdf-signature, reactjs, self-hosted, sign-pdf-files\
-**Stars:** 7320\
-**Last Pushed:** 2026-11-20
-
----
-
-### [postgres](https://github.com/porsager/postgres) (8768 🌟)
-
-**Owner:** [porsager](https://github.com/porsager)\
-**Description:** Postgres.js - The Fastest full featured PostgreSQL client\
-**Topics:** client, cockroachdb, database, deno, driver, nodejs, postgres,
-postgresql\
-**Stars:** 8768\
-**Last Pushed:** 2026-11-20
-
----
-
-### [ntfy](https://github.com/binwiederhier/ntfy) (35682 🌟)
-
-**Owner:** [binwiederhier](https://github.com/binwiederhier)\
-**Description:** Send push notifications to your phone or desktop using
-PUT/POST\
-**Topics:** curl, notifications, ntfy, ntfysh, pubsub, push-notifications,
-rest-api\
-**Stars:** 35682\
-**Last Pushed:** 2026-11-20
-
----
-
-### [hoppscotch](https://github.com/hoppscotch/hoppscotch) (80867 🌟)
-
-**Owner:** [hoppscotch](https://github.com/hoppscotch)\
-**Description:** Open-Source API Development Ecosystem • https://hoppscotch.io •
-Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to
-Postman, Insomnia\
-**Topics:** api, api-client, api-rest, api-testing, developer-tools, graphql,
-http, http-client, pwa, rest, rest-api, spa, testing, testing-tools, tools, vue,
-vuejs, websocket\
-**Stars:** 80867\
-**Last Pushed:** 2026-11-20
-
----
-
-### [toolbox](https://github.com/containers/toolbox) (3547 🌟)
-
-**Owner:** [containers](https://github.com/containers)\
-**Description:** Tool for interactive command line environments on Linux\
-**Topics:** containers, linux\
-**Stars:** 3547\
-**Last Pushed:** 2026-11-20
-
----
-
-### [html2pdf.js](https://github.com/eKoopmans/html2pdf.js) (4938 🌟)
-
-**Owner:** [eKoopmans](https://github.com/eKoopmans)\
-**Description:** Client-side HTML-to-PDF rendering using pure JS.\
-**Topics:** canvas, client-side, html, javascript, pdf-generation\
-**Stars:** 4938\
-**Last Pushed:** 2026-11-20
-
----
-
-### [gemstash](https://github.com/rubygems/gemstash) (793 🌟)
-
-**Owner:** [rubygems](https://github.com/rubygems)\
-**Description:** A RubyGems.org cache and private gem server\
-**Topics:** rubygems\
-**Stars:** 793\
-**Last Pushed:** 2026-11-20
-
----
-
-### [jbundle](https://github.com/avelino/jbundle) (185 🌟)
-
-**Owner:** [avelino](https://github.com/avelino)\
-**Description:** Package JVM applications (Clojure, Java) into self-contained
-binaries. No JVM installation required to run the output.\
-**Topics:** clojure, graalvm, graalvm-native-image, jlink, jvm, rust\
-**Stars:** 185\
-**Last Pushed:** 2026-11-20
-
----
-
-### [Leaflet](https://github.com/Leaflet/Leaflet) (45966 🌟)
-
-**Owner:** [Leaflet](https://github.com/Leaflet)\
-**Description:** 🍃 number one JavaScript library for interactive maps 🇺🇦\
-**Topics:** javascript, leaflet, maps\
-**Stars:** 45966\
-**Last Pushed:** 2026-11-20
-
----
-
-### [silverbullet](https://github.com/silverbulletmd/silverbullet) (6572 🌟)
-
-**Owner:** [silverbulletmd](https://github.com/silverbulletmd)\
-**Description:** The malleable knowledge base for you and your team. Powered by
-Markdown and Lua.\
-**Topics:** end-user-programming, knowledge-management, lua, markdown,
-note-taking, personal-knowledge-management\
-**Stars:** 6572\
-**Last Pushed:** 2026-11-20
-
----
-
-### [zitadel](https://github.com/zitadel/zitadel) (15631 🌟)
-
-**Owner:** [zitadel](https://github.com/zitadel)\
-**Description:** ZITADEL - Identity infrastructure, simplified for you.\
-**Topics:** 2fa, authentication, authorization, fido2, fips-140-3, identity,
-login, mfa, multitenancy, oauth2, oidc, openid-connect, passkeys, saml, scim,
-sso, user\
-**Stars:** 15631\
+**Stars:** 3529\
 **Last Pushed:** 2026-11-20
 
 ---
@@ -2536,93 +3949,12 @@ define. Think of it as "Hazel for hackers".\
 
 ---
 
-### [SafeLine](https://github.com/chaitin/SafeLine) (23385 🌟)
-
-**Owner:** [chaitin](https://github.com/chaitin)\
-**Description:** SafeLine is a self-hosted WAF(Web Application Firewall) /
-reverse proxy to protect your web apps from attacks and exploits.\
-**Topics:** api-gateway, application-security, appsec, blueteam, bruteforce,
-captcha, cve, cybersecurity, firewall, hackers, http-flood, security,
-self-hosted, sql-injection, vulnerability, waf, web-application-firewall,
-web-security, websecurity, xss\
-**Stars:** 23385\
-**Last Pushed:** 2026-11-20
-
----
-
-### [wg-easy](https://github.com/wg-easy/wg-easy) (27544 🌟)
-
-**Owner:** [wg-easy](https://github.com/wg-easy)\
-**Description:** The easiest way to run WireGuard VPN + Web-based Admin UI.\
-**Stars:** 27544\
-**Last Pushed:** 2026-11-20
-
----
-
-### [gum](https://github.com/charmbracelet/gum) (24637 🌟)
+### [gum](https://github.com/charmbracelet/gum) (24716 🌟)
 
 **Owner:** [charmbracelet](https://github.com/charmbracelet)\
 **Description:** A tool for glamorous shell scripts 🎀\
 **Topics:** bash, shell\
-**Stars:** 24637\
-**Last Pushed:** 2026-11-20
-
----
-
-### [piscina](https://github.com/piscinajs/piscina) (5241 🌟)
-
-**Owner:** [piscinajs](https://github.com/piscinajs)\
-**Description:** A fast, efficient Node.js Worker Thread Pool implementation\
-**Topics:** multithreading, nearform-research, nodejs, performance, piscinajs,
-pooling, thread-pool, worker-pool, worker-threads\
-**Stars:** 5241\
-**Last Pushed:** 2026-11-20
-
----
-
-### [etcd](https://github.com/etcd-io/etcd) (52646 🌟)
-
-**Owner:** [etcd-io](https://github.com/etcd-io)\
-**Description:** Distributed reliable key-value store for the most critical data
-of a distributed system\
-**Topics:** cncf, consensus, database, distributed-database,
-distributed-systems, etcd, go, key-value, kubernetes, raft\
-**Stars:** 52646\
-**Last Pushed:** 2026-11-20
-
----
-
-### [fresh](https://github.com/sinelaw/fresh) (9542 🌟)
-
-**Owner:** [sinelaw](https://github.com/sinelaw)\
-**Description:** Terminal based IDE & text editor: easy, powerful and fast\
-**Topics:** ide, terminal-based, text-editor\
-**Stars:** 9542\
-**Last Pushed:** 2026-11-20
-
----
-
-### [pwpush-cli](https://github.com/pglombardo/pwpush-cli) (29 🌟)
-
-**Owner:** [pglombardo](https://github.com/pglombardo)\
-**Description:** Password Pusher CLI\
-**Topics:** cli, secrets, secrets-management, security-tools\
-**Stars:** 29\
-**Last Pushed:** 2026-11-20
-
----
-
-### [PasswordPusher](https://github.com/pglombardo/PasswordPusher) (3254 🌟)
-
-**Owner:** [pglombardo](https://github.com/pglombardo)\
-**Description:** 🔐 Securely share sensitive information with automatic
-expiration & deletion after a set number of views or duration. Track who, what
-and when with full audit logs.\
-**Topics:** communicate-passwords, docker-container, encryption, file-sharing,
-hacktoberfest, information-technology, msp, netsec, netsec-tools, password,
-password-expiration, password-pusher, password-safety, ruby, secret, security,
-security-tools, self-hosted, upload-file\
-**Stars:** 3254\
+**Stars:** 24716\
 **Last Pushed:** 2026-11-20
 
 ---
@@ -2637,99 +3969,21 @@ security-tools, self-hosted, upload-file\
 
 ---
 
-### [nippy](https://github.com/taoensso/nippy) (1116 🌟)
+### [nippy](https://github.com/taoensso/nippy) (1117 🌟)
 
 **Owner:** [taoensso](https://github.com/taoensso)\
 **Description:** Fast serialization library for Clojure\
 **Topics:** clojure, compression, edn, encryption, epl, serialization, taoensso\
-**Stars:** 1116\
+**Stars:** 1117\
 **Last Pushed:** 2026-11-20
 
 ---
 
-### [pagy](https://github.com/ddnexus/pagy) (5001 🌟)
-
-**Owner:** [ddnexus](https://github.com/ddnexus)\
-**Description:** Agnostic pagination in plain ruby\
-**Topics:** bootstrap, bulma, elasticsearch-rails, hanami, jsonapi, meilisearch,
-padrino, rails, ruby, searchkick, sinatra, typesense-rails\
-**Stars:** 5001\
-**Last Pushed:** 2026-11-20
-
----
-
-### [portless](https://github.com/vercel-labs/portless) (12942 🌟)
-
-**Owner:** [vercel-labs](https://github.com/vercel-labs)\
-**Description:** Replace port numbers with stable, named local URLs. For humans
-and agents.\
-**Stars:** 12942\
-**Last Pushed:** 2026-11-19
-
----
-
-### [dust](https://github.com/bootandy/dust) (12683 🌟)
-
-**Owner:** [bootandy](https://github.com/bootandy)\
-**Description:** A more intuitive version of du in rust\
-**Stars:** 12683\
-**Last Pushed:** 2026-11-19
-
----
-
-### [sdformat](https://github.com/gazebosim/sdformat) (223 🌟)
-
-**Owner:** [gazebosim](https://github.com/gazebosim)\
-**Description:** Simulation Description Format (SDFormat) parser and description
-files.\
-**Topics:** cpp, gazebo, gazebosim, hacktoberfest, robot-description, robotics,
-robotics-simulation, sdformat, simulation, xml\
-**Stars:** 223\
-**Last Pushed:** 2026-11-19
-
----
-
-### [bentopdf](https://github.com/alam00000/bentopdf) (16423 🌟)
-
-**Owner:** [alam00000](https://github.com/alam00000)\
-**Description:** The Privacy First PDF Toolkit\
-**Topics:** adobe-acrobat, docker, hacktoberfest, javascript, jpgtopdf, pdf,
-pdf-converter, pdf-editor, pdf-generation, pdf-ocr, pdf-tools, pdf-viewer,
-pdf-viewer-component, pdffiller, pdfjs, privacy, self-hosted, self-hosting,
-toolkit, typescript\
-**Stars:** 16423\
-**Last Pushed:** 2026-11-19
-
----
-
-### [datastar](https://github.com/starfederation/datastar) (5266 🌟)
+### [datastar](https://github.com/starfederation/datastar) (5273 🌟)
 
 **Owner:** [starfederation](https://github.com/starfederation)\
 **Description:** The hypermedia framework.\
-**Stars:** 5266\
-**Last Pushed:** 2026-11-19
-
----
-
-### [http-nu](https://github.com/cablehead/http-nu) (168 🌟)
-
-**Owner:** [cablehead](https://github.com/cablehead)\
-**Description:** The surprisingly performant, Nushell-scriptable,
-cross.stream-powered, Datastar-ready HTTP server that fits in your back pocket.
-🐘💫🚀💜\
-**Topics:** cli, cqrs, cross-stream, datastar, event-streaming, http-server,
-http2-server, hypermedia, nushell, real-time, rust, scripting, sdk,
-server-sent-events, stream-driven-development\
-**Stars:** 168\
-**Last Pushed:** 2026-11-19
-
----
-
-### [roda](https://github.com/jeremyevans/roda) (2239 🌟)
-
-**Owner:** [jeremyevans](https://github.com/jeremyevans)\
-**Description:** Routing Tree Web Toolkit\
-**Stars:** 2239\
+**Stars:** 5273\
 **Last Pushed:** 2026-11-19
 
 ---
@@ -2747,128 +4001,11 @@ swagger-api, swagger-spec\
 
 ---
 
-### [act](https://github.com/nektos/act) (72765 🌟)
-
-**Owner:** [nektos](https://github.com/nektos)\
-**Description:** Run your GitHub Actions locally 🚀\
-**Topics:** ci, devops, github-actions, golang\
-**Stars:** 72765\
-**Last Pushed:** 2026-11-19
-
----
-
-### [ha-addon](https://github.com/timeframe/ha-addon) (883 🌟)
-
-**Owner:** [timeframe](https://github.com/timeframe)\
-**Description:** An e-paper calendar, weather, and smart home family dashboard
-for Home Assistant\
-**Topics:** epaper, epaper-displays, visionect\
-**Stars:** 883\
-**Last Pushed:** 2026-11-19
-
----
-
-### [cordova-background-geolocation-lt](https://github.com/transistorsoft/cordova-background-geolocation-lt) (677 🌟)
-
-**Owner:** [transistorsoft](https://github.com/transistorsoft)\
-**Description:** The most sophisticated background location-tracking &
-geofencing module with battery-conscious motion-detection intelligence for iOS
-and Android.\
-**Topics:** background, background-geolocation, background-location, cordova,
-ionic, location-tracking\
-**Stars:** 677\
-**Last Pushed:** 2026-11-19
-
----
-
-### [GarminDB](https://github.com/tcgoetz/GarminDB) (3368 🌟)
-
-**Owner:** [tcgoetz](https://github.com/tcgoetz)\
-**Description:** Download and parse data from Garmin Connect or a Garmin watch,
-FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless
-databases with Jupyter notebooks.\
-**Topics:** database, garmin, health, jupyter-notebooks, python, sqlite\
-**Stars:** 3368\
-**Last Pushed:** 2026-11-19
-
----
-
-### [fzf](https://github.com/junegunn/fzf) (84327 🌟)
-
-**Owner:** [junegunn](https://github.com/junegunn)\
-**Description:** :cherry_blossom: A command-line fuzzy finder\
-**Topics:** bash, cli, fish, fzf, go, neovim, tmux, unix, vim, zsh\
-**Stars:** 84327\
-**Last Pushed:** 2026-11-19
-
----
-
-### [xyflow](https://github.com/xyflow/xyflow) (39109 🌟)
-
-**Owner:** [xyflow](https://github.com/xyflow)\
-**Description:** React Flow | Svelte Flow | Vue Flow - Powerful open source
-libraries for building node-based UIs with React (https://reactflow.dev), Svelte
-(https://svelteflow.dev) and Vue (https://vueflow.dev). Ready out-of-the-box and
-infinitely customizable.\
-**Topics:** flowchart, graph, javascript, node-based-ui, react, react-flow,
-svelte, svelte-flow, typescript, typescript-library, vue, vue-flow, workflow\
-**Stars:** 39109\
-**Last Pushed:** 2026-11-19
-
----
-
-### [lago](https://github.com/getlago/lago) (10908 🌟)
-
-**Owner:** [getlago](https://github.com/getlago)\
-**Description:** Open Source Metering and Usage Based Billing API ⭐️ Consumption
-tracking, Subscription management, Pricing iterations, Payment orchestration &
-Revenue analytics\
-**Topics:** analytics, billing, clickhouse, events, fintech, go, ingestion,
-invoices, metering, open-source, payments, pricing, pricing-data-science, react,
-ruby, self-hosted, subscriptions, usage-based-billing\
-**Stars:** 10908\
-**Last Pushed:** 2026-11-19
-
----
-
-### [rayfish](https://github.com/rayfish/rayfish) (806 🌟)
-
-**Owner:** [rayfish](https://github.com/rayfish)\
-**Description:** Peer-to-peer mesh VPN over iroh. Connect computers, phones, and
-servers without an account or control server.\
-**Topics:** cross-platform, ipv6, iroh, mesh-network, peer-to-peer, quic, rust,
-trustless, vpn\
-**Stars:** 806\
-**Last Pushed:** 2026-11-19
-
----
-
-### [mitmproxy](https://github.com/mitmproxy/mitmproxy) (47130 🌟)
-
-**Owner:** [mitmproxy](https://github.com/mitmproxy)\
-**Description:** An interactive TLS-capable intercepting HTTP proxy for
-penetration testers and software developers.\
-**Topics:** debugging, http, http2, man-in-the-middle, mitmproxy, proxy, python,
-security, ssl, tls, websocket\
-**Stars:** 47130\
-**Last Pushed:** 2026-11-19
-
----
-
-### [fx](https://github.com/teoljungberg/fx) (865 🌟)
+### [fx](https://github.com/teoljungberg/fx) (866 🌟)
 
 **Owner:** [teoljungberg](https://github.com/teoljungberg)\
 **Description:** Versioned database functions and triggers for Rails\
-**Stars:** 865\
-**Last Pushed:** 2026-11-19
-
----
-
-### [nametag](https://github.com/mattogodoy/nametag) (1127 🌟)
-
-**Owner:** [mattogodoy](https://github.com/mattogodoy)\
-**Description:** A simple, yet effective Personal Relationship Manager\
-**Stars:** 1127\
+**Stars:** 866\
 **Last Pushed:** 2026-11-19
 
 ---
@@ -2883,24 +4020,24 @@ security, ssl, tls, websocket\
 
 ---
 
-### [jsprit](https://github.com/graphhopper/jsprit) (1842 🌟)
+### [jsprit](https://github.com/graphhopper/jsprit) (1843 🌟)
 
 **Owner:** [graphhopper](https://github.com/graphhopper)\
 **Description:** jsprit is a java based, open source toolkit for solving rich
 vehicle routing problems\
 **Topics:** algorithm, java, traveling-salesman, vehicle-routing-problem, vrp\
-**Stars:** 1842\
+**Stars:** 1843\
 **Last Pushed:** 2026-11-19
 
 ---
 
-### [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) (22501 🌟)
+### [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) (22502 🌟)
 
 **Owner:** [react-grid-layout](https://github.com/react-grid-layout)\
 **Description:** A draggable and resizable grid layout with responsive
 breakpoints, for React.\
 **Topics:** drag-and-drop, es2015, grid, javascript, react, resize\
-**Stars:** 22501\
+**Stars:** 22502\
 **Last Pushed:** 2026-11-19
 
 ---
@@ -2927,248 +4064,52 @@ fit-parser, fitness, garmin, javascript, nodejs, polar, suunto, typescript\
 
 ---
 
-### [caddy](https://github.com/caddyserver/caddy) (79373 🌟)
-
-**Owner:** [caddyserver](https://github.com/caddyserver)\
-**Description:** Fast and extensible multi-platform HTTP/1-2-3 web server with
-automatic HTTPS\
-**Topics:** acme, automatic-https, caddy, caddyfile, go, golang, http,
-http-server, http3, https, privacy, reverse-proxy, security, tls, web-server\
-**Stars:** 79373\
-**Last Pushed:** 2026-11-19
-
----
-
-### [yq](https://github.com/mikefarah/yq) (16336 🌟)
-
-**Owner:** [mikefarah](https://github.com/mikefarah)\
-**Description:** yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL
-and properties processor\
-**Topics:** bash, cli, csv, devops-tools, golang, hcl, json, portable,
-properties, splat, terraform, toml, xml, yaml, yaml-processor\
-**Stars:** 16336\
-**Last Pushed:** 2026-11-19
-
----
-
-### [deps-new](https://github.com/seancorfield/deps-new) (455 🌟)
+### [deps-new](https://github.com/seancorfield/deps-new) (456 🌟)
 
 **Owner:** [seancorfield](https://github.com/seancorfield)\
 **Description:** Create new projects for the Clojure CLI / deps.edn\
-**Stars:** 455\
+**Stars:** 456\
 **Last Pushed:** 2026-11-19
 
 ---
 
-### [solargraph](https://github.com/castwide/solargraph) (2010 🌟)
+### [solargraph](https://github.com/castwide/solargraph) (2012 🌟)
 
 **Owner:** [castwide](https://github.com/castwide)\
 **Description:** A Ruby language server.\
 **Topics:** intellisense, language-server, ruby\
-**Stars:** 2010\
+**Stars:** 2012\
 **Last Pushed:** 2026-11-19
 
 ---
 
-### [dockerfiles](https://github.com/vimagick/dockerfiles) (3204 🌟)
-
-**Owner:** [vimagick](https://github.com/vimagick)\
-**Description:** :whale: A curated list of delicious docker recipes 🇺🇦🇮🇱 (Let's
-Fight Against Dictatorship)\
-**Topics:** docker, docker-compose, dockerfile, self-hosted\
-**Stars:** 3204\
-**Last Pushed:** 2026-11-19
-
----
-
-### [ferret](https://github.com/MontFerret/ferret) (6025 🌟)
-
-**Owner:** [MontFerret](https://github.com/MontFerret)\
-**Description:** Declarative data automation language and Go runtime for
-structured extraction workflows.\
-**Topics:** browser-automation, chrome-devtools-protocol, data-automation,
-data-extraction, dsl, go, golang, golang-library, html, library, query-language,
-runtime, web-crawling, web-scraping\
-**Stars:** 6025\
-**Last Pushed:** 2026-11-19
-
----
-
-### [difftastic](https://github.com/Wilfred/difftastic) (26230 🌟)
+### [difftastic](https://github.com/Wilfred/difftastic) (26287 🌟)
 
 **Owner:** [Wilfred](https://github.com/Wilfred)\
 **Description:** a structural diff that understands syntax 🟥🟩\
 **Topics:** diff, tree-sitter\
-**Stars:** 26230\
+**Stars:** 26287\
 **Last Pushed:** 2026-11-19
 
 ---
 
-### [treemd](https://github.com/Epistates/treemd) (737 🌟)
-
-**Owner:** [Epistates](https://github.com/Epistates)\
-**Description:** A (TUI/CLI) markdown navigator with tree-based structural
-navigation.\
-**Topics:** cli, markdown, md, terminal, tui\
-**Stars:** 737\
-**Last Pushed:** 2026-11-18
-
----
-
-### [gpsbabel](https://github.com/GPSBabel/gpsbabel) (557 🌟)
-
-**Owner:** [GPSBabel](https://github.com/GPSBabel)\
-**Description:** GPSBabel: convert, manipulate, and transfer data from GPS
-programs or GPS receivers. Open Source and supported on MacOS, Windows, Linux,
-and more. Pointy clicky GUI or a command line version...\
-**Topics:** command-line-app, gps, gps-coordinates, gps-data, gps-data-logging,
-gps-device, gps-tracking, gpsbabel, gui, hacktoberfest, linux, macos, qt,
-qt-gui, windows\
-**Stars:** 557\
-**Last Pushed:** 2026-11-18
-
----
-
-### [FiraCode](https://github.com/tonsky/FiraCode) (82221 🌟)
+### [FiraCode](https://github.com/tonsky/FiraCode) (82220 🌟)
 
 **Owner:** [tonsky](https://github.com/tonsky)\
 **Description:** Free monospaced font with programming ligatures\
 **Topics:** font, ligatures, programming-ligatures\
-**Stars:** 82221\
+**Stars:** 82220\
 **Last Pushed:** 2026-11-18
 
 ---
 
-### [reline](https://github.com/ruby/reline) (312 🌟)
-
-**Owner:** [ruby](https://github.com/ruby)\
-**Description:** The compatible library with the API of Ruby's stdlib
-'readline'\
-**Topics:** hacktoberfest, ruby\
-**Stars:** 312\
-**Last Pushed:** 2026-11-18
-
----
-
-### [Mindustry](https://github.com/Anuken/Mindustry) (29932 🌟)
+### [Mindustry](https://github.com/Anuken/Mindustry) (30005 🌟)
 
 **Owner:** [Anuken](https://github.com/Anuken)\
 **Description:** The automation tower defense RTS\
 **Topics:** android, desktop, game, java, mindustry, mobile-game, multiplatform,
 rts, sandbox-game, tower-defense\
-**Stars:** 29932\
-**Last Pushed:** 2026-11-18
-
----
-
-### [copyparty](https://github.com/9001/copyparty) (47429 🌟)
-
-**Owner:** [9001](https://github.com/9001)\
-**Description:** Portable file server with accelerated resumable uploads, dedup,
-WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file\
-**Topics:** copyparty, file-server, file-sharing, file-upload-server,
-ftp-server, nas-frontend, tftp-server, webdav-server\
-**Stars:** 47429\
-**Last Pushed:** 2026-11-18
-
----
-
-### [gamescope](https://github.com/ValveSoftware/gamescope) (5231 🌟)
-
-**Owner:** [ValveSoftware](https://github.com/ValveSoftware)\
-**Description:** SteamOS session compositing window manager\
-**Stars:** 5231\
-**Last Pushed:** 2026-11-18
-
----
-
-### [openfreemap](https://github.com/hyperknot/openfreemap) (6499 🌟)
-
-**Owner:** [hyperknot](https://github.com/hyperknot)\
-**Description:** Free and open-source map hosting solution with custom styles
-for websites and apps, using OpenStreetMap data\
-**Topics:** geospatial, gis, maplibre, maplibre-gl-js, mapping, maps,
-openstreetmap, osm, vector-tiles\
-**Stars:** 6499\
-**Last Pushed:** 2026-11-18
-
----
-
-### [ruby_llm](https://github.com/crmne/ruby_llm) (4523 🌟)
-
-**Owner:** [crmne](https://github.com/crmne)\
-**Description:** The Ruby AI framework.\
-**Topics:** agent-framework, agentic-ai, agents, ai, ai-agents, ai-framework,
-anthropic, embeddings, gemini, generative-ai, large-language-models, llm,
-multimodal, ollama, openai, rag, rails, ruby, structured-output, tool-calling\
-**Stars:** 4523\
-**Last Pushed:** 2026-11-18
-
----
-
-### [tantivy](https://github.com/quickwit-oss/tantivy) (16463 🌟)
-
-**Owner:** [quickwit-oss](https://github.com/quickwit-oss)\
-**Description:** Tantivy is a full-text search engine library inspired by Apache
-Lucene and written in Rust\
-**Topics:** rust, search-engine\
-**Stars:** 16463\
-**Last Pushed:** 2026-11-18
-
----
-
-### [dry-monitor](https://github.com/dry-rb/dry-monitor) (79 🌟)
-
-**Owner:** [dry-rb](https://github.com/dry-rb)\
-**Description:** Monitoring and instrumentation APIs\
-**Topics:** instrumentation, logging, monitoring, rack, ruby, sql\
-**Stars:** 79\
-**Last Pushed:** 2026-11-18
-
----
-
-### [html-to-docx](https://github.com/TurboDocx/html-to-docx) (235 🌟)
-
-**Owner:** [TurboDocx](https://github.com/TurboDocx)\
-**Description:** HTML to DOCX converter\
-**Topics:** document, documentation-generator, html-to-docx, javascript, nodejs,
-npm-module, npm-package\
-**Stars:** 235\
-**Last Pushed:** 2026-11-18
-
----
-
-### [typescript-book](https://github.com/gibbok/typescript-book) (10370 🌟)
-
-**Owner:** [gibbok](https://github.com/gibbok)\
-**Description:** The Concise TypeScript Book: A Concise Guide to Effective
-Development in TypeScript. Free and Open Source.\
-**Topics:** book, free, javascript, javascript-book, learn-typescript,
-typescript, typescript-book, typescript-guide, typescript-guidebook,
-typescript-language, typescript-learning, typescript-tutorials\
-**Stars:** 10370\
-**Last Pushed:** 2026-11-18
-
----
-
-### [MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) (24237 🌟)
-
-**Owner:** [MagicMirrorOrg](https://github.com/MagicMirrorOrg)\
-**Description:** MagicMirror² is an open source modular smart mirror platform.
-With a growing list of installable modules, the MagicMirror² allows you to
-convert your hallway or bathroom mirror into your personal assistant.\
-**Topics:** domotics, javascript, magicmirror, mirror, raspberry-pi, smarthome\
-**Stars:** 24237\
-**Last Pushed:** 2026-11-18
-
----
-
-### [gojq](https://github.com/itchyny/gojq) (3820 🌟)
-
-**Owner:** [itchyny](https://github.com/itchyny)\
-**Description:** Pure Go implementation of jq\
-**Topics:** cli-tool, cli-utility, go, golang, json\
-**Stars:** 3820\
+**Stars:** 30005\
 **Last Pushed:** 2026-11-18
 
 ---
@@ -3183,13 +4124,13 @@ convert your hallway or bathroom mirror into your personal assistant.\
 
 ---
 
-### [pgmq](https://github.com/pgmq/pgmq) (5406 🌟)
+### [pgmq](https://github.com/pgmq/pgmq) (5421 🌟)
 
 **Owner:** [pgmq](https://github.com/pgmq)\
 **Description:** A lightweight message queue. Like AWS SQS and RSMQ but on
 Postgres.\
 **Topics:** message-queue\
-**Stars:** 5406\
+**Stars:** 5421\
 **Last Pushed:** 2026-11-18
 
 ---
@@ -3203,130 +4144,46 @@ Postgres.\
 
 ---
 
-### [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) (97150 🌟)
+### [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) (97195 🌟)
 
 **Owner:** [microsoft](https://github.com/microsoft)\
 **Description:** 24 Lessons, 12 Weeks, Get Started as a Web Developer\
 **Topics:** css, curriculum, education, html, javascript, learning,
 microsoft-for-beginners, tutorials\
-**Stars:** 97150\
+**Stars:** 97195\
 **Last Pushed:** 2026-11-18
 
 ---
 
-### [lazygit](https://github.com/jesseduffield/lazygit) (84006 🌟)
-
-**Owner:** [jesseduffield](https://github.com/jesseduffield)\
-**Description:** simple terminal UI for git commands\
-**Topics:** cli, git, terminal\
-**Stars:** 84006\
-**Last Pushed:** 2026-11-18
-
----
-
-### [concurrent-ruby](https://github.com/ruby-concurrency/concurrent-ruby) (5834 🌟)
-
-**Owner:** [ruby-concurrency](https://github.com/ruby-concurrency)\
-**Description:** Modern concurrency tools including agents, futures, promises,
-thread pools, supervisors, and more. Inspired by Erlang, Clojure, Scala, Go,
-Java, JavaScript, and classic concurrency patterns.\
-**Topics:** concurrency, ruby\
-**Stars:** 5834\
-**Last Pushed:** 2026-11-17
-
----
-
-### [taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) (6177 🌟)
-
-**Owner:** [GothenburgBitFactory](https://github.com/GothenburgBitFactory)\
-**Description:** Taskwarrior - Command line Task Management\
-**Topics:** gtd, task-manager, taskwarrior, to-do-list, todo\
-**Stars:** 6177\
-**Last Pushed:** 2026-11-17
-
----
-
-### [data-migrate](https://github.com/ilyakatz/data-migrate) (1557 🌟)
+### [data-migrate](https://github.com/ilyakatz/data-migrate) (1558 🌟)
 
 **Owner:** [ilyakatz](https://github.com/ilyakatz)\
 **Description:** Migrate and update data alongside your database structure.\
 **Topics:** data-schema, rails, schema-migrations\
-**Stars:** 1557\
+**Stars:** 1558\
 **Last Pushed:** 2026-11-17
 
 ---
 
-### [tart](https://github.com/openai/tart) (7997 🌟)
+### [tart](https://github.com/openai/tart) (8073 🌟)
 
 **Owner:** [openai](https://github.com/openai)\
 **Description:** macOS and Linux VMs on Apple Silicon to use in CI and other
 automations\
 **Topics:** apple-silicon, automation, ci, fair-source, macos, tart,
 virtualization, virtualization-framework\
-**Stars:** 7997\
+**Stars:** 8073\
 **Last Pushed:** 2026-11-17
 
 ---
 
-### [npm-check-updates](https://github.com/raineorshine/npm-check-updates) (10333 🌟)
-
-**Owner:** [raineorshine](https://github.com/raineorshine)\
-**Description:** Find newer versions of package dependencies than what your
-package.json allows\
-**Topics:** npm, npm-check-updates\
-**Stars:** 10333\
-**Last Pushed:** 2026-11-17
-
----
-
-### [validator](https://github.com/itplr-kosit/validator) (199 🌟)
+### [validator](https://github.com/itplr-kosit/validator) (202 🌟)
 
 **Owner:** [itplr-kosit](https://github.com/itplr-kosit)\
 **Description:** Validates XML documents with XML Schema and Schematron\
 **Topics:** einvoice, en16931, java, schematron, ubl, validation, validator,
 xml, xml-schema, xsd, xsd-schema\
-**Stars:** 199\
-**Last Pushed:** 2026-11-17
-
----
-
-### [llm](https://github.com/simonw/llm) (12792 🌟)
-
-**Owner:** [simonw](https://github.com/simonw)\
-**Description:** Access large language models from the command-line\
-**Topics:** ai, llms, openai\
-**Stars:** 12792\
-**Last Pushed:** 2026-11-17
-
----
-
-### [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (339314 🌟)
-
-**Owner:** [awesome-selfhosted](https://github.com/awesome-selfhosted)\
-**Description:** A list of Free Software network services and web applications
-which can be hosted on your own servers\
-**Topics:** awesome, awesome-list, cloud, free-software, hosting, privacy,
-self-hosted, selfhosted\
-**Stars:** 339314\
-**Last Pushed:** 2026-11-17
-
----
-
-### [atlas](https://github.com/ariga/atlas) (8837 🌟)
-
-**Owner:** [ariga](https://github.com/ariga)\
-**Description:** Declarative schema migrations with schema-as-code workflows\
-**Stars:** 8837\
-**Last Pushed:** 2026-11-17
-
----
-
-### [mdBook](https://github.com/rust-lang/mdBook) (22320 🌟)
-
-**Owner:** [rust-lang](https://github.com/rust-lang)\
-**Description:** Create book from markdown files. Like Gitbook but implemented
-in Rust\
-**Stars:** 22320\
+**Stars:** 202\
 **Last Pushed:** 2026-11-17
 
 ---
@@ -3340,67 +4197,24 @@ in Rust\
 
 ---
 
-### [hyper](https://github.com/dynamic-alpha/hyper) (157 🌟)
-
-**Owner:** [dynamic-alpha](https://github.com/dynamic-alpha)\
-**Description:** Reactive server-rendered web framework for Clojure\
-**Stars:** 157\
-**Last Pushed:** 2026-11-17
-
----
-
-### [receipts](https://github.com/excid3/receipts) (696 🌟)
-
-**Owner:** [excid3](https://github.com/excid3)\
-**Description:** Easy receipts and invoices for your Ruby on Rails applications\
-**Topics:** pdf, pdf-receipt, rails-application, receipt, ruby\
-**Stars:** 696\
-**Last Pushed:** 2026-11-17
-
----
-
-### [drawio](https://github.com/jgraph/drawio) (9508 🌟)
-
-**Owner:** [jgraph](https://github.com/jgraph)\
-**Description:** draw.io is a JavaScript, client-side editor for general
-diagramming.\
-**Topics:** diagram, javascript, whiteboard\
-**Stars:** 9508\
-**Last Pushed:** 2026-11-17
-
----
-
-### [overpass-turbo](https://github.com/tyrasd/overpass-turbo) (1270 🌟)
+### [overpass-turbo](https://github.com/tyrasd/overpass-turbo) (1271 🌟)
 
 **Owner:** [tyrasd](https://github.com/tyrasd)\
 **Description:** A web based data mining tool for OpenStreetMap using the
 Overpass API.\
 **Topics:** openstreetmap, openstreetmap-data, osm, overpass-api,
 overpass-turbo\
-**Stars:** 1270\
+**Stars:** 1271\
 **Last Pushed:** 2026-11-17
 
 ---
 
-### [fory](https://github.com/apache/fory) (4585 🌟)
-
-**Owner:** [apache](https://github.com/apache)\
-**Description:** A blazingly fast multi-language serialization framework for
-idiomatic domain objects, schema IDL, and cross-language data exchange.\
-**Topics:** compression, cpp, cross-language, encoding, fast, golang,
-hacktoberfest, java, javascript, jit, lightning, marshalling, multiple-language,
-persistence, python, rpc, rust, serialization, transfer, zero-copy\
-**Stars:** 4585\
-**Last Pushed:** 2026-11-17
-
----
-
-### [Linux-Affinity-Installer](https://github.com/ryzendew/Linux-Affinity-Installer) (3275 🌟)
+### [Linux-Affinity-Installer](https://github.com/ryzendew/Linux-Affinity-Installer) (3283 🌟)
 
 **Owner:** [ryzendew](https://github.com/ryzendew)\
 **Description:** A repository that helps users get affinity software working on
 GNU/Linux 🐧\
-**Stars:** 3275\
+**Stars:** 3283\
 **Last Pushed:** 2026-11-17
 
 ---
@@ -3416,128 +4230,48 @@ of Mathematica)\
 
 ---
 
-### [dockerfiles](https://github.com/pandoc/dockerfiles) (439 🌟)
+### [dockerfiles](https://github.com/pandoc/dockerfiles) (440 🌟)
 
 **Owner:** [pandoc](https://github.com/pandoc)\
 **Description:** Dockerfiles for various pandoc images\
 **Topics:** docker-image, document-conversion, pandoc\
-**Stars:** 439\
+**Stars:** 440\
 **Last Pushed:** 2026-11-17
 
 ---
 
-### [awesome-ruby](https://github.com/markets/awesome-ruby) (14193 🌟)
+### [awesome-ruby](https://github.com/markets/awesome-ruby) (14191 🌟)
 
 **Owner:** [markets](https://github.com/markets)\
 **Description:** 💎 A collection of awesome Ruby libraries, tools, frameworks
 and software\
 **Topics:** awesome, awesome-list, collection, curated-list, ruby,
 ruby-libraries\
-**Stars:** 14193\
+**Stars:** 14191\
 **Last Pushed:** 2026-11-17
 
 ---
 
-### [trix](https://github.com/basecamp/trix) (20015 🌟)
-
-**Owner:** [basecamp](https://github.com/basecamp)\
-**Description:** A rich text editor for everyday writing\
-**Topics:** custom-elements, editor, javascript, rich-text-editor, text-editor,
-wysiwyg, wysiwyg-editor\
-**Stars:** 20015\
-**Last Pushed:** 2026-11-17
-
----
-
-### [uncloud](https://github.com/psviderski/uncloud) (5629 🌟)
-
-**Owner:** [psviderski](https://github.com/psviderski)\
-**Description:** A lightweight tool for deploying and managing containerised
-applications across a network of Docker hosts. Bridging the gap between Docker
-and Kubernetes ✨\
-**Topics:** containers, deployment, devops, docker, docker-compose, golang,
-kubernetes, orchestration, self-hosted, uncloud\
-**Stars:** 5629\
-**Last Pushed:** 2026-11-17
-
----
-
-### [pgschema](https://github.com/pgplex/pgschema) (1089 🌟)
-
-**Owner:** [pgplex](https://github.com/pgplex)\
-**Description:** Terraform-style, declarative Postgres schema migration. Agent
-friendly.\
-**Topics:** cicd, cli, ddl, devops, gitops, multi-tenant, postgres, postgresql,
-schema, schema-change, schema-diff, schema-migration, schema-migrations,
-terraform\
-**Stars:** 1089\
-**Last Pushed:** 2026-11-17
-
----
-
-### [CasaOS](https://github.com/IceWhaleTech/CasaOS) (37682 🌟)
+### [CasaOS](https://github.com/IceWhaleTech/CasaOS) (37752 🌟)
 
 **Owner:** [IceWhaleTech](https://github.com/IceWhaleTech)\
 **Description:** CasaOS - A simple, easy-to-use, elegant open-source Personal
 Cloud system.\
 **Topics:** casaos, docker, golang, home-automation, home-cloud, home-server,
 iot, raspberry, self-hosted, vuejs\
-**Stars:** 37682\
+**Stars:** 37752\
 **Last Pushed:** 2026-11-17
 
 ---
 
-### [sghtmltopdf](https://github.com/waka/sghtmltopdf) (382 🌟)
-
-**Owner:** [waka](https://github.com/waka)\
-**Description:** The second generation of wkhtmltopdf and wicked_pdf\
-**Stars:** 382\
-**Last Pushed:** 2026-11-17
-
----
-
-### [clojurecivitas.github.io](https://github.com/ClojureCivitas/clojurecivitas.github.io) (103 🌟)
-
-**Owner:** [ClojureCivitas](https://github.com/ClojureCivitas)\
-**Description:** An open effort to structure learning resources with meaningful
-connections.\
-**Topics:** blog, clay, clojure, data-science, literate, markdown, notebooks\
-**Stars:** 103\
-**Last Pushed:** 2026-11-17
-
----
-
-### [validator-configuration-xrechnung](https://github.com/itplr-kosit/validator-configuration-xrechnung) (120 🌟)
+### [validator-configuration-xrechnung](https://github.com/itplr-kosit/validator-configuration-xrechnung) (122 🌟)
 
 **Owner:** [itplr-kosit](https://github.com/itplr-kosit)\
 **Description:** Configuration for validating documents against the German
 XRechnung standard using the KoSIT validation tool\
 **Topics:** cius, einvoice, en16931, schematron, ubl21, validation, xml,
 xml-schema, xrechnung\
-**Stars:** 120\
-**Last Pushed:** 2026-11-17
-
----
-
-### [gridstack.js](https://github.com/gridstack/gridstack.js) (9260 🌟)
-
-**Owner:** [gridstack](https://github.com/gridstack)\
-**Description:** Build interactive dashboards in minutes.\
-**Topics:** angular, dashboard, grid, gridster, javascript, react, typescript,
-vue, widget\
-**Stars:** 9260\
-**Last Pushed:** 2026-11-17
-
----
-
-### [sqldef](https://github.com/sqldef/sqldef) (3194 🌟)
-
-**Owner:** [sqldef](https://github.com/sqldef)\
-**Description:** Idempotent schema management for MySQL, PostgreSQL, SQLite, and
-SQL Server\
-**Topics:** database-migrations, declarative-migrations, mariadb, mssql, mysql,
-postgresql, schema-changes, sqldef, sqlite3\
-**Stars:** 3194\
+**Stars:** 122\
 **Last Pushed:** 2026-11-17
 
 ---
@@ -3552,34 +4286,12 @@ postgresql, schema-changes, sqldef, sqlite3\
 
 ---
 
-### [react-pdf](https://github.com/diegomura/react-pdf) (16863 🌟)
-
-**Owner:** [diegomura](https://github.com/diegomura)\
-**Description:** 📄 Create PDF files using React\
-**Topics:** flexbox, pdf, react, renderer\
-**Stars:** 16863\
-**Last Pushed:** 2026-11-16
-
----
-
-### [ws](https://github.com/websockets/ws) (22837 🌟)
-
-**Owner:** [websockets](https://github.com/websockets)\
-**Description:** Simple to use, blazing fast and thoroughly tested WebSocket
-client and server for Node.js\
-**Topics:** javascript, node, nodejs, real-time, rfc-6455, websocket,
-websocket-client, websocket-compression, websocket-server\
-**Stars:** 22837\
-**Last Pushed:** 2026-11-16
-
----
-
-### [viz-js](https://github.com/mdaines/viz-js) (4360 🌟)
+### [viz-js](https://github.com/mdaines/viz-js) (4362 🌟)
 
 **Owner:** [mdaines](https://github.com/mdaines)\
 **Description:** Graphviz in your browser\
 **Topics:** dot, emscripten, graphviz, javascript\
-**Stars:** 4360\
+**Stars:** 4362\
 **Last Pushed:** 2026-11-16
 
 ---
@@ -3595,71 +4307,11 @@ visualization\
 
 ---
 
-### [fish-shell](https://github.com/fish-shell/fish-shell) (34499 🌟)
-
-**Owner:** [fish-shell](https://github.com/fish-shell)\
-**Description:** The user-friendly command line shell.\
-**Topics:** fish, rust, shell, terminal\
-**Stars:** 34499\
-**Last Pushed:** 2026-11-16
-
----
-
-### [scooter](https://github.com/thomasschafer/scooter) (1305 🌟)
-
-**Owner:** [thomasschafer](https://github.com/thomasschafer)\
-**Description:** Interactive find-and-replace in the terminal\
-**Stars:** 1305\
-**Last Pushed:** 2026-11-16
-
----
-
-### [connection_pool](https://github.com/mperham/connection_pool) (1692 🌟)
+### [connection_pool](https://github.com/mperham/connection_pool) (1691 🌟)
 
 **Owner:** [mperham](https://github.com/mperham)\
 **Description:** Generic connection pooling for Ruby\
-**Stars:** 1692\
-**Last Pushed:** 2026-11-16
-
----
-
-### [yjs](https://github.com/yjs/yjs) (23096 🌟)
-
-**Owner:** [yjs](https://github.com/yjs)\
-**Description:** Shared data types for building collaborative software\
-**Topics:** collaboration, collaborative-editing, crdt, decentralized,
-offline-first, p2p, peer-to-peer, realtime, shared-editing, yjs\
-**Stars:** 23096\
-**Last Pushed:** 2026-11-16
-
----
-
-### [fsearch](https://github.com/cboxdoerfer/fsearch) (4559 🌟)
-
-**Owner:** [cboxdoerfer](https://github.com/cboxdoerfer)\
-**Description:** A fast file search utility for Unix-like systems based on GTK3\
-**Topics:** file-search, search-engine\
-**Stars:** 4559\
-**Last Pushed:** 2026-11-16
-
----
-
-### [vips](https://github.com/outskirtslabs/vips) (11 🌟)
-
-**Owner:** [outskirtslabs](https://github.com/outskirtslabs)\
-**Description:** Blazing fast image and photo processing for Clojure powered by
-libvips [maintainer=@Ramblurr]\
-**Topics:** clojure, ffi, image, libvips\
-**Stars:** 11\
-**Last Pushed:** 2026-11-16
-
----
-
-### [ofelia](https://github.com/mcuadros/ofelia) (4036 🌟)
-
-**Owner:** [mcuadros](https://github.com/mcuadros)\
-**Description:** A docker job scheduler (aka. crontab for docker)\
-**Stars:** 4036\
+**Stars:** 1691\
 **Last Pushed:** 2026-11-16
 
 ---
@@ -3674,247 +4326,109 @@ change is named by the form it lives in\
 
 ---
 
-### [ph-pdf-layout](https://github.com/phax/ph-pdf-layout) (96 🌟)
-
-**Owner:** [phax](https://github.com/phax)\
-**Description:** Java library for creating fluid page layouts with Apache
-PDFBox. Supporting multi-page tables, different page layouts etc.\
-**Topics:** java, layout-engine, pdf, pdf-generation, pdfbox, rendering\
-**Stars:** 96\
-**Last Pushed:** 2026-11-16
-
----
-
-### [lo](https://github.com/samber/lo) (21452 🌟)
+### [lo](https://github.com/samber/lo) (21453 🌟)
 
 **Owner:** [samber](https://github.com/samber)\
 **Description:** 💥 A Lodash-style Go library based on Go 1.18+ Generics (map,
 filter, contains, find...)\
 **Topics:** constraints, contract, filterable, foldable, functional, generics,
 go, golang, lodash, programming, typesafe\
-**Stars:** 21452\
+**Stars:** 21453\
 **Last Pushed:** 2026-11-16
 
 ---
 
-### [clojure-style-guide](https://github.com/bbatsov/clojure-style-guide) (4096 🌟)
-
-**Owner:** [bbatsov](https://github.com/bbatsov)\
-**Description:** A community coding style guide for the Clojure programming
-language\
-**Topics:** clojure, style-guide, styleguide\
-**Stars:** 4096\
-**Last Pushed:** 2026-11-16
-
----
-
-### [honker](https://github.com/russellromney/honker) (3053 🌟)
-
-**Owner:** [russellromney](https://github.com/russellromney)\
-**Description:** SQLite extension + bindings for Postgres NOTIFY/LISTEN
-semantics with durable queues, streams, pub/sub, and scheduler\
-**Stars:** 3053\
-**Last Pushed:** 2026-11-16
-
----
-
-### [anubis](https://github.com/TecharoHQ/anubis) (24336 🌟)
-
-**Owner:** [TecharoHQ](https://github.com/TecharoHQ)\
-**Description:** Weighs the soul of incoming HTTP requests to stop AI crawlers\
-**Topics:** defense, security\
-**Stars:** 24336\
-**Last Pushed:** 2026-11-16
-
----
-
-### [word-to-markdown](https://github.com/benbalter/word-to-markdown) (1553 🌟)
+### [word-to-markdown](https://github.com/benbalter/word-to-markdown) (1554 🌟)
 
 **Owner:** [benbalter](https://github.com/benbalter)\
 **Description:** Ruby gem & CLI to convert Word (.docx) documents to Markdown.
 Superseded by word-to-markdown-js at word2md.com\
 **Topics:** cli, converter, docx, docx-to-markdown, libreoffice, markdown,
 markdown-converter, microsoft-word, ruby, rubygem, word, word-to-markdown\
-**Stars:** 1553\
+**Stars:** 1554\
 **Last Pushed:** 2026-11-16
 
 ---
 
-### [portal](https://github.com/djblue/portal) (1040 🌟)
+### [portal](https://github.com/djblue/portal) (1039 🌟)
 
 **Owner:** [djblue](https://github.com/djblue)\
 **Description:** A clojure tool to navigate through your data.\
 **Topics:** babashka, clojure, clojurescript, datafy, devtools, inspector, nav,
 portal, rebl\
-**Stars:** 1040\
+**Stars:** 1039\
 **Last Pushed:** 2026-11-15
 
 ---
 
-### [hosts](https://github.com/StevenBlack/hosts) (31504 🌟)
-
-**Owner:** [StevenBlack](https://github.com/StevenBlack)\
-**Description:** 🔒 Consolidating and extending hosts files from several
-well-curated sources. Optionally pick extensions for porn, social media, and
-other categories.\
-**Topics:** ad-blocker, anti-virus, curated-sources, gambling-filter, hosts,
-malware, porn-filter, pornblocker, privacy, protection, python, ransomware,
-security, social-media-filter, trojans, unified-hosts\
-**Stars:** 31504\
-**Last Pushed:** 2026-11-15
-
----
-
-### [oda](https://github.com/mpenet/oda) (44 🌟)
+### [oda](https://github.com/mpenet/oda) (45 🌟)
 
 **Owner:** [mpenet](https://github.com/mpenet)\
 **Description:** Fast JSON parser/writer for Clojure. Zero dependencies,
 SWAR/SIMD accelerated, JDK 25+\
 **Topics:** clojure, high-performance, jdk25, json, simd\
-**Stars:** 44\
+**Stars:** 45\
 **Last Pushed:** 2026-11-15
 
 ---
 
-### [duf](https://github.com/muesli/duf) (15400 🌟)
+### [duf](https://github.com/muesli/duf) (15411 🌟)
 
 **Owner:** [muesli](https://github.com/muesli)\
 **Description:** Disk Usage/Free Utility - a better 'df' alternative\
 **Topics:** cli, df, disk-space, disk-usage, filesystem, freebsd, hacktoberfest,
 linux, macos, openbsd, terminal, tui, user-friendly, windows\
-**Stars:** 15400\
+**Stars:** 15411\
 **Last Pushed:** 2026-11-15
 
 ---
 
-### [just](https://github.com/casey/just) (36794 🌟)
+### [just](https://github.com/casey/just) (36906 🌟)
 
 **Owner:** [casey](https://github.com/casey)\
 **Description:** 🤖 Just a command runner\
-**Stars:** 36794\
+**Stars:** 36906\
 **Last Pushed:** 2026-11-15
 
 ---
 
-### [lazydocker](https://github.com/jesseduffield/lazydocker) (53400 🌟)
+### [lazydocker](https://github.com/jesseduffield/lazydocker) (53482 🌟)
 
 **Owner:** [jesseduffield](https://github.com/jesseduffield)\
 **Description:** The lazier way to manage everything docker\
-**Stars:** 53400\
+**Stars:** 53482\
 **Last Pushed:** 2026-11-15
 
 ---
 
-### [driver.js](https://github.com/nilbuild/driver.js) (27204 🌟)
+### [driver.js](https://github.com/nilbuild/driver.js) (27315 🌟)
 
 **Owner:** [nilbuild](https://github.com/nilbuild)\
 **Description:** A lightweight, dependency-free JavaScript library for guiding
 user focus across the page.\
 **Topics:** feature-introductions, overlay, overlays, popover, product-tour,
 product-tours, spotlight, tour, user-onboarding, walkthrough\
-**Stars:** 27204\
+**Stars:** 27315\
 **Last Pushed:** 2026-11-14
 
 ---
 
-### [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) (7558 🌟)
+### [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) (7560 🌟)
 
 **Owner:** [WiseLibs](https://github.com/WiseLibs)\
 **Description:** The fastest and simplest library for SQLite3 in Node.js.\
 **Topics:** database, sql, sqlite, sqlite3\
-**Stars:** 7558\
+**Stars:** 7560\
 **Last Pushed:** 2026-11-14
 
 ---
 
-### [ferrum_pdf](https://github.com/excid3/ferrum_pdf) (535 🌟)
-
-**Owner:** [excid3](https://github.com/excid3)\
-**Description:** A PDF generator for Rails using Ferrum & headless Chrome\
-**Stars:** 535\
-**Last Pushed:** 2026-11-14
-
----
-
-### [madmin](https://github.com/excid3/madmin) (804 🌟)
-
-**Owner:** [excid3](https://github.com/excid3)\
-**Description:** A robust Admin Interface for Ruby on Rails apps\
-**Topics:** admin, admin-dashboard, hacktoberfest, rails, ruby, ruby-on-rails\
-**Stars:** 804\
-**Last Pushed:** 2026-11-14
-
----
-
-### [geared_pagination](https://github.com/basecamp/geared_pagination) (912 🌟)
+### [geared_pagination](https://github.com/basecamp/geared_pagination) (914 🌟)
 
 **Owner:** [basecamp](https://github.com/basecamp)\
 **Description:** Paginate Active Record sets at variable speeds\
-**Stars:** 912\
+**Stars:** 914\
 **Last Pushed:** 2026-11-14
-
----
-
-### [chartbrew](https://github.com/chartbrew/chartbrew) (4096 🌟)
-
-**Owner:** [chartbrew](https://github.com/chartbrew)\
-**Description:** Open-source reporting platform to build and share live
-dashboards from APIs, SQL and NoSQL databases, with powerful AI assistant,
-scheduling, and embeddable charts 📈📊\
-**Topics:** analytics, api, chartjs, charts, dashboard, data-visualization,
-firebase, firebase-firestore, firestore, mongo, mongodb, mysql, nodejs,
-postgresql, react, reactjs, realtime-database, redux\
-**Stars:** 4096\
-**Last Pushed:** 2026-11-14
-
----
-
-### [jc](https://github.com/kellyjonbrazil/jc) (8706 🌟)
-
-**Owner:** [kellyjonbrazil](https://github.com/kellyjonbrazil)\
-**Description:** CLI tool and python library that converts the output of popular
-command-line tools, file-types, and common strings to JSON, YAML, or
-Dictionaries. This allows piping of output to tools like jq and simplifying
-automation scripts.\
-**Topics:** bash, bash-scripting, cli, command-line, command-line-interface,
-command-line-tool, convert, json, linux, parsers, python, python-library,
-scripting, serialize, shell-scripting, yaml\
-**Stars:** 8706\
-**Last Pushed:** 2026-11-14
-
----
-
-### [ramalama](https://github.com/containers/ramalama) (3118 🌟)
-
-**Owner:** [containers](https://github.com/containers)\
-**Description:** RamaLama is an open-source developer tool that simplifies the
-local serving of AI models from any source and facilitates their use for
-inference in production, all through the familiar language of containers.\
-**Topics:** ai, containers, cuda, hacktoberfest, hip, inference-server, intel,
-llamacpp, llm, podman, vllm\
-**Stars:** 3118\
-**Last Pushed:** 2026-11-14
-
----
-
-### [podman-compose](https://github.com/containers/podman-compose) (6269 🌟)
-
-**Owner:** [containers](https://github.com/containers)\
-**Description:** a script to run docker-compose.yml using podman\
-**Topics:** docker-compose, linux-containers, podman, rootless-containers\
-**Stars:** 6269\
-**Last Pushed:** 2026-11-13
-
----
-
-### [bfs](https://github.com/tavianator/bfs) (1285 🌟)
-
-**Owner:** [tavianator](https://github.com/tavianator)\
-**Description:** A breadth-first version of the UNIX find command\
-**Topics:** breadth-first-search, bsd, command-line, directory-tree, filesystem,
-find, linux, macos, unix\
-**Stars:** 1285\
-**Last Pushed:** 2026-11-13
 
 ---
 
@@ -3941,51 +4455,12 @@ quantified-self, routes, sports-analytics, strava, tcx, typescript\
 
 ---
 
-### [yazi](https://github.com/sxyazi/yazi) (43575 🌟)
-
-**Owner:** [sxyazi](https://github.com/sxyazi)\
-**Description:** 💥 Blazing fast terminal file manager written in Rust, based on
-async I/O.\
-**Topics:** android, asyncio, cli, command-line, concurrency, cross-platform,
-developer-tools, file-explorer, file-manager, filesystem, linux, macos, neovim,
-productivity, rust, terminal, tui, vim, windows\
-**Stars:** 43575\
-**Last Pushed:** 2026-11-13
-
----
-
-### [scientist](https://github.com/github/scientist) (7794 🌟)
-
-**Owner:** [github](https://github.com/github)\
-**Description:** :microscope: A Ruby library for carefully refactoring critical
-paths.\
-**Topics:** refactoring, ruby, rubygem, scientist\
-**Stars:** 7794\
-**Last Pushed:** 2026-11-13
-
----
-
-### [smarter_csv](https://github.com/tilo/smarter_csv) (1549 🌟)
-
-**Owner:** [tilo](https://github.com/tilo)\
-**Description:** Fastest end-to-end CSV ingestion for Ruby (with C
-acceleration). SmarterCSV auto-detects formats, applies smart defaults, and
-returns Rails-ready hashes for seamless use with ActiveRecord, Sidekiq, parallel
-jobs, and S3 pipelines — even for messy user-uploaded real-world data.\
-**Topics:** csv, csv-converter, csv-export, csv-file, csv-file-han, csv-files,
-csv-format, csv-import, csv-parser, csv-parsing, csv-processing, csv-processor,
-csv-reader, csv-reading, csv-writer, csv-writing, cvs-ingestion\
-**Stars:** 1549\
-**Last Pushed:** 2026-11-13
-
----
-
-### [async](https://github.com/socketry/async) (2460 🌟)
+### [async](https://github.com/socketry/async) (2461 🌟)
 
 **Owner:** [socketry](https://github.com/socketry)\
 **Description:** An awesome asynchronous event-driven reactor for Ruby.\
 **Topics:** async, asynchronous, ruby\
-**Stars:** 2460\
+**Stars:** 2461\
 **Last Pushed:** 2026-11-12
 
 ---
@@ -4031,15 +4506,6 @@ Google Puppeteer/Chromium\
 
 ---
 
-### [combustion](https://github.com/pat/combustion) (720 🌟)
-
-**Owner:** [pat](https://github.com/pat)\
-**Description:** Simple, elegant testing for Rails Engines\
-**Stars:** 720\
-**Last Pushed:** 2026-11-12
-
----
-
 ### [faulty](https://github.com/ParentSquare/faulty) (96 🌟)
 
 **Owner:** [ParentSquare](https://github.com/ParentSquare)\
@@ -4058,56 +4524,27 @@ Google Puppeteer/Chromium\
 
 ---
 
-### [js-joda](https://github.com/js-joda/js-joda) (1663 🌟)
-
-**Owner:** [js-joda](https://github.com/js-joda)\
-**Description:** :clock2: Immutable date and time library for javascript\
-**Topics:** date, immutable, joda, threeten, time, timezone\
-**Stars:** 1663\
-**Last Pushed:** 2026-11-11
-
----
-
-### [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) (17429 🌟)
-
-**Owner:** [tigerbeetle](https://github.com/tigerbeetle)\
-**Description:** The financial transactions database designed for mission
-critical safety and performance.\
-**Stars:** 17429\
-**Last Pushed:** 2026-11-11
-
----
-
-### [innernet](https://github.com/tonarino/innernet) (5587 🌟)
+### [innernet](https://github.com/tonarino/innernet) (5590 🌟)
 
 **Owner:** [tonarino](https://github.com/tonarino)\
 **Description:** A private network system that uses WireGuard under the hood.\
-**Stars:** 5587\
+**Stars:** 5590\
 **Last Pushed:** 2026-11-11
 
 ---
 
-### [asynq](https://github.com/hibiken/asynq) (13847 🌟)
+### [asynq](https://github.com/hibiken/asynq) (13860 🌟)
 
 **Owner:** [hibiken](https://github.com/hibiken)\
 **Description:** Simple, reliable, and efficient distributed task queue in Go\
 **Topics:** asynchronous-tasks, background-jobs, go, golang, redis, task-queue,
 worker-pool\
-**Stars:** 13847\
+**Stars:** 13860\
 **Last Pushed:** 2026-11-11
 
 ---
 
-### [btop](https://github.com/aristocratos/btop) (35494 🌟)
-
-**Owner:** [aristocratos](https://github.com/aristocratos)\
-**Description:** A monitor of resources\
-**Stars:** 35494\
-**Last Pushed:** 2026-11-11
-
----
-
-### [asdf](https://github.com/asdf-vm/asdf) (25628 🌟)
+### [asdf](https://github.com/asdf-vm/asdf) (25631 🌟)
 
 **Owner:** [asdf-vm](https://github.com/asdf-vm)\
 **Description:** Extendable version manager with support for Ruby, Node.js,
@@ -4115,106 +4552,61 @@ Elixir, Erlang & more\
 **Topics:** asdf-vm, bash, cli, elixir, elvish, erlang, fish, golang,
 multiple-languages, node, nushell, powershell, python, ruby, shell,
 version-manager, zsh\
-**Stars:** 25628\
+**Stars:** 25631\
 **Last Pushed:** 2026-11-11
 
 ---
 
-### [cytoscape.js](https://github.com/cytoscape/cytoscape.js) (11300 🌟)
+### [cytoscape.js](https://github.com/cytoscape/cytoscape.js) (11316 🌟)
 
 **Owner:** [cytoscape](https://github.com/cytoscape)\
 **Description:** Graph theory (network) library for visualisation and analysis\
 **Topics:** analysis, cytoscapejs, graph-theory, javascript, network,
 visualisation, visualization\
-**Stars:** 11300\
+**Stars:** 11316\
 **Last Pushed:** 2026-11-10
 
 ---
 
-### [immer](https://github.com/immerjs/immer) (29005 🌟)
-
-**Owner:** [immerjs](https://github.com/immerjs)\
-**Description:** Create the next immutable state by mutating the current one\
-**Topics:** immutable, immutables, reducer, redux, state-tree\
-**Stars:** 29005\
-**Last Pushed:** 2026-11-10
-
----
-
-### [cream](https://github.com/borkdude/cream) (176 🌟)
+### [cream](https://github.com/borkdude/cream) (177 🌟)
 
 **Owner:** [borkdude](https://github.com/borkdude)\
 **Description:** Fast starting Clojure runtime built with GraalVM native-image +
 Crema\
-**Stars:** 176\
+**Stars:** 177\
 **Last Pushed:** 2026-11-10
 
 ---
 
-### [taia.ds](https://github.com/DanBunea/taia.ds) (7 🌟)
-
-**Owner:** [DanBunea](https://github.com/DanBunea)\
-**Description:** Datastar + XState-style state machines + Clojure: an
-opinionated, component-based library for server-side UI.\
-**Stars:** 7\
-**Last Pushed:** 2026-11-10
-
----
-
-### [sigma.js](https://github.com/jacomyal/sigma.js) (12246 🌟)
-
-**Owner:** [jacomyal](https://github.com/jacomyal)\
-**Description:** A JavaScript library aimed at visualizing graphs of thousands
-of nodes and edges\
-**Topics:** data-visualization, graph, graph-drawing, graph-drawing-framework,
-graphs, javascript, webgl\
-**Stars:** 12246\
-**Last Pushed:** 2026-11-10
-
----
-
-### [frp](https://github.com/fatedier/frp) (110700 🌟)
+### [frp](https://github.com/fatedier/frp) (110850 🌟)
 
 **Owner:** [fatedier](https://github.com/fatedier)\
 **Description:** A fast reverse proxy to help you expose a local server behind a
 NAT or firewall to the internet.\
 **Topics:** expose, firewall, frp, go, http-proxy, nat, p2p, proxy,
 reverse-proxy, tunnel\
-**Stars:** 110700\
+**Stars:** 110850\
 **Last Pushed:** 2026-11-10
 
 ---
 
-### [langextract](https://github.com/google/langextract) (39348 🌟)
-
-**Owner:** [google](https://github.com/google)\
-**Description:** A Python library for extracting structured information from
-unstructured text using LLMs with precise source grounding and interactive
-visualization.\
-**Topics:** gemini, gemini-ai, gemini-api, gemini-flash, gemini-pro,
-information-extration, large-language-models, llm, nlp, python, structured-data\
-**Stars:** 39348\
-**Last Pushed:** 2026-11-10
-
----
-
-### [homebrew-autoupdate](https://github.com/DomT4/homebrew-autoupdate) (1544 🌟)
+### [homebrew-autoupdate](https://github.com/DomT4/homebrew-autoupdate) (1548 🌟)
 
 **Owner:** [DomT4](https://github.com/DomT4)\
 **Description:** :tropical_drink: An easy, convenient way to automatically
 update Homebrew.\
 **Topics:** homebrew, homebrew-autoupdate, ruby\
-**Stars:** 1544\
+**Stars:** 1548\
 **Last Pushed:** 2026-11-10
 
 ---
 
-### [paper_trail](https://github.com/paper-trail-gem/paper_trail) (7028 🌟)
+### [paper_trail](https://github.com/paper-trail-gem/paper_trail) (7029 🌟)
 
 **Owner:** [paper-trail-gem](https://github.com/paper-trail-gem)\
 **Description:** Track changes to your rails models\
 **Topics:** activerecord, audit, log, rails, ruby\
-**Stars:** 7028\
+**Stars:** 7029\
 **Last Pushed:** 2026-11-09
 
 ---
@@ -4230,23 +4622,12 @@ package-manager, shell, windows, zsh\
 
 ---
 
-### [clojure-lsp](https://github.com/clojure-lsp/clojure-lsp) (1324 🌟)
-
-**Owner:** [clojure-lsp](https://github.com/clojure-lsp)\
-**Description:** Clojure & ClojureScript Language Server (LSP) implementation\
-**Topics:** clj, clojure, clojure-lsp, graalvm, hacktoberfest, language-server,
-lsp, lsp-support, native-binaries, refactorings\
-**Stars:** 1324\
-**Last Pushed:** 2026-11-09
-
----
-
-### [cli](https://github.com/babashka/cli) (297 🌟)
+### [cli](https://github.com/babashka/cli) (305 🌟)
 
 **Owner:** [babashka](https://github.com/babashka)\
 **Description:** Turn Clojure functions into CLIs!\
 **Topics:** babashka, clojure, command-line\
-**Stars:** 297\
+**Stars:** 305\
 **Last Pushed:** 2026-11-09
 
 ---
@@ -4261,72 +4642,46 @@ lsp, lsp-support, native-binaries, refactorings\
 
 ---
 
-### [ciao](https://github.com/brotandgames/ciao) (1982 🌟)
+### [ciao](https://github.com/brotandgames/ciao) (1981 🌟)
 
 **Owner:** [brotandgames](https://github.com/brotandgames)\
 **Description:** HTTP checks & tests (private & public) monitoring - check the
 status of your URL\
 **Topics:** alerting, application-monitoring, http, monitoring, prometheus,
 uptime, website-monitor\
-**Stars:** 1982\
+**Stars:** 1981\
 **Last Pushed:** 2026-11-09
 
 ---
 
-### [tuxedo](https://github.com/webstonehq/tuxedo) (1909 🌟)
+### [tuxedo](https://github.com/webstonehq/tuxedo) (1914 🌟)
 
 **Owner:** [webstonehq](https://github.com/webstonehq)\
 **Description:** A fast, keyboard-driven terminal UI for todo.txt.\
 **Topics:** todo, todo-app, todotxt, tui\
-**Stars:** 1909\
+**Stars:** 1914\
 **Last Pushed:** 2026-11-09
 
 ---
 
-### [bunny](https://github.com/ruby-amqp/bunny) (1424 🌟)
+### [bunny](https://github.com/ruby-amqp/bunny) (1425 🌟)
 
 **Owner:** [ruby-amqp](https://github.com/ruby-amqp)\
 **Description:** Bunny is a popular, easy to use, mature Ruby client for
 RabbitMQ\
 **Topics:** amqp, amqp0-9-1, messaging, rabbitmq, ruby\
-**Stars:** 1424\
+**Stars:** 1425\
 **Last Pushed:** 2026-11-09
 
 ---
 
-### [mutex_m](https://github.com/ruby/mutex_m) (78 🌟)
-
-**Owner:** [ruby](https://github.com/ruby)\
-**Description:** Mixin to extend objects to be handled like a Mutex\
-**Topics:** ruby\
-**Stars:** 78\
-**Last Pushed:** 2026-11-09
-
----
-
-### [ugrep](https://github.com/Genivia/ugrep) (3339 🌟)
-
-**Owner:** [Genivia](https://github.com/Genivia)\
-**Description:** 🔍 ugrep 7.8 file pattern searcher -- a user-friendly, faster,
-more capable grep replacement. Includes a TUI, Google-like Boolean search with
-AND/OR/NOT, fuzzy search, hexdumps, searches (nested) archives (zip, 7z, tar,
-pax, cpio), compressed files (gz, Z, bz2, lzma, xz, lz4, zstd, brotli), pdfs,
-docs, and more\
-**Topics:** code-search, file-indexing, file-search, fuzzy-search, grep,
-hexdump, interactive, recursively-search, regex, ripgrep, search,
-silver-searcher, tar, tui, unicode, zip\
-**Stars:** 3339\
-**Last Pushed:** 2026-11-09
-
----
-
-### [llamafile](https://github.com/mozilla-ai/llamafile) (26690 🌟)
+### [llamafile](https://github.com/mozilla-ai/llamafile) (26744 🌟)
 
 **Owner:** [mozilla-ai](https://github.com/mozilla-ai)\
 **Description:** Distribute and run LLMs with a single file.\
 **Topics:** cross-platform, gguf, llama-cpp, local-ai, local-inference,
 local-llm, open-source-ai, single-file-executable, speech-to-text\
-**Stars:** 26690\
+**Stars:** 26744\
 **Last Pushed:** 2026-11-09
 
 ---
@@ -4340,24 +4695,13 @@ local-llm, open-source-ai, single-file-executable, speech-to-text\
 
 ---
 
-### [LazyVim](https://github.com/LazyVim/LazyVim) (27903 🌟)
+### [LazyVim](https://github.com/LazyVim/LazyVim) (27938 🌟)
 
 **Owner:** [LazyVim](https://github.com/LazyVim)\
 **Description:** Neovim config for the lazy\
 **Topics:** neovim, neovim-conf, neovim-config, neovim-configuration,
 neovim-plugin, nvim\
-**Stars:** 27903\
-**Last Pushed:** 2026-11-08
-
----
-
-### [mnemonist](https://github.com/Yomguithereal/mnemonist) (2440 🌟)
-
-**Owner:** [Yomguithereal](https://github.com/Yomguithereal)\
-**Description:** Curated collection of data structures for the
-JavaScript/TypeScript language.\
-**Topics:** data-structure\
-**Stars:** 2440\
+**Stars:** 27938\
 **Last Pushed:** 2026-11-08
 
 ---
@@ -4382,11 +4726,11 @@ JavaScript/TypeScript language.\
 
 ---
 
-### [absurd](https://github.com/earendil-works/absurd) (2569 🌟)
+### [absurd](https://github.com/earendil-works/absurd) (2578 🌟)
 
 **Owner:** [earendil-works](https://github.com/earendil-works)\
 **Description:** An experiment in durability\
-**Stars:** 2569\
+**Stars:** 2578\
 **Last Pushed:** 2026-11-08
 
 ---
@@ -4401,18 +4745,18 @@ writing data records\
 
 ---
 
-### [clojask](https://github.com/clojure-finance/clojask) (126 🌟)
+### [clojask](https://github.com/clojure-finance/clojask) (127 🌟)
 
 **Owner:** [clojure-finance](https://github.com/clojure-finance)\
 **Description:** Clojask is a Clojure data processing framework with parallel
 computing on larger-than-memory datasets\
 **Topics:** big-data, clojure, dataframe, parallel-computing\
-**Stars:** 126\
+**Stars:** 127\
 **Last Pushed:** 2026-11-08
 
 ---
 
-### [wirehole](https://github.com/IAmStoxe/wirehole) (4974 🌟)
+### [wirehole](https://github.com/IAmStoxe/wirehole) (4976 🌟)
 
 **Owner:** [IAmStoxe](https://github.com/IAmStoxe)\
 **Description:** WireHole is a combination of WireGuard, Pi-hole, and Unbound in
@@ -4422,7 +4766,7 @@ capabilities thanks to Pi-hole, and DNS caching, additional privacy options, and
 upstream providers via Unbound.\
 **Topics:** ad-blocking, adblock, dns, dns-provider, docker, pi-hole, pihole,
 unbound, vpn, wireguard\
-**Stars:** 4974\
+**Stars:** 4976\
 **Last Pushed:** 2026-11-08
 
 ---
@@ -4439,22 +4783,13 @@ ruby, server\
 
 ---
 
-### [glance](https://github.com/glanceapp/glance) (38342 🌟)
+### [glance](https://github.com/glanceapp/glance) (38416 🌟)
 
 **Owner:** [glanceapp](https://github.com/glanceapp)\
 **Description:** A self-hosted dashboard that puts all your feeds in one place\
 **Topics:** aggregator, dashboard, docker, feed-reader, go, homelab, homepage,
 monitoring, reddit, rss, rss-reader, self-hosted, startpage, youtube\
-**Stars:** 38342\
-**Last Pushed:** 2026-11-07
-
----
-
-### [clojurific](https://github.com/WhimsicalCode/clojurific) (47 🌟)
-
-**Owner:** [WhimsicalCode](https://github.com/WhimsicalCode)\
-**Description:** Clojure to JS compiler\
-**Stars:** 47\
+**Stars:** 38416\
 **Last Pushed:** 2026-11-07
 
 ---
@@ -4468,14 +4803,14 @@ monitoring, reddit, rss, rss-reader, self-hosted, startpage, youtube\
 
 ---
 
-### [markitdown](https://github.com/microsoft/markitdown) (197629 🌟)
+### [markitdown](https://github.com/microsoft/markitdown) (198889 🌟)
 
 **Owner:** [microsoft](https://github.com/microsoft)\
 **Description:** Python tool for converting files and office documents to
 Markdown.\
 **Topics:** autogen, autogen-extension, langchain, markdown, microsoft-office,
 openai, pdf\
-**Stars:** 197629\
+**Stars:** 198889\
 **Last Pushed:** 2026-11-07
 
 ---
@@ -4490,24 +4825,24 @@ renders hiccup to DOM or to strings.\
 
 ---
 
-### [rubycritic](https://github.com/whitesmith/rubycritic) (3509 🌟)
+### [rubycritic](https://github.com/whitesmith/rubycritic) (3508 🌟)
 
 **Owner:** [whitesmith](https://github.com/whitesmith)\
 **Description:** A Ruby code quality reporter\
 **Topics:** best-practices, metrics, quality-reporter, ruby, static-analysis\
-**Stars:** 3509\
+**Stars:** 3508\
 **Last Pushed:** 2026-11-06
 
 ---
 
-### [bridgetown](https://github.com/bridgetownrb/bridgetown) (1379 🌟)
+### [bridgetown](https://github.com/bridgetownrb/bridgetown) (1382 🌟)
 
 **Owner:** [bridgetownrb](https://github.com/bridgetownrb)\
 **Description:** A next-generation progressive site generator & fullstack
 framework, powered by Ruby\
 **Topics:** blog-engine, bridgetown, documentation-tool, esbuild, jamstack,
 ruby, static-site-generator\
-**Stars:** 1379\
+**Stars:** 1382\
 **Last Pushed:** 2026-11-06
 
 ---
@@ -4537,12 +4872,12 @@ multipart-parser, querystring-parser, serverless\
 
 ---
 
-### [vhs](https://github.com/charmbracelet/vhs) (21368 🌟)
+### [vhs](https://github.com/charmbracelet/vhs) (21445 🌟)
 
 **Owner:** [charmbracelet](https://github.com/charmbracelet)\
 **Description:** Your CLI home video recorder 📼\
 **Topics:** ascii, cli, command-line, gif, recording, terminal, vhs, video\
-**Stars:** 21368\
+**Stars:** 21445\
 **Last Pushed:** 2026-11-06
 
 ---
@@ -4558,21 +4893,21 @@ Clojure\
 
 ---
 
-### [xh](https://github.com/ducaale/xh) (8204 🌟)
+### [xh](https://github.com/ducaale/xh) (8259 🌟)
 
 **Owner:** [ducaale](https://github.com/ducaale)\
 **Description:** Friendly and fast tool for sending HTTP requests\
 **Topics:** api-testing, cli, developer-tools, http-client, rust, terminal\
-**Stars:** 8204\
+**Stars:** 8259\
 **Last Pushed:** 2026-11-06
 
 ---
 
-### [groupdate](https://github.com/ankane/groupdate) (3885 🌟)
+### [groupdate](https://github.com/ankane/groupdate) (3884 🌟)
 
 **Owner:** [ankane](https://github.com/ankane)\
 **Description:** The simplest way to group temporal data\
-**Stars:** 3885\
+**Stars:** 3884\
 **Last Pushed:** 2026-11-06
 
 ---
@@ -4587,45 +4922,35 @@ Clojure\
 
 ---
 
-### [OpenBudgeteer](https://github.com/TheAxelander/OpenBudgeteer) (974 🌟)
+### [OpenBudgeteer](https://github.com/TheAxelander/OpenBudgeteer) (977 🌟)
 
 **Owner:** [TheAxelander](https://github.com/TheAxelander)\
 **Description:** OpenBudgeteer is a budgeting app based on the Bucket Budgeting
 Principle\
 **Topics:** accounting, blazor, budgeting, csharp, docker, dotnet, financial,
 money, self-hosted, web-app, web-application\
-**Stars:** 974\
+**Stars:** 977\
 **Last Pushed:** 2026-11-05
 
 ---
 
-### [zx](https://github.com/google/zx) (45865 🌟)
+### [zx](https://github.com/google/zx) (45878 🌟)
 
 **Owner:** [google](https://github.com/google)\
 **Description:** A tool for writing better scripts\
 **Topics:** bash, child-process, cli, exec, javascript, nodejs, pipe, shell,
 spawn\
-**Stars:** 45865\
+**Stars:** 45878\
 **Last Pushed:** 2026-11-05
 
 ---
 
-### [rodauth-omniauth](https://github.com/janko/rodauth-omniauth) (65 🌟)
+### [rodauth-omniauth](https://github.com/janko/rodauth-omniauth) (66 🌟)
 
 **Owner:** [janko](https://github.com/janko)\
 **Description:** OmniAuth login and registration for Rodauth authentication
 framework\
-**Stars:** 65\
-**Last Pushed:** 2026-11-05
-
----
-
-### [slidev](https://github.com/slidevjs/slidev) (49593 🌟)
-
-**Owner:** [slidevjs](https://github.com/slidevjs)\
-**Description:** Presentation Slides for Developers\
-**Topics:** markdown, presentation, slides, vite, vue, vueuse\
-**Stars:** 49593\
+**Stars:** 66\
 **Last Pushed:** 2026-11-05
 
 ---
@@ -4637,27 +4962,6 @@ framework\
 inline syntax for clojure.spec and Malli\
 **Stars:** 259\
 **Last Pushed:** 2026-11-05
-
----
-
-### [glow](https://github.com/charmbracelet/glow) (28128 🌟)
-
-**Owner:** [charmbracelet](https://github.com/charmbracelet)\
-**Description:** Render markdown on the CLI, with pizzazz! 💅🏻\
-**Topics:** cli, excitement, hacktoberfest, markdown\
-**Stars:** 28128\
-**Last Pushed:** 2026-11-04
-
----
-
-### [neomd](https://github.com/ssp-data/neomd) (293 🌟)
-
-**Owner:** [ssp-data](https://github.com/ssp-data)\
-**Description:** Keyboard-first TUI email: write in Neovim, render as Markdown,
-screen senders first, organize emails once.\
-**Topics:** email, markdown, neovim\
-**Stars:** 293\
-**Last Pushed:** 2026-11-04
 
 ---
 
@@ -4690,105 +4994,68 @@ screen senders first, organize emails once.\
 
 ---
 
-### [erd-editor](https://github.com/dineug/erd-editor) (1754 🌟)
-
-**Owner:** [dineug](https://github.com/dineug)\
-**Description:** Design database schemas as ERDs in your browser, VS Code,
-JetBrains IDEs or Obsidian. Import SQL, DBML and GraphQL, export DDL and code,
-and let coding agents edit live over MCP.\
-**Topics:** code-generation, data-modeling, database, database-design,
-database-schema, dbml, ddl, diagram, entity-relationship-diagram, er-diagram,
-erd, erdiagram, graphql, intellij-plugin, mcp, mcp-server, obsidian-plugin, sql,
-vscode-extension, web-components\
-**Stars:** 1754\
-**Last Pushed:** 2026-11-03
-
----
-
-### [wttr.in](https://github.com/chubin/wttr.in) (30808 🌟)
-
-**Owner:** [chubin](https://github.com/chubin)\
-**Description:** :partly_sunny: The right way to check the weather\
-**Topics:** ascii-art, curl, terminal, weather, weather-api, weather-app,
-weather-information\
-**Stars:** 30808\
-**Last Pushed:** 2026-11-03
-
----
-
-### [anime](https://github.com/juliangarnier/anime) (74962 🌟)
+### [anime](https://github.com/juliangarnier/anime) (75228 🌟)
 
 **Owner:** [juliangarnier](https://github.com/juliangarnier)\
 **Description:** JavaScript animation engine\
 **Topics:** animation, anime, canvas, css, javascript, javascript-library, svg\
-**Stars:** 74962\
+**Stars:** 75228\
 **Last Pushed:** 2026-11-02
 
 ---
 
-### [ring-jetty9-adapter](https://github.com/sunng87/ring-jetty9-adapter) (299 🌟)
-
-**Owner:** [sunng87](https://github.com/sunng87)\
-**Description:** An enhanced version of jetty adapter for ring, with additional
-features like websockets, http/2 and http/3\
-**Topics:** clojure, clojure-ring, http, jetty, websockets\
-**Stars:** 299\
-**Last Pushed:** 2026-11-02
-
----
-
-### [browsh](https://github.com/browsh-org/browsh) (19137 🌟)
+### [browsh](https://github.com/browsh-org/browsh) (19144 🌟)
 
 **Owner:** [browsh-org](https://github.com/browsh-org)\
 **Description:** A fully-modern text-based browser, rendering to TTY and
 browsers\
 **Topics:** bandwidth-saver, http-performance, mosh, ssh, tty, vnc\
-**Stars:** 19137\
+**Stars:** 19144\
 **Last Pushed:** 2026-11-02
 
 ---
 
-### [diagrams](https://github.com/mingrammer/diagrams) (42826 🌟)
+### [diagrams](https://github.com/mingrammer/diagrams) (42835 🌟)
 
 **Owner:** [mingrammer](https://github.com/mingrammer)\
 **Description:** :art: Diagram as Code for prototyping cloud system
 architectures\
 **Topics:** architecture, diagram, diagram-as-code, graphviz\
-**Stars:** 42826\
+**Stars:** 42835\
 **Last Pushed:** 2026-11-02
 
 ---
 
-### [pdfcpu](https://github.com/pdfcpu/pdfcpu) (8917 🌟)
+### [pdfcpu](https://github.com/pdfcpu/pdfcpu) (8925 🌟)
 
 **Owner:** [pdfcpu](https://github.com/pdfcpu)\
 **Description:** PDF tooling for Go and the command line.\
 **Topics:** cli, go, golang, golang-library, pdf, pdf-files, pdf-tools\
-**Stars:** 8917\
+**Stars:** 8925\
 **Last Pushed:** 2026-11-02
 
 ---
 
-### [Awesome_Math_Books](https://github.com/valeman/Awesome_Math_Books) (7510 🌟)
+### [Awesome_Math_Books](https://github.com/valeman/Awesome_Math_Books) (7526 🌟)
 
 **Owner:** [valeman](https://github.com/valeman)\
 **Description:** No description provided.\
-**Stars:** 7510\
+**Stars:** 7526\
 **Last Pushed:** 2026-11-02
 
 ---
 
-### [jq](https://github.com/jqlang/jq) (36212 🌟)
+### [jq](https://github.com/jqlang/jq) (36457 🌟)
 
 **Owner:** [jqlang](https://github.com/jqlang)\
 **Description:** Command-line JSON processor\
 **Topics:** jq\
-**Stars:** 36212\
+**Stars:** 36457\
 **Last Pushed:** 2026-11-02
 
 ---
 
-### [van](https://github.com/vanjs-org/van) (4464 🌟)
+### [van](https://github.com/vanjs-org/van) (4465 🌟)
 
 **Owner:** [vanjs-org](https://github.com/vanjs-org)\
 **Description:** 🍦 VanJS: World's smallest reactive UI framework. Incredibly
@@ -4797,7 +5064,7 @@ Powerful, Insanely Small - Everyone can build a useful UI app in an hour.\
 lightweight-framework, lightweight-javascript-library, minimalist,
 no-dependencies, no-setup, reactive, reactive-ui, ui-framework, ultra-light,
 ultra-thin, vanilla-dom-manipulation, vanilla-javascript, vanilla-js, vannilajs\
-**Stars:** 4464\
+**Stars:** 4465\
 **Last Pushed:** 2026-11-01
 
 ---
@@ -4822,35 +5089,35 @@ micro-businesses\
 
 ---
 
-### [polylith](https://github.com/polyfy/polylith) (618 🌟)
+### [polylith](https://github.com/polyfy/polylith) (619 🌟)
 
 **Owner:** [polyfy](https://github.com/polyfy)\
 **Description:** A tool used to develop Polylith based architectures in
 Clojure.\
 **Topics:** polylith\
-**Stars:** 618\
+**Stars:** 619\
 **Last Pushed:** 2026-11-01
 
 ---
 
-### [hyperfine](https://github.com/sharkdp/hyperfine) (29323 🌟)
+### [hyperfine](https://github.com/sharkdp/hyperfine) (29403 🌟)
 
 **Owner:** [sharkdp](https://github.com/sharkdp)\
 **Description:** A command-line benchmarking tool\
 **Topics:** benchmark, cli, command-line, rust, terminal, tool\
-**Stars:** 29323\
+**Stars:** 29403\
 **Last Pushed:** 2026-11-01
 
 ---
 
-### [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) (184865 🌟)
+### [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) (184848 🌟)
 
 **Owner:** [getify](https://github.com/getify)\
 **Description:** A book series (2 published editions) on the JS language.\
 **Topics:** async, book, book-series, closures, education, es2015, es6,
 javascript, learn-to-code, programming, prototypes, training-materials,
 training-providers\
-**Stars:** 184865\
+**Stars:** 184848\
 **Last Pushed:** 2026-10-31
 
 ---
@@ -4867,21 +5134,21 @@ web-application-development\
 
 ---
 
-### [sqlean](https://github.com/nalgeon/sqlean) (4394 🌟)
+### [sqlean](https://github.com/nalgeon/sqlean) (4398 🌟)
 
 **Owner:** [nalgeon](https://github.com/nalgeon)\
 **Description:** The ultimate set of SQLite extensions\
 **Topics:** sqlite, sqlite-extension\
-**Stars:** 4394\
+**Stars:** 4398\
 **Last Pushed:** 2026-10-31
 
 ---
 
-### [serpbear](https://github.com/towfiqi/serpbear) (2191 🌟)
+### [serpbear](https://github.com/towfiqi/serpbear) (2197 🌟)
 
 **Owner:** [towfiqi](https://github.com/towfiqi)\
 **Description:** Search Engine Position Rank Tracking App\
-**Stars:** 2191\
+**Stars:** 2197\
 **Last Pushed:** 2026-10-30
 
 ---
@@ -4892,15 +5159,6 @@ web-application-development\
 **Description:** A CLI tool to quickly scaffold and develop Roda web apps and
 APIs (roda-project.github.io)\
 **Stars:** 8\
-**Last Pushed:** 2026-10-30
-
----
-
-### [simpleviz](https://github.com/sstoehrm/simpleviz) (14 🌟)
-
-**Owner:** [sstoehrm](https://github.com/sstoehrm)\
-**Description:** Diagrams, docs and slides from plain markdown and EDN files\
-**Stars:** 14\
 **Last Pushed:** 2026-10-30
 
 ---
@@ -4925,11 +5183,11 @@ literate-programming, notebooks, visualization\
 
 ---
 
-### [ripple](https://github.com/Ripple-TS/ripple) (7412 🌟)
+### [ripple](https://github.com/Ripple-TS/ripple) (7413 🌟)
 
 **Owner:** [Ripple-TS](https://github.com/Ripple-TS)\
 **Description:** the elegant TypeScript UI framework\
-**Stars:** 7412\
+**Stars:** 7413\
 **Last Pushed:** 2026-10-29
 
 ---
@@ -4944,24 +5202,12 @@ images in 2 seconds.\
 
 ---
 
-### [charm.clj](https://github.com/TimoKramer/charm.clj) (127 🌟)
+### [charm.clj](https://github.com/TimoKramer/charm.clj) (128 🌟)
 
 **Owner:** [TimoKramer](https://github.com/TimoKramer)\
 **Description:** A Clojure TUI (Terminal User Interface) library inspired by
 Bubble Tea\
-**Stars:** 127\
-**Last Pushed:** 2026-10-28
-
----
-
-### [sqlit](https://github.com/Maxteabag/sqlit) (5002 🌟)
-
-**Owner:** [Maxteabag](https://github.com/Maxteabag)\
-**Description:** A user friendly TUI for SQL databases. Written in python.
-Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more.\
-**Topics:** cockroachdb, command-line-tool, duckdb, mariadb, mysql, oracle,
-postgresql, python, sql, sqlite, ssh, tui, turso\
-**Stars:** 5002\
+**Stars:** 128\
 **Last Pushed:** 2026-10-28
 
 ---
@@ -4972,17 +5218,6 @@ postgresql, python, sql, sqlite, ssh, tui, turso\
 **Description:** A system for processing messages from RabbitMQ.\
 **Stars:** 876\
 **Last Pushed:** 2026-10-28
-
----
-
-### [wombat](https://github.com/felipecsl/wombat) (1360 🌟)
-
-**Owner:** [felipecsl](https://github.com/felipecsl)\
-**Description:** Lightweight Ruby web crawler/scraper with an elegant DSL which
-extracts structured data from pages.\
-**Topics:** crawler, dsl, ruby, scraper\
-**Stars:** 1360\
-**Last Pushed:** 2026-10-27
 
 ---
 
@@ -5006,13 +5241,13 @@ projects\
 
 ---
 
-### [Lists](https://github.com/blocklistproject/Lists) (5168 🌟)
+### [Lists](https://github.com/blocklistproject/Lists) (5174 🌟)
 
 **Owner:** [blocklistproject](https://github.com/blocklistproject)\
 **Description:** Primary Block Lists\
 **Topics:** adblock, adblock-list, blocklist, pi-hole-blocklists, pi-hole-lists,
 pihole, pihole-adblocker-list, pihole-blocklists\
-**Stars:** 5168\
+**Stars:** 5174\
 **Last Pushed:** 2026-10-27
 
 ---
@@ -5026,44 +5261,44 @@ pihole, pihole-adblocker-list, pihole-blocklists\
 
 ---
 
-### [pako](https://github.com/nodeca/pako) (6139 🌟)
+### [pako](https://github.com/nodeca/pako) (6141 🌟)
 
 **Owner:** [nodeca](https://github.com/nodeca)\
 **Description:** high speed zlib port to javascript, works in browser & node.js\
 **Topics:** zlib, zlib-port\
-**Stars:** 6139\
+**Stars:** 6141\
 **Last Pushed:** 2026-10-26
 
 ---
 
-### [pocketbase](https://github.com/pocketbase/pocketbase) (61576 🌟)
+### [pocketbase](https://github.com/pocketbase/pocketbase) (61600 🌟)
 
 **Owner:** [pocketbase](https://github.com/pocketbase)\
 **Description:** Open Source realtime backend in 1 file\
 **Topics:** authentication, backend, golang, realtime\
-**Stars:** 61576\
+**Stars:** 61600\
 **Last Pushed:** 2026-10-26
 
 ---
 
-### [prosopite](https://github.com/charkost/prosopite) (1924 🌟)
+### [prosopite](https://github.com/charkost/prosopite) (1923 🌟)
 
 **Owner:** [charkost](https://github.com/charkost)\
 **Description:** Rails N+1 queries auto-detection with zero false positives /
 false negatives\
 **Topics:** performance, rails\
-**Stars:** 1924\
+**Stars:** 1923\
 **Last Pushed:** 2026-10-26
 
 ---
 
-### [shiori](https://github.com/go-shiori/shiori) (11880 🌟)
+### [shiori](https://github.com/go-shiori/shiori) (11885 🌟)
 
 **Owner:** [go-shiori](https://github.com/go-shiori)\
 **Description:** Simple bookmark manager built with Go\
 **Topics:** bookmark-manager, command-line, go, golang, hacktoberfest,
 web-interface\
-**Stars:** 11880\
+**Stars:** 11885\
 **Last Pushed:** 2026-10-26
 
 ---
@@ -5078,12 +5313,12 @@ web-interface\
 
 ---
 
-### [shelljs](https://github.com/shelljs/shelljs) (14398 🌟)
+### [shelljs](https://github.com/shelljs/shelljs) (14397 🌟)
 
 **Owner:** [shelljs](https://github.com/shelljs)\
 **Description:** :shell: Portable Unix shell commands for Node.js\
 **Topics:** bash, javascript, node, nodejs, shell, shelljs, unix\
-**Stars:** 14398\
+**Stars:** 14397\
 **Last Pushed:** 2026-10-25
 
 ---
@@ -5116,12 +5351,12 @@ web-interface\
 
 ---
 
-### [YouPlot](https://github.com/red-data-tools/YouPlot) (4878 🌟)
+### [YouPlot](https://github.com/red-data-tools/YouPlot) (4881 🌟)
 
 **Owner:** [red-data-tools](https://github.com/red-data-tools)\
 **Description:** A command line tool that draw plots on the terminal.\
 **Topics:** cli, csv, ruby, terminal, tsv, tui, visualization\
-**Stars:** 4878\
+**Stars:** 4881\
 **Last Pushed:** 2026-10-24
 
 ---
@@ -5154,16 +5389,16 @@ much as possible to the PDF specification from Adobe.\
 
 ---
 
-### [komodo](https://github.com/moghtech/komodo) (12997 🌟)
+### [komodo](https://github.com/moghtech/komodo) (13045 🌟)
 
 **Owner:** [moghtech](https://github.com/moghtech)\
 **Description:** 🦎 a tool to build and deploy software on many servers 🦎\
-**Stars:** 12997\
+**Stars:** 13045\
 **Last Pushed:** 2026-10-23
 
 ---
 
-### [dockge](https://github.com/louislam/dockge) (24872 🌟)
+### [dockge](https://github.com/louislam/dockge) (24922 🌟)
 
 **Owner:** [louislam](https://github.com/louislam)\
 **Description:** A fancy, easy-to-use and reactive self-hosted docker
@@ -5171,7 +5406,7 @@ compose.yaml stack-oriented manager\
 **Topics:** docker, docker-compose, docker-deployment, docker-stack,
 docker-stack-deploy, docker-ui, responsive, self-hosted, selfhosted,
 single-page-app, socket-io, webapp, websocket\
-**Stars:** 24872\
+**Stars:** 24922\
 **Last Pushed:** 2026-10-23
 
 ---
@@ -5185,16 +5420,6 @@ single-page-app, socket-io, webapp, websocket\
 
 ---
 
-### [chartkick](https://github.com/ankane/chartkick) (6525 🌟)
-
-**Owner:** [ankane](https://github.com/ankane)\
-**Description:** Create beautiful JavaScript charts with one line of Ruby\
-**Topics:** chartjs, charts, google-charts, highcharts, visualization\
-**Stars:** 6525\
-**Last Pushed:** 2026-10-22
-
----
-
 ### [cljfmt](https://github.com/weavejester/cljfmt) (1231 🌟)
 
 **Owner:** [weavejester](https://github.com/weavejester)\
@@ -5205,13 +5430,13 @@ single-page-app, socket-io, webapp, websocket\
 
 ---
 
-### [mop](https://github.com/mop-tracker/mop) (2213 🌟)
+### [mop](https://github.com/mop-tracker/mop) (2216 🌟)
 
 **Owner:** [mop-tracker](https://github.com/mop-tracker)\
 **Description:** Stock market tracker for hackers.\
 **Topics:** bitcoin, cryptocurrency, finance, go, golang, stock-market, stocks,
 terminal, trading\
-**Stars:** 2213\
+**Stars:** 2216\
 **Last Pushed:** 2026-10-22
 
 ---
@@ -5226,49 +5451,12 @@ terminal, trading\
 
 ---
 
-### [whenever](https://github.com/javan/whenever) (8846 🌟)
+### [whenever](https://github.com/javan/whenever) (8845 🌟)
 
 **Owner:** [javan](https://github.com/javan)\
 **Description:** Cron jobs in Ruby\
-**Stars:** 8846\
+**Stars:** 8845\
 **Last Pushed:** 2026-10-21
-
----
-
-### [wstunnel](https://github.com/erebe/wstunnel) (7211 🌟)
-
-**Owner:** [erebe](https://github.com/erebe)\
-**Description:** Tunnel all your traffic over Websocket or HTTP2 - Bypass
-firewalls/DPI - Static binary available\
-**Topics:** http2, reverse-tunnel, socks, socks5, socks5-proxy, tcp-tunnel,
-transparent-proxy, tunneling, udp-tunnel, websocket, wireguard,
-wireguard-tunnel\
-**Stars:** 7211\
-**Last Pushed:** 2026-10-19
-
----
-
-### [tagify](https://github.com/yairEO/tagify) (3890 🌟)
-
-**Owner:** [yairEO](https://github.com/yairEO)\
-**Description:** 🔖 lightweight, efficient Tags input component in Vanilla JS /
-React / Angular / Vue\
-**Topics:** angular-component, html, input, javascript, react, react-component,
-reactjs, tagging, tagify, tags\
-**Stars:** 3890\
-**Last Pushed:** 2026-10-19
-
----
-
-### [logtape](https://github.com/dahlia/logtape) (2035 🌟)
-
-**Owner:** [dahlia](https://github.com/dahlia)\
-**Description:** Unobtrusive logging library with zero dependencies for Deno,
-Node.js, Bun, browsers, and edge functions\
-**Topics:** bun, deno, javascript, log, logging, nodejs, structured-logging,
-typescript\
-**Stars:** 2035\
-**Last Pushed:** 2026-10-19
 
 ---
 
@@ -5282,7 +5470,7 @@ typescript\
 
 ---
 
-### [orama](https://github.com/oramasearch/orama) (10619 🌟)
+### [orama](https://github.com/oramasearch/orama) (10623 🌟)
 
 **Owner:** [oramasearch](https://github.com/oramasearch)\
 **Description:** 🌌 A complete search engine and RAG pipeline in your browser,
@@ -5291,7 +5479,7 @@ less than 2kb.\
 **Topics:** algiorithm, data-structures, full-text, javascript, node, search,
 search-algorithm, search-engine, typescript, typo-tolerance, vector,
 vector-database, vector-database-embedding, vector-search, vector-search-engine\
-**Stars:** 10619\
+**Stars:** 10623\
 **Last Pushed:** 2026-10-18
 
 ---
@@ -5307,19 +5495,19 @@ adapts to your development workflow.\
 
 ---
 
-### [jira-cli](https://github.com/ankitpokhrel/jira-cli) (6088 🌟)
+### [jira-cli](https://github.com/ankitpokhrel/jira-cli) (6096 🌟)
 
 **Owner:** [ankitpokhrel](https://github.com/ankitpokhrel)\
 **Description:** 🔥 Feature-rich interactive Jira command line.\
 **Topics:** atlassian, cli, cli-app, command-line, command-line-tool, console,
 go, golang, golang-cli, jira, jira-cli, made-in-nepal, productivity,
 productivity-tools, terminal, terminal-app, tui\
-**Stars:** 6088\
+**Stars:** 6096\
 **Last Pushed:** 2026-10-17
 
 ---
 
-### [awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) (46695 🌟)
+### [awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) (46718 🌟)
 
 **Owner:** [LeCoupa](https://github.com/LeCoupa)\
 **Description:** 👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages,
@@ -5328,7 +5516,7 @@ single file.\
 **Topics:** backend, bash, cheatsheet, cheatsheets, database, django, docker,
 feathersjs, frontend, javascript, kubernetes, language, nodejs, php,
 programming-language, redis, sailsjs, vim, vuejs, xcode\
-**Stars:** 46695\
+**Stars:** 46718\
 **Last Pushed:** 2026-10-17
 
 ---
@@ -5353,25 +5541,25 @@ by text- or attribute value, or by that of one of it's children.\
 
 ---
 
-### [library](https://github.com/zxing-js/library) (2950 🌟)
+### [library](https://github.com/zxing-js/library) (2949 🌟)
 
 **Owner:** [zxing-js](https://github.com/zxing-js)\
 **Description:** Multi-format 1D/2D barcode image processing library, usable in
 JavaScript ecosystem.\
 **Topics:** barcode, decoding-images, encoding-library, hacktoberfest, qrcode,
 typescript, zxing\
-**Stars:** 2950\
+**Stars:** 2949\
 **Last Pushed:** 2026-10-17
 
 ---
 
-### [openscreen](https://github.com/siddharthvaddem/openscreen) (40031 🌟)
+### [openscreen](https://github.com/siddharthvaddem/openscreen) (40041 🌟)
 
 **Owner:** [siddharthvaddem](https://github.com/siddharthvaddem)\
 **Description:** Create stunning demos for free. Open-source, no subscriptions,
 no watermarks, and free for commercial use. An alternative to Screen Studio.\
 **Topics:** electron, open-source, pixijs, screen-capture, screen-recorder\
-**Stars:** 40031\
+**Stars:** 40041\
 **Last Pushed:** 2026-10-17
 
 ---
@@ -5386,33 +5574,33 @@ Markdown editor.\
 
 ---
 
-### [pundit](https://github.com/varvet/pundit) (8519 🌟)
+### [pundit](https://github.com/varvet/pundit) (8517 🌟)
 
 **Owner:** [varvet](https://github.com/varvet)\
 **Description:** Minimal authorization through OO design and pure Ruby classes\
 **Topics:** ruby\
-**Stars:** 8519\
+**Stars:** 8517\
 **Last Pushed:** 2026-10-16
 
 ---
 
-### [zsh-completions](https://github.com/zsh-users/zsh-completions) (7919 🌟)
+### [zsh-completions](https://github.com/zsh-users/zsh-completions) (7922 🌟)
 
 **Owner:** [zsh-users](https://github.com/zsh-users)\
 **Description:** Additional completion definitions for Zsh.\
 **Topics:** completion, shell, zsh, zsh-completions\
-**Stars:** 7919\
+**Stars:** 7922\
 **Last Pushed:** 2026-10-16
 
 ---
 
-### [posting](https://github.com/darrenburns/posting) (12649 🌟)
+### [posting](https://github.com/darrenburns/posting) (12661 🌟)
 
 **Owner:** [darrenburns](https://github.com/darrenburns)\
 **Description:** The modern API client that lives in your terminal.\
 **Topics:** automation, cli, developer-tools, golang, golang-application, http,
 rest, rest-api, rest-client, ssh, terminal, textual, tui\
-**Stars:** 12649\
+**Stars:** 12661\
 **Last Pushed:** 2026-10-16
 
 ---
@@ -5457,67 +5645,34 @@ projects\
 
 ---
 
-### [isolator](https://github.com/palkan/isolator) (1125 🌟)
+### [isolator](https://github.com/palkan/isolator) (1124 🌟)
 
 **Owner:** [palkan](https://github.com/palkan)\
 **Description:** Detect non-atomic interactions within DB transactions\
 **Topics:** activerecord, developer-tools, hacktoberfest, rails, testing-tools\
-**Stars:** 1125\
+**Stars:** 1124\
 **Last Pushed:** 2026-10-14
 
 ---
 
-### [pgvectorscale](https://github.com/timescale/pgvectorscale) (3164 🌟)
+### [pgvectorscale](https://github.com/timescale/pgvectorscale) (3170 🌟)
 
 **Owner:** [timescale](https://github.com/timescale)\
 **Description:** Postgres extension for vector search (DiskANN), complements
 pgvector for performance and scale. Postgres OSS licensed.\
-**Stars:** 3164\
+**Stars:** 3170\
 **Last Pushed:** 2026-10-14
 
 ---
 
-### [buzz](https://github.com/borkdude/buzz) (37 🌟)
-
-**Owner:** [borkdude](https://github.com/borkdude)\
-**Description:** Cross client-server "framework"\
-**Topics:** babashka, clojure, reagami, squint-cljs\
-**Stars:** 37\
-**Last Pushed:** 2026-10-14
-
----
-
-### [bubblewrap](https://github.com/containers/bubblewrap) (9583 🌟)
-
-**Owner:** [containers](https://github.com/containers)\
-**Description:** Low-level unprivileged sandboxing tool used by Flatpak and
-similar projects\
-**Topics:** linux-containers, user-namespaces\
-**Stars:** 9583\
-**Last Pushed:** 2026-10-14
-
----
-
-### [odiff](https://github.com/dmtrKovalenko/odiff) (3303 🌟)
+### [odiff](https://github.com/dmtrKovalenko/odiff) (3307 🌟)
 
 **Owner:** [dmtrKovalenko](https://github.com/dmtrKovalenko)\
 **Description:** A very fast SIMD-first image comparison library (with nodejs
 API)\
 **Topics:** diff, hacktoberfest, image-comparison, odiff, pixel-perfect,
 snapshot, testing-tool, visual\
-**Stars:** 3303\
-**Last Pushed:** 2026-10-13
-
----
-
-### [echarts](https://github.com/apache/echarts) (67767 🌟)
-
-**Owner:** [apache](https://github.com/apache)\
-**Description:** Apache ECharts is a powerful, interactive charting and data
-visualization library for browser\
-**Topics:** apache, canvas, charting-library, charts, data-visualization,
-data-viz, echarts, svg, visualization\
-**Stars:** 67767\
+**Stars:** 3307\
 **Last Pushed:** 2026-10-13
 
 ---
@@ -5544,23 +5699,23 @@ claims using JSON Web Keys\
 
 ---
 
-### [fast-ruby](https://github.com/fastruby/fast-ruby) (5738 🌟)
+### [fast-ruby](https://github.com/fastruby/fast-ruby) (5737 🌟)
 
 **Owner:** [fastruby](https://github.com/fastruby)\
 **Description:** :dash: Writing Fast Ruby :heart_eyes: -- Collect Common Ruby
 idioms.\
 **Topics:** benchmark-ips, hacktoberfest, performance-optimization, ruby\
-**Stars:** 5738\
+**Stars:** 5737\
 **Last Pushed:** 2026-10-12
 
 ---
 
-### [nyan](https://github.com/toshimaru/nyan) (231 🌟)
+### [nyan](https://github.com/toshimaru/nyan) (232 🌟)
 
 **Owner:** [toshimaru](https://github.com/toshimaru)\
 **Description:** Colorizing `cat` command.\
 **Topics:** cat, go\
-**Stars:** 231\
+**Stars:** 232\
 **Last Pushed:** 2026-10-12
 
 ---
@@ -5614,23 +5769,12 @@ GraphQL API.\
 
 ---
 
-### [GitUp](https://github.com/git-up/GitUp) (12169 🌟)
+### [GitUp](https://github.com/git-up/GitUp) (12177 🌟)
 
 **Owner:** [git-up](https://github.com/git-up)\
 **Description:** The Git interface you've been missing all your life has finally
 arrived.\
-**Stars:** 12169\
-**Last Pushed:** 2026-10-08
-
----
-
-### [cljfx](https://github.com/cljfx/cljfx) (1107 🌟)
-
-**Owner:** [cljfx](https://github.com/cljfx)\
-**Description:** Declarative, functional and extensible wrapper of JavaFX
-inspired by react and re-frame\
-**Topics:** cljfx, clojure, fn-fx, functional, javafx, re-frame, react, reagent\
-**Stars:** 1107\
+**Stars:** 12177\
 **Last Pushed:** 2026-10-08
 
 ---
@@ -5644,42 +5788,42 @@ inspired by react and re-frame\
 
 ---
 
-### [awesome-static-generators](https://github.com/myles/awesome-static-generators) (3772 🌟)
+### [awesome-static-generators](https://github.com/myles/awesome-static-generators) (3771 🌟)
 
 **Owner:** [myles](https://github.com/myles)\
 **Description:** A curated list of static web site generators.\
 **Topics:** awesome-list, website\
-**Stars:** 3772\
+**Stars:** 3771\
 **Last Pushed:** 2026-10-05
 
 ---
 
-### [wtfjs](https://github.com/denysdovhan/wtfjs) (37690 🌟)
+### [wtfjs](https://github.com/denysdovhan/wtfjs) (37689 🌟)
 
 **Owner:** [denysdovhan](https://github.com/denysdovhan)\
 **Description:** 🤪 A list of funny and tricky JavaScript examples\
 **Topics:** book, handbook, javascript, js, learning, notes, specification, wtf\
-**Stars:** 37690\
+**Stars:** 37689\
 **Last Pushed:** 2026-10-05
 
 ---
 
-### [parallel](https://github.com/grosser/parallel) (4269 🌟)
+### [parallel](https://github.com/grosser/parallel) (4268 🌟)
 
 **Owner:** [grosser](https://github.com/grosser)\
 **Description:** Ruby: parallel processing made simple and fast\
-**Stars:** 4269\
+**Stars:** 4268\
 **Last Pushed:** 2026-10-05
 
 ---
 
-### [awesome-db-tools](https://github.com/mgramin/awesome-db-tools) (5367 🌟)
+### [awesome-db-tools](https://github.com/mgramin/awesome-db-tools) (5373 🌟)
 
 **Owner:** [mgramin](https://github.com/mgramin)\
 **Description:** Everything that makes working with databases easier\
 **Topics:** awesome, awesome-list, cross-database, database,
 database-management, ide, monitoring, sql-client, visualization\
-**Stars:** 5367\
+**Stars:** 5373\
 **Last Pushed:** 2026-10-03
 
 ---
@@ -5703,11 +5847,11 @@ database-management, ide, monitoring, sql-client, visualization\
 
 ---
 
-### [huh](https://github.com/charmbracelet/huh) (7266 🌟)
+### [huh](https://github.com/charmbracelet/huh) (7274 🌟)
 
 **Owner:** [charmbracelet](https://github.com/charmbracelet)\
 **Description:** Build terminal forms and prompts 🤷🏻‍♀️\
-**Stars:** 7266\
+**Stars:** 7274\
 **Last Pushed:** 2026-10-01
 
 ---
@@ -5721,33 +5865,33 @@ database-management, ide, monitoring, sql-client, visualization\
 
 ---
 
-### [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) (79839 🌟)
+### [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) (79843 🌟)
 
 **Owner:** [anuraghazra](https://github.com/anuraghazra)\
 **Description:** :zap: Dynamically generated stats for your github readmes\
 **Topics:** dynamic, profile-readme, readme-generator, readme-stats, serverless\
-**Stars:** 79839\
+**Stars:** 79843\
 **Last Pushed:** 2026-10-01
 
 ---
 
-### [reveal.js](https://github.com/hakimel/reveal.js) (72615 🌟)
+### [reveal.js](https://github.com/hakimel/reveal.js) (72650 🌟)
 
 **Owner:** [hakimel](https://github.com/hakimel)\
 **Description:** The HTML Presentation Framework\
 **Topics:** presentations, slides, slideshow\
-**Stars:** 72615\
+**Stars:** 72650\
 **Last Pushed:** 2026-09-30
 
 ---
 
-### [axel](https://github.com/axel-download-accelerator/axel) (3431 🌟)
+### [axel](https://github.com/axel-download-accelerator/axel) (3434 🌟)
 
 **Owner:**
 [axel-download-accelerator](https://github.com/axel-download-accelerator)\
 **Description:** Lightweight CLI download accelerator\
 **Topics:** accelerate, downloader, hacktoberfest, light, lightweight\
-**Stars:** 3431\
+**Stars:** 3434\
 **Last Pushed:** 2026-09-30
 
 ---
@@ -5775,17 +5919,6 @@ applications.\
 
 ---
 
-### [re-com](https://github.com/day8/re-com) (825 🌟)
-
-**Owner:** [day8](https://github.com/day8)\
-**Description:** A ClojureScript library of reusable components for Reagent\
-**Topics:** clojurescript, re-frame, react, reagent, reagent-components,
-ui-components\
-**Stars:** 825\
-**Last Pushed:** 2026-09-30
-
----
-
 ### [Llamora](https://github.com/joelkuiper/Llamora) (14 🌟)
 
 **Owner:** [joelkuiper](https://github.com/joelkuiper)\
@@ -5807,22 +5940,22 @@ postgresql, snowflake, sqitch, sqlite, vertica, yugabytedb\
 
 ---
 
-### [lldap](https://github.com/lldap/lldap) (6636 🌟)
+### [lldap](https://github.com/lldap/lldap) (6690 🌟)
 
 **Owner:** [lldap](https://github.com/lldap)\
 **Description:** Light LDAP implementation\
 **Topics:** authentication, ldap, opaque, rust, security, wasm, web-assembly\
-**Stars:** 6636\
+**Stars:** 6690\
 **Last Pushed:** 2026-09-26
 
 ---
 
-### [theBeamBook](https://github.com/happi/theBeamBook) (4114 🌟)
+### [theBeamBook](https://github.com/happi/theBeamBook) (4117 🌟)
 
 **Owner:** [happi](https://github.com/happi)\
 **Description:** A description of the Erlang Runtime System ERTS and the virtual
 Machine BEAM.\
-**Stars:** 4114\
+**Stars:** 4117\
 **Last Pushed:** 2026-09-25
 
 ---
@@ -5848,12 +5981,12 @@ neo4j-database, popoto\
 
 ---
 
-### [word-to-markdown-server](https://github.com/benbalter/word-to-markdown-server) (74 🌟)
+### [word-to-markdown-server](https://github.com/benbalter/word-to-markdown-server) (75 🌟)
 
 **Owner:** [benbalter](https://github.com/benbalter)\
 **Description:** A hosted version of the Word to Markdown gem\
 **Topics:** markdown, microsoft-word, ruby, word-to-markdown\
-**Stars:** 74\
+**Stars:** 75\
 **Last Pushed:** 2026-09-22
 
 ---
@@ -5869,23 +6002,23 @@ syntax, plain JS data)\
 
 ---
 
-### [cheat.sh](https://github.com/chubin/cheat.sh) (41877 🌟)
+### [cheat.sh](https://github.com/chubin/cheat.sh) (41894 🌟)
 
 **Owner:** [chubin](https://github.com/chubin)\
 **Description:** the only cheat sheet you need\
 **Topics:** cheatsheet, cli, command-line, curl, documentation, examples,
 hacktoberfest2021, help, terminal, tldr\
-**Stars:** 41877\
+**Stars:** 41894\
 **Last Pushed:** 2026-09-22
 
 ---
 
-### [ristretto](https://github.com/dgraph-io/ristretto) (7012 🌟)
+### [ristretto](https://github.com/dgraph-io/ristretto) (7016 🌟)
 
 **Owner:** [dgraph-io](https://github.com/dgraph-io)\
 **Description:** A high performance memory-bound Go cache\
 **Topics:** cache, go, golang, library, performance\
-**Stars:** 7012\
+**Stars:** 7016\
 **Last Pushed:** 2026-09-21
 
 ---
@@ -5928,12 +6061,12 @@ account time and mode of transportation constraints\
 
 ---
 
-### [github-markdown-css](https://github.com/sindresorhus/github-markdown-css) (8953 🌟)
+### [github-markdown-css](https://github.com/sindresorhus/github-markdown-css) (8957 🌟)
 
 **Owner:** [sindresorhus](https://github.com/sindresorhus)\
 **Description:** The minimal amount of CSS to replicate the GitHub Markdown
 style\
-**Stars:** 8953\
+**Stars:** 8957\
 **Last Pushed:** 2026-09-18
 
 ---
@@ -5949,17 +6082,6 @@ with proper indentation\
 
 ---
 
-### [strava-ruby-client](https://github.com/dblock/strava-ruby-client) (113 🌟)
-
-**Owner:** [dblock](https://github.com/dblock)\
-**Description:** A complete Ruby client for the Strava API v3.\
-**Topics:** strava, strava-api, strava-cli, strava-data, strava-ruby-client,
-stravaapi\
-**Stars:** 113\
-**Last Pushed:** 2026-09-17
-
----
-
 ### [core.cache](https://github.com/clojure/core.cache) (471 🌟)
 
 **Owner:** [clojure](https://github.com/clojure)\
@@ -5967,41 +6089,6 @@ stravaapi\
 strategies\
 **Stars:** 471\
 **Last Pushed:** 2026-09-17
-
----
-
-### [http-server](https://github.com/babashka/http-server) (86 🌟)
-
-**Owner:** [babashka](https://github.com/babashka)\
-**Description:** Serve static assets\
-**Topics:** babashka, clojure\
-**Stars:** 86\
-**Last Pushed:** 2026-09-15
-
----
-
-### [jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) (44603 🌟)
-
-**Owner:** [AykutSarac](https://github.com/AykutSarac)\
-**Description:** ✨ Innovative and open-source visualization application that
-transforms various data formats, such as JSON, YAML, XML and CSV into
-interactive graphs.\
-**Topics:** csv, diagrams, graph, json, nextjs, react, tool, visualization,
-yaml\
-**Stars:** 44603\
-**Last Pushed:** 2026-09-14
-
----
-
-### [jsongrep](https://github.com/micahkepe/jsongrep) (678 🌟)
-
-**Owner:** [micahkepe](https://github.com/micahkepe)\
-**Description:** A path query language for JSON, YAML, TOML, and other
-serialization formats.\
-**Topics:** cbor, command-line-tool, developer-tools, json, messagepack,
-query-language, search, toml, yaml\
-**Stars:** 678\
-**Last Pushed:** 2026-09-14
 
 ---
 
@@ -6047,35 +6134,35 @@ for Linux, Mac OS X and Windows.\
 
 ---
 
-### [microlighter](https://github.com/davatron5000/microlighter) (1103 🌟)
+### [microlighter](https://github.com/davatron5000/microlighter) (1109 🌟)
 
 **Owner:** [davatron5000](https://github.com/davatron5000)\
 **Description:** A zero-dep syntax highlighter that uses the CSS Highlights API\
 **Topics:** css, css-highlight, css-highlight-api, css3, syntax,
 syntax-highlighter, syntax-highlighting, syntax-theme, textmate-grammar,
 vscode-grammar\
-**Stars:** 1103\
+**Stars:** 1109\
 **Last Pushed:** 2026-09-11
 
 ---
 
-### [jet](https://github.com/borkdude/jet) (738 🌟)
+### [jet](https://github.com/borkdude/jet) (739 🌟)
 
 **Owner:** [borkdude](https://github.com/borkdude)\
 **Description:** CLI to transform between JSON, EDN, YAML and Transit using
 Clojure\
 **Topics:** cli, clojure, converter, edn, graalvm, json, transit, yaml\
-**Stars:** 738\
+**Stars:** 739\
 **Last Pushed:** 2026-09-11
 
 ---
 
-### [mdp](https://github.com/visit1985/mdp) (5281 🌟)
+### [mdp](https://github.com/visit1985/mdp) (5284 🌟)
 
 **Owner:** [visit1985](https://github.com/visit1985)\
 **Description:** A command-line based markdown presentation tool.\
 **Topics:** command-line, markdown, presentation\
-**Stars:** 5281\
+**Stars:** 5284\
 **Last Pushed:** 2026-09-09
 
 ---
@@ -6090,67 +6177,67 @@ Clojure\
 
 ---
 
-### [pg_cron](https://github.com/citusdata/pg_cron) (3923 🌟)
+### [pg_cron](https://github.com/citusdata/pg_cron) (3928 🌟)
 
 **Owner:** [citusdata](https://github.com/citusdata)\
 **Description:** Run periodic jobs in PostgreSQL\
 **Topics:** cron, periodic-jobs, postgresql, scheduler\
-**Stars:** 3923\
+**Stars:** 3928\
 **Last Pushed:** 2026-09-08
 
 ---
 
-### [marp-cli](https://github.com/marp-team/marp-cli) (3942 🌟)
+### [marp-cli](https://github.com/marp-team/marp-cli) (3955 🌟)
 
 **Owner:** [marp-team](https://github.com/marp-team)\
 **Description:** A CLI interface for Marp and Marpit based converters\
 **Topics:** cli, deck, markdown, marp, marpit, presentation, slides\
-**Stars:** 3942\
+**Stars:** 3955\
 **Last Pushed:** 2026-09-08
 
 ---
 
-### [que](https://github.com/que-rb/que) (2324 🌟)
+### [que](https://github.com/que-rb/que) (2323 🌟)
 
 **Owner:** [que-rb](https://github.com/que-rb)\
 **Description:** A Ruby job queue that uses PostgreSQL's advisory locks for
 speed and reliability.\
-**Stars:** 2324\
+**Stars:** 2323\
 **Last Pushed:** 2026-09-08
 
 ---
 
-### [xrechnung-testsuite](https://github.com/itplr-kosit/xrechnung-testsuite) (105 🌟)
+### [xrechnung-testsuite](https://github.com/itplr-kosit/xrechnung-testsuite) (106 🌟)
 
 **Owner:** [itplr-kosit](https://github.com/itplr-kosit)\
 **Description:** Test instances for the XRechnung Standard, the German Core
 Invoice Usage Specification of CEN EN16931 [MIRROR of GitLab]\
 **Topics:** cius, einvoice, en16931, schematron, test, ubl21, validation, xml,
 xml-schema, xrechnung\
-**Stars:** 105\
+**Stars:** 106\
 **Last Pushed:** 2026-09-08
 
 ---
 
-### [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) (32089 🌟)
+### [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) (32113 🌟)
 
 **Owner:** [imthenachoman](https://github.com/imthenachoman)\
 **Description:** An evolving how-to guide for securing a Linux server.\
 **Topics:** cc-by-sa, hardening, hardening-steps, linux, linux-server, security,
 security-hardening, server\
-**Stars:** 32089\
+**Stars:** 32113\
 **Last Pushed:** 2026-09-07
 
 ---
 
-### [runprompt](https://github.com/chr15m/runprompt) (446 🌟)
+### [runprompt](https://github.com/chr15m/runprompt) (444 🌟)
 
 **Owner:** [chr15m](https://github.com/chr15m)\
 **Description:** Run LLM prompts from your shell\
 **Topics:** ai-agents, ai-development, anthropic, bash, bash-script, cli,
 command-line, dotprompt, gemini, gemini-ai, llm, ollama, openai, openrouter,
 prompt-engineering, python, shell, shell-script\
-**Stars:** 446\
+**Stars:** 444\
 **Last Pushed:** 2026-09-07
 
 ---
@@ -6193,13 +6280,13 @@ windows\
 
 ---
 
-### [piku](https://github.com/piku/piku) (6605 🌟)
+### [piku](https://github.com/piku/piku) (6602 🌟)
 
 **Owner:** [piku](https://github.com/piku)\
 **Description:** The tiniest PaaS you've ever seen. Piku allows you to do git
 push deployments to your own servers.\
 **Topics:** arm, heroku, nodejs, paas, python, raspberry-pi, raspbian, ubuntu\
-**Stars:** 6605\
+**Stars:** 6602\
 **Last Pushed:** 2026-09-04
 
 ---
@@ -6214,13 +6301,13 @@ push deployments to your own servers.\
 
 ---
 
-### [grace](https://github.com/Gabriella439/grace) (626 🌟)
+### [grace](https://github.com/Gabriella439/grace) (628 🌟)
 
 **Owner:** [Gabriella439](https://github.com/Gabriella439)\
 **Description:** A prompt engineering functional programming language\
 **Topics:** ai, functional-programming, interpreter, llm, programming-language,
 prompt-engineering\
-**Stars:** 626\
+**Stars:** 628\
 **Last Pushed:** 2026-08-31
 
 ---
@@ -6273,11 +6360,11 @@ Clojure.\
 
 ---
 
-### [rails-erd](https://github.com/voormedia/rails-erd) (4099 🌟)
+### [rails-erd](https://github.com/voormedia/rails-erd) (4097 🌟)
 
 **Owner:** [voormedia](https://github.com/voormedia)\
 **Description:** Generate Entity-Relationship Diagrams for Rails applications\
-**Stars:** 4099\
+**Stars:** 4097\
 **Last Pushed:** 2026-08-27
 
 ---
@@ -6315,35 +6402,35 @@ support for subcommands\
 
 ---
 
-### [aleph](https://github.com/clj-commons/aleph) (2591 🌟)
+### [aleph](https://github.com/clj-commons/aleph) (2589 🌟)
 
 **Owner:** [clj-commons](https://github.com/clj-commons)\
 **Description:** Asynchronous streaming communication for Clojure - web server,
 web client, and raw TCP/UDP\
 **Topics:** clojure, http, http-client, tcp, udp, web-server, websockets\
-**Stars:** 2591\
+**Stars:** 2589\
 **Last Pushed:** 2026-08-24
 
 ---
 
-### [rathole](https://github.com/rathole-org/rathole) (14483 🌟)
+### [rathole](https://github.com/rathole-org/rathole) (14515 🌟)
 
 **Owner:** [rathole-org](https://github.com/rathole-org)\
 **Description:** A lightweight and high-performance reverse proxy for NAT
 traversal, written in Rust. An alternative to frp and ngrok.\
 **Topics:** firewall, frp, http, nat, network, ngrok, noise, noise-protocol,
 proxy, rust, tunnel\
-**Stars:** 14483\
+**Stars:** 14515\
 **Last Pushed:** 2026-08-23
 
 ---
 
-### [GildedRose-Refactoring-Kata](https://github.com/emilybache/GildedRose-Refactoring-Kata) (4323 🌟)
+### [GildedRose-Refactoring-Kata](https://github.com/emilybache/GildedRose-Refactoring-Kata) (4326 🌟)
 
 **Owner:** [emilybache](https://github.com/emilybache)\
 **Description:** Starting code for the GildedRose Refactoring Kata in many
 programming languages.\
-**Stars:** 4323\
+**Stars:** 4326\
 **Last Pushed:** 2026-08-21
 
 ---
@@ -6369,11 +6456,11 @@ features.\
 
 ---
 
-### [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler) (3907 🌟)
+### [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler) (3906 🌟)
 
 **Owner:** [MiniProfiler](https://github.com/MiniProfiler)\
 **Description:** Profiler for your development and production Ruby rack apps.\
-**Stars:** 3907\
+**Stars:** 3906\
 **Last Pushed:** 2026-08-21
 
 ---
@@ -6421,13 +6508,13 @@ Go and Datastar.\
 
 ---
 
-### [datascript](https://github.com/tonsky/datascript) (5799 🌟)
+### [datascript](https://github.com/tonsky/datascript) (5798 🌟)
 
 **Owner:** [tonsky](https://github.com/tonsky)\
 **Description:** Immutable database and Datalog query engine for Clojure,
 ClojureScript and JS\
 **Topics:** clojure, clojurescript, database, datascript, memory-database\
-**Stars:** 5799\
+**Stars:** 5798\
 **Last Pushed:** 2026-08-15
 
 ---
@@ -6470,13 +6557,13 @@ ClojureScript and JS\
 
 ---
 
-### [eza](https://github.com/eza-community/eza) (23990 🌟)
+### [eza](https://github.com/eza-community/eza) (24121 🌟)
 
 **Owner:** [eza-community](https://github.com/eza-community)\
 **Description:** A modern alternative to ls\
 **Topics:** color, command-line, files, hacktoberfest, icons, ls, nerd-fonts,
 rust, terminal, tools\
-**Stars:** 23990\
+**Stars:** 24121\
 **Last Pushed:** 2026-08-06
 
 ---
@@ -6507,12 +6594,12 @@ web-server\
 
 ---
 
-### [bandwhich](https://github.com/imsnif/bandwhich) (12088 🌟)
+### [bandwhich](https://github.com/imsnif/bandwhich) (12146 🌟)
 
 **Owner:** [imsnif](https://github.com/imsnif)\
 **Description:** Terminal bandwidth utilization tool\
 **Topics:** bandwidth, cli, dashboard, networking\
-**Stars:** 12088\
+**Stars:** 12146\
 **Last Pushed:** 2026-08-01
 
 ---
@@ -6527,7 +6614,7 @@ web-server\
 
 ---
 
-### [filebrowser](https://github.com/filebrowser/filebrowser) (35839 🌟)
+### [filebrowser](https://github.com/filebrowser/filebrowser) (35826 🌟)
 
 **Owner:** [filebrowser](https://github.com/filebrowser)\
 **Description:** File Browser provides a file managing interface within a
@@ -6535,7 +6622,7 @@ specified directory and it can be used to upload, delete, preview and edit your
 files.\
 **Topics:** file-browser, file-manager, file-sharing, go, material-design,
 self-hosted, vue\
-**Stars:** 35839\
+**Stars:** 35826\
 **Last Pushed:** 2026-07-31
 
 ---
@@ -6550,12 +6637,12 @@ Officially supported version.\
 
 ---
 
-### [openrsync](https://github.com/kristapsdz/openrsync) (942 🌟)
+### [openrsync](https://github.com/kristapsdz/openrsync) (943 🌟)
 
 **Owner:** [kristapsdz](https://github.com/kristapsdz)\
 **Description:** BSD-licensed implementation of rsync\
 **Topics:** rsync\
-**Stars:** 942\
+**Stars:** 943\
 **Last Pushed:** 2026-07-30
 
 ---
@@ -6570,12 +6657,12 @@ CLJ or Babashka via Fulcro\
 
 ---
 
-### [openmaptiles](https://github.com/openmaptiles/openmaptiles) (3242 🌟)
+### [openmaptiles](https://github.com/openmaptiles/openmaptiles) (3251 🌟)
 
 **Owner:** [openmaptiles](https://github.com/openmaptiles)\
 **Description:** OpenMapTiles Vector Tile Schema Implementation\
 **Topics:** maps, openstreetmap, openstreetmap-data, tiles, vector-tiles\
-**Stars:** 3242\
+**Stars:** 3251\
 **Last Pushed:** 2026-07-29
 
 ---
@@ -6614,48 +6701,27 @@ settings, sinatra\
 
 ---
 
-### [safe-pg-migrations](https://github.com/doctolib/safe-pg-migrations) (526 🌟)
-
-**Owner:** [doctolib](https://github.com/doctolib)\
-**Description:** Make your PostgreSQL migrations safe\
-**Topics:** criticality-tier0, dodo, downtime, github-actions,
-managed-by-terraform, postgres, rails-migrations\
-**Stars:** 526\
-**Last Pushed:** 2026-07-27
-
----
-
-### [opensnitch](https://github.com/evilsocket/opensnitch) (14319 🌟)
+### [opensnitch](https://github.com/evilsocket/opensnitch) (14347 🌟)
 
 **Owner:** [evilsocket](https://github.com/evilsocket)\
 **Description:** OpenSnitch is a GNU/Linux interactive application firewall
 inspired by Little Snitch.\
 **Topics:** application-firewall, data-breach, firewall, linux, networking,
 security\
-**Stars:** 14319\
+**Stars:** 14347\
 **Last Pushed:** 2026-07-26
 
 ---
 
-### [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) (196758 🌟)
+### [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) (196767 🌟)
 
 **Owner:** [trekhleb](https://github.com/trekhleb)\
 **Description:** 📝 Algorithms and data structures implemented in JavaScript
 with explanations and links to further readings\
 **Topics:** algorithm, algorithms, computer-science, data-structures, interview,
 interview-preparation, javascript, javascript-algorithms\
-**Stars:** 196758\
+**Stars:** 196767\
 **Last Pushed:** 2026-07-26
-
----
-
-### [dbxray](https://github.com/donut-party/dbxray) (123 🌟)
-
-**Owner:** [donut-party](https://github.com/donut-party)\
-**Description:** view your database's metadata skeleton and generate schemas
-from it 🩻\
-**Stars:** 123\
-**Last Pushed:** 2026-07-25
 
 ---
 
@@ -6669,22 +6735,22 @@ from it 🩻\
 
 ---
 
-### [logidze](https://github.com/palkan/logidze) (1686 🌟)
+### [logidze](https://github.com/palkan/logidze) (1685 🌟)
 
 **Owner:** [palkan](https://github.com/palkan)\
 **Description:** Database changes log for Rails\
 **Topics:** activerecord, hacktoberfest, postgresql, rails, versioning\
-**Stars:** 1686\
+**Stars:** 1685\
 **Last Pushed:** 2026-07-25
 
 ---
 
-### [jscanify](https://github.com/puffinsoft/jscanify) (1793 🌟)
+### [jscanify](https://github.com/puffinsoft/jscanify) (1795 🌟)
 
 **Owner:** [puffinsoft](https://github.com/puffinsoft)\
 **Description:** The Javascript document scanning library.\
 **Topics:** document-scanner, javascript, js, nodejs\
-**Stars:** 1793\
+**Stars:** 1795\
 **Last Pushed:** 2026-07-20
 
 ---
@@ -6699,28 +6765,28 @@ distributed systems.\
 
 ---
 
-### [maelstrom](https://github.com/jepsen-io/maelstrom) (3770 🌟)
+### [maelstrom](https://github.com/jepsen-io/maelstrom) (3775 🌟)
 
 **Owner:** [jepsen-io](https://github.com/jepsen-io)\
 **Description:** A workbench for writing toy implementations of distributed
 systems.\
 **Topics:** distributed-systems, jepsen, testing\
-**Stars:** 3770\
+**Stars:** 3775\
 **Last Pushed:** 2026-07-10
 
 ---
 
-### [git-filter-repo](https://github.com/newren/git-filter-repo) (13546 🌟)
+### [git-filter-repo](https://github.com/newren/git-filter-repo) (13570 🌟)
 
 **Owner:** [newren](https://github.com/newren)\
 **Description:** Quickly rewrite git repository history (filter-branch
 replacement)\
-**Stars:** 13546\
+**Stars:** 13570\
 **Last Pushed:** 2026-07-09
 
 ---
 
-### [libgd-gis](https://github.com/ggerman/libgd-gis) (129 🌟)
+### [libgd-gis](https://github.com/ggerman/libgd-gis) (130 🌟)
 
 **Owner:** [ggerman](https://github.com/ggerman)\
 **Description:** libgd-gis is a native GIS and map-rendering engine for Ruby
@@ -6729,7 +6795,7 @@ tiles, and geospatial visualizations directly from latitude/longitude data —
 without external map servers or image pipelines.\
 **Topics:** geojson, geolocation, geospatial, gis, mapbox, mapping, ruby,
 ruby-libgd, ruby-on-rails\
-**Stars:** 129\
+**Stars:** 130\
 **Last Pushed:** 2026-07-09
 
 ---
@@ -6745,14 +6811,14 @@ utility-library\
 
 ---
 
-### [enchanted](https://github.com/gluonfield/enchanted) (6023 🌟)
+### [enchanted](https://github.com/gluonfield/enchanted) (6024 🌟)
 
 **Owner:** [gluonfield](https://github.com/gluonfield)\
 **Description:** Enchanted is iOS and macOS app for chatting with private self
 hosted language models such as Llama2, Mistral or Vicuna using Ollama.\
 **Topics:** ios, large-language-model, llama, llama2, llm, mistral, ollama,
 ollama-app, swift\
-**Stars:** 6023\
+**Stars:** 6024\
 **Last Pushed:** 2026-07-07
 
 ---
@@ -6786,13 +6852,13 @@ ollama-app, swift\
 
 ---
 
-### [scenic](https://github.com/scenic-views/scenic) (3626 🌟)
+### [scenic](https://github.com/scenic-views/scenic) (3625 🌟)
 
 **Owner:** [scenic-views](https://github.com/scenic-views)\
 **Description:** Versioned database views for Rails\
 **Topics:** activerecord, database, database-views, hacktoberfest, postgres,
 rails, ruby, schema, sql\
-**Stars:** 3626\
+**Stars:** 3625\
 **Last Pushed:** 2026-06-29
 
 ---
@@ -6840,34 +6906,34 @@ pagination, rails, ransack, serializer\
 
 ---
 
-### [itsi](https://github.com/wouterken/itsi) (327 🌟)
+### [itsi](https://github.com/wouterken/itsi) (328 🌟)
 
 **Owner:** [wouterken](https://github.com/wouterken)\
 **Description:** Itsi – the teensy‑weensy Ruby Rack server, static asset server,
 reverse proxy, API gateway, and fiber scheduler!\
 **Topics:** api, api-gateway, proxy, rack, reverse-proxy, ruby, rust, server,
 static-site\
-**Stars:** 327\
+**Stars:** 328\
 **Last Pushed:** 2026-06-20
 
 ---
 
-### [js-polyline-codec](https://github.com/googlemaps/js-polyline-codec) (78 🌟)
+### [js-polyline-codec](https://github.com/googlemaps/js-polyline-codec) (79 🌟)
 
 **Owner:** [googlemaps](https://github.com/googlemaps)\
 **Description:** Polyline encoding and decoding.\
 **Topics:** google-maps, googlemaps, utility-library, web\
-**Stars:** 78\
+**Stars:** 79\
 **Last Pushed:** 2026-06-18
 
 ---
 
-### [gantt](https://github.com/frappe/gantt) (6158 🌟)
+### [gantt](https://github.com/frappe/gantt) (6163 🌟)
 
 **Owner:** [frappe](https://github.com/frappe)\
 **Description:** Open Source Javascript Gantt\
 **Topics:** frappe-gantt, gantt, gantt-chart, ganttjs, javascript-gantt\
-**Stars:** 6158\
+**Stars:** 6163\
 **Last Pushed:** 2026-06-18
 
 ---
@@ -6890,13 +6956,13 @@ static-site\
 
 ---
 
-### [rails-pg-extras](https://github.com/pawurb/rails-pg-extras) (1249 🌟)
+### [rails-pg-extras](https://github.com/pawurb/rails-pg-extras) (1250 🌟)
 
 **Owner:** [pawurb](https://github.com/pawurb)\
 **Description:** Rails PostgreSQL database performance insights. Locks, index
 usage, buffer cache hit ratios, vacuum stats and more.\
 **Topics:** activerecord, postgresql, rails\
-**Stars:** 1249\
+**Stars:** 1250\
 **Last Pushed:** 2026-06-16
 
 ---
@@ -6911,13 +6977,13 @@ usage, buffer cache hit ratios, vacuum stats and more.\
 
 ---
 
-### [httptap](https://github.com/monasticacademy/httptap) (4183 🌟)
+### [httptap](https://github.com/monasticacademy/httptap) (4184 🌟)
 
 **Owner:** [monasticacademy](https://github.com/monasticacademy)\
 **Description:** View HTTP/HTTPS requests made by any Linux program\
 **Topics:** gvisor, linux-network-namespace, man-in-the-middle, monastery,
 networking, tun-device\
-**Stars:** 4183\
+**Stars:** 4184\
 **Last Pushed:** 2026-06-15
 
 ---
@@ -6944,30 +7010,20 @@ retry-library\
 
 ---
 
-### [rqrcode](https://github.com/whomwah/rqrcode) (2002 🌟)
-
-**Owner:** [whomwah](https://github.com/whomwah)\
-**Description:** A Ruby library that encodes QR Codes\
-**Topics:** qrcode, qrcode-generator, ruby\
-**Stars:** 2002\
-**Last Pushed:** 2026-06-01
-
----
-
-### [git-who](https://github.com/sinclairtarget/git-who) (2674 🌟)
+### [git-who](https://github.com/sinclairtarget/git-who) (2673 🌟)
 
 **Owner:** [sinclairtarget](https://github.com/sinclairtarget)\
 **Description:** Git blame for file trees\
-**Stars:** 2674\
+**Stars:** 2673\
 **Last Pushed:** 2026-05-28
 
 ---
 
-### [htmlq](https://github.com/mgdm/htmlq) (7592 🌟)
+### [htmlq](https://github.com/mgdm/htmlq) (7590 🌟)
 
 **Owner:** [mgdm](https://github.com/mgdm)\
 **Description:** Like jq, but for HTML.\
-**Stars:** 7592\
+**Stars:** 7590\
 **Last Pushed:** 2026-05-27
 
 ---
@@ -6987,11 +7043,11 @@ selector, surreal, timeline, umbrella, vanilla-js\
 
 ---
 
-### [xikipedia](https://github.com/rebane2001/xikipedia) (1146 🌟)
+### [xikipedia](https://github.com/rebane2001/xikipedia) (1147 🌟)
 
 **Owner:** [rebane2001](https://github.com/rebane2001)\
 **Description:** Wikipedia as a social media feed\
-**Stars:** 1146\
+**Stars:** 1147\
 **Last Pushed:** 2026-05-27
 
 ---
@@ -7018,7 +7074,7 @@ sbom-generator, software-bill-of-materials\
 
 ---
 
-### [cheat](https://github.com/cheat/cheat) (13499 🌟)
+### [cheat](https://github.com/cheat/cheat) (13510 🌟)
 
 **Owner:** [cheat](https://github.com/cheat)\
 **Description:** cheat allows you to create and view interactive cheatsheets on
@@ -7027,45 +7083,45 @@ options for commands that they use frequently, but not frequently enough to
 remember.\
 **Topics:** bash, cheat, cheatsheet, cheatsheets, documentation, help,
 interactive-cheatsheets, man-page\
-**Stars:** 13499\
+**Stars:** 13510\
 **Last Pushed:** 2026-05-19
 
 ---
 
-### [sqlite-vec](https://github.com/asg017/sqlite-vec) (8272 🌟)
+### [sqlite-vec](https://github.com/asg017/sqlite-vec) (8288 🌟)
 
 **Owner:** [asg017](https://github.com/asg017)\
 **Description:** A vector search SQLite extension that runs anywhere!\
 **Topics:** sqlite, sqlite-extension\
-**Stars:** 8272\
+**Stars:** 8288\
 **Last Pushed:** 2026-05-18
 
 ---
 
-### [SuperTinyIcons](https://github.com/edent/SuperTinyIcons) (15444 🌟)
+### [SuperTinyIcons](https://github.com/edent/SuperTinyIcons) (15448 🌟)
 
 **Owner:** [edent](https://github.com/edent)\
 **Description:** Under 1KB each! Super Tiny Icons are miniscule SVG versions of
 your favourite website and app logos\
 **Topics:** hacktoberfest, logo, social-media, svg, svg-icons,
 tiny-social-icons\
-**Stars:** 15444\
+**Stars:** 15448\
 **Last Pushed:** 2026-05-18
 
 ---
 
-### [mediathekviewweb](https://github.com/mediathekview/mediathekviewweb) (1207 🌟)
+### [mediathekviewweb](https://github.com/mediathekview/mediathekviewweb) (1209 🌟)
 
 **Owner:** [mediathekview](https://github.com/mediathekview)\
 **Description:** Eine Weboberfläche als Alternative zum Java-Client\
 **Topics:** ard, cloud, german, mediathek, mediathekview, sender, stream,
 television, tv, video, web, zdf\
-**Stars:** 1207\
+**Stars:** 1209\
 **Last Pushed:** 2026-05-17
 
 ---
 
-### [top_secret](https://github.com/thoughtbot/top_secret) (422 🌟)
+### [top_secret](https://github.com/thoughtbot/top_secret) (421 🌟)
 
 **Owner:** [thoughtbot](https://github.com/thoughtbot)\
 **Description:** Filter sensitive information from free text before sending it
@@ -7074,7 +7130,7 @@ to external services or APIs, such as chatbots and LLMs.\
 data-redaction, llm, named-entity-recognition, ner,
 personally-identifiable-information, pii, pii-detection, privacy, redaction,
 ruby\
-**Stars:** 422\
+**Stars:** 421\
 **Last Pushed:** 2026-05-14
 
 ---
@@ -7131,34 +7187,24 @@ leveraging React\
 
 ---
 
-### [dicedb](https://github.com/dicedb/dicedb) (10774 🌟)
+### [dicedb](https://github.com/dicedb/dicedb) (10775 🌟)
 
 **Owner:** [dicedb](https://github.com/dicedb)\
 **Description:** Open-source, low-latency key/value engine built on Valkey with
 query subscriptions and hierarchical storage tiers.\
 **Topics:** cache, database, key-value, key-value-store, nosql, redis,
 storage-engine, valkey\
-**Stars:** 10774\
+**Stars:** 10775\
 **Last Pushed:** 2026-04-23
 
 ---
 
-### [PairDrop](https://github.com/schlagmichdoch/PairDrop) (11870 🌟)
-
-**Owner:** [schlagmichdoch](https://github.com/schlagmichdoch)\
-**Description:** PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.\
-**Topics:** file-sharing, indexeddb, nodejs, pwa, webrtc, websockets\
-**Stars:** 11870\
-**Last Pushed:** 2026-04-22
-
----
-
-### [jd](https://github.com/josephburnett/jd) (2305 🌟)
+### [jd](https://github.com/josephburnett/jd) (2306 🌟)
 
 **Owner:** [josephburnett](https://github.com/josephburnett)\
 **Description:** JSON diff and patch\
 **Topics:** diff, json, patch, yaml\
-**Stars:** 2305\
+**Stars:** 2306\
 **Last Pushed:** 2026-04-22
 
 ---
@@ -7181,16 +7227,6 @@ storage-engine, valkey\
 
 ---
 
-### [prawn](https://github.com/prawnpdf/prawn) (4821 🌟)
-
-**Owner:** [prawnpdf](https://github.com/prawnpdf)\
-**Description:** Fast, Nimble PDF Writer for Ruby\
-**Topics:** pdf, pdf-generator, prawn, ruby\
-**Stars:** 4821\
-**Last Pushed:** 2026-04-18
-
----
-
 ### [ordered-collections](https://github.com/dco-dev/ordered-collections) (85 🌟)
 
 **Owner:** [dco-dev](https://github.com/dco-dev)\
@@ -7204,13 +7240,13 @@ efficiently\
 
 ---
 
-### [activerecord-postgis-adapter](https://github.com/rgeo/activerecord-postgis-adapter) (934 🌟)
+### [activerecord-postgis-adapter](https://github.com/rgeo/activerecord-postgis-adapter) (933 🌟)
 
 **Owner:** [rgeo](https://github.com/rgeo)\
 **Description:** ActiveRecord connection adapter for PostGIS, based on
 postgresql and rgeo\
 **Topics:** activerecord, postgis, postgresql, rails, rgeo, ruby\
-**Stars:** 934\
+**Stars:** 933\
 **Last Pushed:** 2026-04-16
 
 ---
@@ -7264,62 +7300,52 @@ selectable text and links via html2pdf.js\
 
 ---
 
-### [sqlite3](https://github.com/denodrivers/sqlite3) (311 🌟)
+### [sqlite3](https://github.com/denodrivers/sqlite3) (310 🌟)
 
 **Owner:** [denodrivers](https://github.com/denodrivers)\
 **Description:** The fastest and correct SQLite3 module for Deno runtime\
 **Topics:** database, deno, driver, fastest, ffi, hacktoberfest, native,
 sqlite3\
-**Stars:** 311\
+**Stars:** 310\
 **Last Pushed:** 2026-04-10
 
 ---
 
-### [prophet-ruby](https://github.com/ankane/prophet-ruby) (437 🌟)
+### [prophet-ruby](https://github.com/ankane/prophet-ruby) (436 🌟)
 
 **Owner:** [ankane](https://github.com/ankane)\
 **Description:** Time series forecasting for Ruby\
 **Topics:** anomaly-detection, forecasting\
-**Stars:** 437\
+**Stars:** 436\
 **Last Pushed:** 2026-04-09
 
 ---
 
-### [streetmerchant](https://github.com/jef/streetmerchant) (5403 🌟)
+### [streetmerchant](https://github.com/jef/streetmerchant) (5402 🌟)
 
 **Owner:** [jef](https://github.com/jef)\
 **Description:** 🤖 The world's easiest, most powerful stock checker\
 **Topics:** bot, hacktoberfest, shopping\
-**Stars:** 5403\
+**Stars:** 5402\
 **Last Pushed:** 2026-04-08
 
 ---
 
-### [jimp](https://github.com/jimp-dev/jimp) (14673 🌟)
-
-**Owner:** [jimp-dev](https://github.com/jimp-dev)\
-**Description:** An image processing library written entirely in JavaScript for
-Node, with zero external or native dependencies.\
-**Stars:** 14673\
-**Last Pushed:** 2026-04-07
-
----
-
-### [safely](https://github.com/ankane/safely) (565 🌟)
+### [safely](https://github.com/ankane/safely) (564 🌟)
 
 **Owner:** [ankane](https://github.com/ankane)\
 **Description:** Rescue and report exceptions in non-critical code\
-**Stars:** 565\
+**Stars:** 564\
 **Last Pushed:** 2026-04-02
 
 ---
 
-### [astral](https://github.com/lino-levan/astral) (354 🌟)
+### [astral](https://github.com/lino-levan/astral) (352 🌟)
 
 **Owner:** [lino-levan](https://github.com/lino-levan)\
 **Description:** A high-level puppeteer/playwright-like library for Deno\
 **Topics:** astral, deno, playwright, puppeteer\
-**Stars:** 354\
+**Stars:** 352\
 **Last Pushed:** 2026-03-30
 
 ---
@@ -7347,17 +7373,6 @@ surreal, tailwind, tailwind-alternative, tailwindcss\
 
 ---
 
-### [marklassian](https://github.com/jamsinclair/marklassian) (41 🌟)
-
-**Owner:** [jamsinclair](https://github.com/jamsinclair)\
-**Description:** Markdown to Atlassian Document Format (ADF) Converter\
-**Topics:** adf, atlassian, confluence, javascript, jira, jira-rest-api,
-markdown-converter, markdown-to-adf, markdown-transformer\
-**Stars:** 41\
-**Last Pushed:** 2026-03-24
-
----
-
 ### [lol_dba](https://github.com/plentz/lol_dba) (1595 🌟)
 
 **Owner:** [plentz](https://github.com/plentz)\
@@ -7381,13 +7396,13 @@ ruby-on-rails, sql\
 
 ---
 
-### [kubelabs](https://github.com/collabnix/kubelabs) (3140 🌟)
+### [kubelabs](https://github.com/collabnix/kubelabs) (3142 🌟)
 
 **Owner:** [collabnix](https://github.com/collabnix)\
 **Description:** Get Started with Kubernetes\
 **Topics:** beginners, hacktoberfest, hacktoberfest2020, helm, kubernetes,
 kubetools\
-**Stars:** 3140\
+**Stars:** 3142\
 **Last Pushed:** 2026-03-20
 
 ---
@@ -7422,25 +7437,25 @@ browser and external sites. Works with ruby + rspec.\
 
 ---
 
-### [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) (80280 🌟)
+### [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) (80438 🌟)
 
 **Owner:** [dair-ai](https://github.com/dair-ai)\
 **Description:** 🐙 Guides, papers, lessons, notebooks and resources for prompt
 engineering, context engineering, RAG, and AI Agents.\
 **Topics:** agent, agents, ai-agents, chatgpt, deep-learning, generative-ai,
 language-model, llms, openai, prompt-engineering, rag\
-**Stars:** 80280\
+**Stars:** 80438\
 **Last Pushed:** 2026-03-11
 
 ---
 
-### [Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) (2221 🌟)
+### [Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) (2226 🌟)
 
 **Owner:** [BaldissaraMatheus](https://github.com/BaldissaraMatheus)\
 **Description:** A self-hosted, Markdown file based task management board\
 **Topics:** agile, kanban, markdown, project-management, self-hosted,
 task-management\
-**Stars:** 2221\
+**Stars:** 2226\
 **Last Pushed:** 2026-03-08
 
 ---
@@ -7466,12 +7481,12 @@ sort, and uniq.\
 
 ---
 
-### [sd](https://github.com/chmln/sd) (7452 🌟)
+### [sd](https://github.com/chmln/sd) (7489 🌟)
 
 **Owner:** [chmln](https://github.com/chmln)\
 **Description:** Intuitive find & replace CLI (sed alternative)\
 **Topics:** cli, command-line, regex, rust, terminal, text-processing\
-**Stars:** 7452\
+**Stars:** 7489\
 **Last Pushed:** 2026-02-25
 
 ---
@@ -7485,24 +7500,24 @@ sort, and uniq.\
 
 ---
 
-### [bankster](https://github.com/randomseed-io/bankster) (71 🌟)
+### [bankster](https://github.com/randomseed-io/bankster) (72 🌟)
 
 **Owner:** [randomseed-io](https://github.com/randomseed-io)\
 **Description:** Money as data, done right.\
 **Topics:** banking, bigdecimal, bitcoin, btc, clojure, cryptocurrency,
 currency, eth, ethereum, finance, financial, fintech, funds, java, ledger,
 library, monetary, monetaryunit, money, money-processing\
-**Stars:** 71\
+**Stars:** 72\
 **Last Pushed:** 2026-02-09
 
 ---
 
-### [Fennel](https://github.com/bakpakin/Fennel) (2768 🌟)
+### [Fennel](https://github.com/bakpakin/Fennel) (2767 🌟)
 
 **Owner:** [bakpakin](https://github.com/bakpakin)\
 **Description:** Lua Lisp Language\
 **Topics:** compiler, language, lisp, lua\
-**Stars:** 2768\
+**Stars:** 2767\
 **Last Pushed:** 2026-02-08
 
 ---
@@ -7517,12 +7532,12 @@ library, monetary, monetaryunit, money, money-processing\
 
 ---
 
-### [bore](https://github.com/ekzhang/bore) (11620 🌟)
+### [bore](https://github.com/ekzhang/bore) (11642 🌟)
 
 **Owner:** [ekzhang](https://github.com/ekzhang)\
 **Description:** 🕳 bore is a simple CLI tool for making tunnels to localhost\
 **Topics:** cli, localhost, networking, proxy, rust, self-hosted, tcp, tunnel\
-**Stars:** 11620\
+**Stars:** 11642\
 **Last Pushed:** 2026-02-04
 
 ---
@@ -7536,12 +7551,12 @@ library, monetary, monetaryunit, money, money-processing\
 
 ---
 
-### [slate](https://github.com/slatedocs/slate) (35987 🌟)
+### [slate](https://github.com/slatedocs/slate) (35978 🌟)
 
 **Owner:** [slatedocs](https://github.com/slatedocs)\
 **Description:** Beautiful static documentation for your API\
 **Topics:** api, api-documentation, slate, static-site-generator\
-**Stars:** 35987\
+**Stars:** 35978\
 **Last Pushed:** 2026-02-01
 
 ---
@@ -7565,11 +7580,11 @@ library, monetary, monetaryunit, money, money-processing\
 
 ---
 
-### [overtone](https://github.com/overtone/overtone) (6236 🌟)
+### [overtone](https://github.com/overtone/overtone) (6238 🌟)
 
 **Owner:** [overtone](https://github.com/overtone)\
 **Description:** Collaborative Programmable Music\
-**Stars:** 6236\
+**Stars:** 6238\
 **Last Pushed:** 2026-01-24
 
 ---
@@ -7577,7 +7592,8 @@ library, monetary, monetaryunit, money, money-processing\
 ### [md2pdf](https://github.com/realdennis/md2pdf) (1846 🌟)
 
 **Owner:** [realdennis](https://github.com/realdennis)\
-**Description:** Offline markdown to pdf, choose -> edit -> transform 🥂\
+**Description:** Privacy-first, offline Markdown to PDF converter running
+entirely in the browser.\
 **Topics:** codemirror, markdown, nonaction, pdf, react, remarkable\
 **Stars:** 1846\
 **Last Pushed:** 2026-01-21
@@ -7606,7 +7622,7 @@ yaml\
 
 ---
 
-### [Linux-Bash-Commands](https://github.com/trinib/Linux-Bash-Commands) (4178 🌟)
+### [Linux-Bash-Commands](https://github.com/trinib/Linux-Bash-Commands) (4186 🌟)
 
 **Owner:** [trinib](https://github.com/trinib)\
 **Description:** :godmode: Ultimate list of Linux bash commands, cheatsheets and
@@ -7614,14 +7630,14 @@ resources\
 **Topics:** awesome, awesome-list, bash, cheatsheet, cli, cmd, cmdline,
 command-line, learning, linux, linux-commands, list, shell, terminal, tools,
 ultimate, unix\
-**Stars:** 4178\
+**Stars:** 4186\
 **Last Pushed:** 2026-01-07
 
 ---
 
 ## Last pushed to in 2025
 
-### [devops-exercises](https://github.com/bregman-arie/devops-exercises) (86909 🌟)
+### [devops-exercises](https://github.com/bregman-arie/devops-exercises) (86995 🌟)
 
 **Owner:** [bregman-arie](https://github.com/bregman-arie)\
 **Description:** Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible,
@@ -7630,7 +7646,7 @@ Network, Virtualization. DevOps Interview Questions\
 **Topics:** ansible, aws, azure, coding, containers, devops, docker, git,
 interview, interview-questions, kubernetes, linux, openstack,
 production-engineer, prometheus, python, sql, sre, terraform\
-**Stars:** 86909\
+**Stars:** 86995\
 **Last Pushed:** 2025-12-27
 
 ---
@@ -7644,36 +7660,36 @@ production-engineer, prometheus, python, sql, sre, terraform\
 
 ---
 
-### [md-to-pdf](https://github.com/simonhaenisch/md-to-pdf) (1990 🌟)
+### [md-to-pdf](https://github.com/simonhaenisch/md-to-pdf) (1991 🌟)
 
 **Owner:** [simonhaenisch](https://github.com/simonhaenisch)\
 **Description:** Hackable CLI tool for converting Markdown files to PDF using
 Node.js and headless Chrome.\
 **Topics:** assignments, cli, documentation, headless-chrome, homework,
 markdown, markdown-to-pdf, md, pdf, pdf-generation, puppeteer\
-**Stars:** 1990\
+**Stars:** 1991\
 **Last Pushed:** 2025-12-03
 
 ---
 
-### [draggable](https://github.com/Shopify/draggable) (18456 🌟)
+### [draggable](https://github.com/Shopify/draggable) (18449 🌟)
 
 **Owner:** [Shopify](https://github.com/Shopify)\
 **Description:** The JavaScript Drag & Drop library your grandparents warned you
 about.\
 **Topics:** drag-and-drop, draggable, es6, javascript\
-**Stars:** 18456\
+**Stars:** 18449\
 **Last Pushed:** 2025-12-01
 
 ---
 
-### [will_paginate](https://github.com/mislav/will_paginate) (5676 🌟)
+### [will_paginate](https://github.com/mislav/will_paginate) (5677 🌟)
 
 **Owner:** [mislav](https://github.com/mislav)\
 **Description:** Pagination library for Rails and other Ruby applications\
 **Topics:** pagination, pagination-library, plugin, rails, ruby, sequel,
 sinatra\
-**Stars:** 5676\
+**Stars:** 5677\
 **Last Pushed:** 2025-11-24
 
 ---
@@ -7687,7 +7703,7 @@ sinatra\
 
 ---
 
-### [devpod](https://github.com/loft-sh/devpod) (15337 🌟)
+### [devpod](https://github.com/loft-sh/devpod) (15344 🌟)
 
 **Owner:** [loft-sh](https://github.com/loft-sh)\
 **Description:** Codespaces but open-source, client-only and unopinionated:
@@ -7696,7 +7712,7 @@ docker.\
 **Topics:** cloud, devcontainer, devcontainers, developer-tools, development,
 docker, ide, kubernetes, remote-development, remote-development-environment,
 vscode\
-**Stars:** 15337\
+**Stars:** 15344\
 **Last Pushed:** 2025-11-14
 
 ---
@@ -7785,11 +7801,11 @@ programming.\
 
 ---
 
-### [localtunnel](https://github.com/localtunnel/localtunnel) (22503 🌟)
+### [localtunnel](https://github.com/localtunnel/localtunnel) (22506 🌟)
 
 **Owner:** [localtunnel](https://github.com/localtunnel)\
 **Description:** expose yourself\
-**Stars:** 22503\
+**Stars:** 22506\
 **Last Pushed:** 2025-08-29
 
 ---
@@ -7803,41 +7819,41 @@ programming.\
 
 ---
 
-### [fitdecode](https://github.com/polyvertex/fitdecode) (221 🌟)
+### [fitdecode](https://github.com/polyvertex/fitdecode) (224 🌟)
 
 **Owner:** [polyvertex](https://github.com/polyvertex)\
 **Description:** A FIT file parsing and decoding library written in Python3\
 **Topics:** ant, decoder, fit, fit-sdk, garmin, parser, python\
-**Stars:** 221\
+**Stars:** 224\
 **Last Pushed:** 2025-08-06
 
 ---
 
-### [wicked_pdf](https://github.com/mileszs/wicked_pdf) (3569 🌟)
+### [wicked_pdf](https://github.com/mileszs/wicked_pdf) (3568 🌟)
 
 **Owner:** [mileszs](https://github.com/mileszs)\
 **Description:** PDF generator (from HTML) plugin for Ruby on Rails\
-**Stars:** 3569\
+**Stars:** 3568\
 **Last Pushed:** 2025-07-24
 
 ---
 
-### [interactor](https://github.com/collectiveidea/interactor) (3457 🌟)
+### [interactor](https://github.com/collectiveidea/interactor) (3456 🌟)
 
 **Owner:** [collectiveidea](https://github.com/collectiveidea)\
 **Description:** Interactor provides a common interface for performing complex
 user interactions.\
-**Stars:** 3457\
+**Stars:** 3456\
 **Last Pushed:** 2025-07-10
 
 ---
 
-### [pennybase](https://github.com/zserge/pennybase) (829 🌟)
+### [pennybase](https://github.com/zserge/pennybase) (830 🌟)
 
 **Owner:** [zserge](https://github.com/zserge)\
 **Description:** Poor man's Backend-as-a-Service (BaaS), similar to
 Firebase/Supabase/Pocketbase\
-**Stars:** 829\
+**Stars:** 830\
 **Last Pushed:** 2025-07-07
 
 ---
@@ -7871,14 +7887,14 @@ re-frame, designed for use with React 18+ and no dependency on Reagent\
 
 ---
 
-### [cable_ready](https://github.com/stimulusreflex/cable_ready) (769 🌟)
+### [cable_ready](https://github.com/stimulusreflex/cable_ready) (767 🌟)
 
 **Owner:** [stimulusreflex](https://github.com/stimulusreflex)\
 **Description:** Use simple commands on the server to control client browsers in
 real-time\
 **Topics:** action-cable, hacktoberfest, javascript, real-time, ruby,
 ruby-on-rails, server-side-rendering\
-**Stars:** 769\
+**Stars:** 767\
 **Last Pushed:** 2025-06-25
 
 ---
@@ -7904,11 +7920,11 @@ integration.\
 
 ---
 
-### [delete-package-versions](https://github.com/actions/delete-package-versions) (446 🌟)
+### [delete-package-versions](https://github.com/actions/delete-package-versions) (445 🌟)
 
 **Owner:** [actions](https://github.com/actions)\
 **Description:** No description provided.\
-**Stars:** 446\
+**Stars:** 445\
 **Last Pushed:** 2025-06-06
 
 ---
@@ -7934,34 +7950,34 @@ python, strava, strava-data\
 
 ---
 
-### [gron](https://github.com/tomnomnom/gron) (14543 🌟)
+### [gron](https://github.com/tomnomnom/gron) (14540 🌟)
 
 **Owner:** [tomnomnom](https://github.com/tomnomnom)\
 **Description:** Make JSON greppable!\
 **Topics:** cli, json\
-**Stars:** 14543\
+**Stars:** 14540\
 **Last Pushed:** 2025-05-31
 
 ---
 
-### [prompts](https://github.com/terkelg/prompts) (9312 🌟)
+### [prompts](https://github.com/terkelg/prompts) (9311 🌟)
 
 **Owner:** [terkelg](https://github.com/terkelg)\
 **Description:** ❯ Lightweight, beautiful and user-friendly interactive prompts\
 **Topics:** choice, cli, command-line, interface, nodejs, prompt, prompter,
 prompts\
-**Stars:** 9312\
+**Stars:** 9311\
 **Last Pushed:** 2025-05-14
 
 ---
 
-### [gocui](https://github.com/jroimartin/gocui) (10622 🌟)
+### [gocui](https://github.com/jroimartin/gocui) (10627 🌟)
 
 **Owner:** [jroimartin](https://github.com/jroimartin)\
 **Description:** Minimalist Go package aimed at creating Console User
 Interfaces.\
 **Topics:** cui, go, gocui, gui\
-**Stars:** 10622\
+**Stars:** 10627\
 **Last Pushed:** 2025-05-01
 
 ---
@@ -7996,23 +8012,23 @@ shadow-cljs, web, webframework\
 
 ---
 
-### [combine_pdf](https://github.com/boazsegev/combine_pdf) (784 🌟)
+### [combine_pdf](https://github.com/boazsegev/combine_pdf) (785 🌟)
 
 **Owner:** [boazsegev](https://github.com/boazsegev)\
 **Description:** A Pure ruby library to merge PDF files, number pages and maybe
 more...\
 **Topics:** pdf, pdf-files, pdf-generation, pdf-merge, ruby\
-**Stars:** 784\
+**Stars:** 785\
 **Last Pushed:** 2025-04-08
 
 ---
 
-### [overmind](https://github.com/DarthSim/overmind) (3765 🌟)
+### [overmind](https://github.com/DarthSim/overmind) (3767 🌟)
 
 **Owner:** [DarthSim](https://github.com/DarthSim)\
 **Description:** Process manager for Procfile-based applications and tmux\
 **Topics:** procfile\
-**Stars:** 3765\
+**Stars:** 3767\
 **Last Pushed:** 2025-04-04
 
 ---
@@ -8082,7 +8098,7 @@ security, yada\
 
 ## Last pushed to in 2024
 
-### [cli](https://github.com/httpie/cli) (38728 🌟)
+### [cli](https://github.com/httpie/cli) (38769 🌟)
 
 **Owner:** [httpie](https://github.com/httpie)\
 **Description:** 🥧 HTTPie CLI — modern, user-friendly command-line HTTP client
@@ -8090,12 +8106,12 @@ for the API era. JSON support, colors, sessions, downloads, plugins & more.\
 **Topics:** api, api-client, api-testing, cli, client, curl, debugging,
 developer-tools, development, devops, http, http-client, httpie, json, python,
 rest, rest-api, terminal, usability, web\
-**Stars:** 38728\
+**Stars:** 38769\
 **Last Pushed:** 2024-12-17
 
 ---
 
-### [Algorithms-and-Data-Structures-in-Ruby](https://github.com/kumar91gopi/Algorithms-and-Data-Structures-in-Ruby) (737 🌟)
+### [Algorithms-and-Data-Structures-in-Ruby](https://github.com/kumar91gopi/Algorithms-and-Data-Structures-in-Ruby) (736 🌟)
 
 **Owner:** [kumar91gopi](https://github.com/kumar91gopi)\
 **Description:** Ruby implementation of Algorithms,Data-structures and
@@ -8104,7 +8120,7 @@ programming challenges\
 codility, dutch-nationalflag-problem, grind75, hackerrank, insertion-sort,
 kadanes-algorithm, knuth-shuffling-algorithm, leetcode, leetcode-solutions,
 merge-sort, pythagorean-triples, quicksort, stack, strivers-sde-sheet\
-**Stars:** 737\
+**Stars:** 736\
 **Last Pushed:** 2024-12-04
 
 ---
@@ -8128,35 +8144,35 @@ merge-sort, pythagorean-triples, quicksort, stack, strivers-sde-sheet\
 
 ---
 
-### [modern-unix](https://github.com/ibraheemdev/modern-unix) (33032 🌟)
+### [modern-unix](https://github.com/ibraheemdev/modern-unix) (33037 🌟)
 
 **Owner:** [ibraheemdev](https://github.com/ibraheemdev)\
 **Description:** A collection of modern/faster/saner alternatives to common unix
 commands.\
 **Topics:** cli, command-line, lists, shell, terminal, tools, unix\
-**Stars:** 33032\
+**Stars:** 33037\
 **Last Pushed:** 2024-09-10
 
 ---
 
-### [DBngin](https://github.com/TablePlus/DBngin) (1295 🌟)
+### [DBngin](https://github.com/TablePlus/DBngin) (1296 🌟)
 
 **Owner:** [TablePlus](https://github.com/TablePlus)\
 **Description:** DB Engine\
 **Topics:** database-management, databases, mysql, postgresql, redis,
 version-control\
-**Stars:** 1295\
+**Stars:** 1296\
 **Last Pushed:** 2024-09-02
 
 ---
 
-### [passage](https://github.com/FiloSottile/passage) (1219 🌟)
+### [passage](https://github.com/FiloSottile/passage) (1223 🌟)
 
 **Owner:** [FiloSottile](https://github.com/FiloSottile)\
 **Description:** A fork of password-store (https://www.passwordstore.org) that
 uses age (https://age-encryption.org) as backend.\
 **Topics:** age-encryption, password-store\
-**Stars:** 1219\
+**Stars:** 1223\
 **Last Pushed:** 2024-08-30
 
 ---
@@ -8172,33 +8188,33 @@ awesomeness ~\
 
 ---
 
-### [mkcert](https://github.com/FiloSottile/mkcert) (59893 🌟)
+### [mkcert](https://github.com/FiloSottile/mkcert) (59945 🌟)
 
 **Owner:** [FiloSottile](https://github.com/FiloSottile)\
 **Description:** A simple zero-config tool to make locally trusted development
 certificates with any names you'd like.\
 **Topics:** certificates, chrome, firefox, https, ios, linux, local-development,
 localhost, macos, root-ca, tls, windows\
-**Stars:** 59893\
+**Stars:** 59945\
 **Last Pushed:** 2024-08-13
 
 ---
 
-### [annotate_models](https://github.com/ctran/annotate_models) (4472 🌟)
+### [annotate_models](https://github.com/ctran/annotate_models) (4471 🌟)
 
 **Owner:** [ctran](https://github.com/ctran)\
 **Description:** Annotate Rails classes with schema and routes info\
 **Topics:** activerecord, rails, ruby\
-**Stars:** 4472\
+**Stars:** 4471\
 **Last Pushed:** 2024-08-05
 
 ---
 
-### [chronotrains](https://github.com/benjamintd/chronotrains) (721 🌟)
+### [chronotrains](https://github.com/benjamintd/chronotrains) (720 🌟)
 
 **Owner:** [benjamintd](https://github.com/benjamintd)\
 **Description:** Shortest times between train stations in Europe\
-**Stars:** 721\
+**Stars:** 720\
 **Last Pushed:** 2024-07-30
 
 ---
@@ -8232,54 +8248,54 @@ code when it ran\
 
 ---
 
-### [json-logic-js](https://github.com/jwadhams/json-logic-js) (1488 🌟)
+### [json-logic-js](https://github.com/jwadhams/json-logic-js) (1489 🌟)
 
 **Owner:** [jwadhams](https://github.com/jwadhams)\
 **Description:** Build complex rules, serialize them as JSON, and execute them
 in JavaScript\
-**Stars:** 1488\
+**Stars:** 1489\
 **Last Pushed:** 2024-07-09
 
 ---
 
-### [sneakers](https://github.com/jondot/sneakers) (2231 🌟)
+### [sneakers](https://github.com/jondot/sneakers) (2230 🌟)
 
 **Owner:** [jondot](https://github.com/jondot)\
 **Description:** A fast background processing framework for Ruby and RabbitMQ\
-**Stars:** 2231\
+**Stars:** 2230\
 **Last Pushed:** 2024-06-26
 
 ---
 
-### [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) (162826 🌟)
+### [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) (162850 🌟)
 
 **Owner:** [jlevy](https://github.com/jlevy)\
 **Description:** Master the command line, in one page\
 **Topics:** bash, documentation, linux, macos, unix, windows\
-**Stars:** 162826\
+**Stars:** 162850\
 **Last Pushed:** 2024-06-25
 
 ---
 
-### [Rotten-Scripts](https://github.com/HarshCasper/Rotten-Scripts) (1544 🌟)
+### [Rotten-Scripts](https://github.com/HarshCasper/Rotten-Scripts) (1543 🌟)
 
 **Owner:** [HarshCasper](https://github.com/HarshCasper)\
 **Description:** Scripts that will make you go WOW!\
 **Topics:** bash, bash-script, bash-scripting, collaborate, deepsource,
 github-pages, go-scripts, golang, hacktoberfest, javascript, python,
 python-scripts, script, scripting, shortcode, student-vscode\
-**Stars:** 1544\
+**Stars:** 1543\
 **Last Pushed:** 2024-05-14
 
 ---
 
-### [go-patterns](https://github.com/tmrts/go-patterns) (28347 🌟)
+### [go-patterns](https://github.com/tmrts/go-patterns) (28354 🌟)
 
 **Owner:** [tmrts](https://github.com/tmrts)\
 **Description:** Curated list of Go design patterns, recipes and idioms\
 **Topics:** awesome, design-patterns, design-patterns-for-humans, go, golang,
 idioms, patterns\
-**Stars:** 28347\
+**Stars:** 28354\
 **Last Pushed:** 2024-05-14
 
 ---
@@ -8304,12 +8320,12 @@ idioms, patterns\
 
 ---
 
-### [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) (60541 🌟)
+### [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) (60663 🌟)
 
 **Owner:** [tiimgreen](https://github.com/tiimgreen)\
 **Description:** A list of cool features of Git and GitHub.\
 **Topics:** awesome, awesome-list, git, github, list\
-**Stars:** 60541\
+**Stars:** 60663\
 **Last Pushed:** 2024-04-15
 
 ---
@@ -8344,12 +8360,12 @@ file as a searchable, filterable, pretty HTML table\
 
 ---
 
-### [wrk2](https://github.com/giltene/wrk2) (4642 🌟)
+### [wrk2](https://github.com/giltene/wrk2) (4643 🌟)
 
 **Owner:** [giltene](https://github.com/giltene)\
 **Description:** A constant throughput, correct latency recording variant of
 wrk\
-**Stars:** 4642\
+**Stars:** 4643\
 **Last Pushed:** 2024-03-03
 
 ---
@@ -8364,7 +8380,7 @@ wrk\
 
 ---
 
-### [gitsome](https://github.com/donnemartin/gitsome) (7695 🌟)
+### [gitsome](https://github.com/donnemartin/gitsome) (7691 🌟)
 
 **Owner:** [donnemartin](https://github.com/donnemartin)\
 **Description:** A supercharged Git/GitHub command line interface (CLI). An
@@ -8373,7 +8389,7 @@ https://github.com/works-with/category/desktop-tools\
 **Topics:** cli, cli-app, client, command-line, developer-tools, development,
 git, github, github-api, github-client, github-enterprise, linux, macos,
 programming, python, shell, terminal, utilities, utility, windows\
-**Stars:** 7695\
+**Stars:** 7691\
 **Last Pushed:** 2024-02-08
 
 ---
@@ -8408,12 +8424,12 @@ programming, python, shell, terminal, utilities, utility, windows\
 
 ---
 
-### [sniffer](https://github.com/aderyabin/sniffer) (584 🌟)
+### [sniffer](https://github.com/aderyabin/sniffer) (585 🌟)
 
 **Owner:** [aderyabin](https://github.com/aderyabin)\
 **Description:** Log and Analyze Outgoing HTTP Requests\
 **Topics:** http, ruby, sniffer\
-**Stars:** 584\
+**Stars:** 585\
 **Last Pushed:** 2023-10-12
 
 ---
@@ -8428,24 +8444,24 @@ programming, python, shell, terminal, utilities, utility, windows\
 
 ---
 
-### [meander](https://github.com/noprompt/meander) (986 🌟)
+### [meander](https://github.com/noprompt/meander) (987 🌟)
 
 **Owner:** [noprompt](https://github.com/noprompt)\
 **Description:** Tools for transparent data transformation\
 **Topics:** logic-programming, pattern-matching, program-transformation,
 substitution, term-rewriting, unification\
-**Stars:** 986\
+**Stars:** 987\
 **Last Pushed:** 2023-09-08
 
 ---
 
-### [pdfkit](https://github.com/pdfkit/pdfkit) (2936 🌟)
+### [pdfkit](https://github.com/pdfkit/pdfkit) (2935 🌟)
 
 **Owner:** [pdfkit](https://github.com/pdfkit)\
 **Description:** A Ruby gem to transform HTML + CSS into PDFs using the
 command-line utility wkhtmltopdf\
 **Topics:** html-to-pdf, middleware, pdfkit, ruby, wkhtmltopdf\
-**Stars:** 2936\
+**Stars:** 2935\
 **Last Pushed:** 2023-08-22
 
 ---
@@ -8461,22 +8477,22 @@ data-science, data-visualization, list, ruby, rubydatascience, visualization\
 
 ---
 
-### [dali](https://github.com/stathissideris/dali) (305 🌟)
+### [dali](https://github.com/stathissideris/dali) (306 🌟)
 
 **Owner:** [stathissideris](https://github.com/stathissideris)\
 **Description:** dali is a Clojure library for representing, exporting and
 manipulating the SVG graphics format.\
-**Stars:** 305\
+**Stars:** 306\
 **Last Pushed:** 2023-05-04
 
 ---
 
-### [mousetrap](https://github.com/ccampbell/mousetrap) (11770 🌟)
+### [mousetrap](https://github.com/ccampbell/mousetrap) (11769 🌟)
 
 **Owner:** [ccampbell](https://github.com/ccampbell)\
 **Description:** Simple library for handling keyboard shortcuts in Javascript\
 **Topics:** javascript, keyboard, keyboard-shortcuts, mousetrap\
-**Stars:** 11770\
+**Stars:** 11769\
 **Last Pushed:** 2023-03-15
 
 ---
