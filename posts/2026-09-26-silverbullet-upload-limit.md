@@ -1,4 +1,7 @@
-# SilverBullet: Upload Documents Larger Than 10 MiB
+---
+layout: post
+title: "SilverBullet: Upload Documents Larger Than 10 MiB"
+---
 
 I recently stumbled over a slightly confusing limitation in
 [SilverBullet](https://silverbullet.md/): uploading larger documents worked
