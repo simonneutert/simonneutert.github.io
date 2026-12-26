@@ -1,15 +1,32 @@
 # Simon Neutert
 
-> Personal blog of Simon Neutert, a software developer. Notes, tips, and
-> hands-on write-ups from daily work with Ruby, Deno/TypeScript, Clojure,
-> Linux, self-hosting, and developer tooling.
+> Personal blog of Simon Neutert, a full-stack software developer with a
+> backend focus in Ruby. Notes, tips, and hands-on write-ups about Ruby,
+> Deno/TypeScript, HTMX and Datastar, local AI, Linux, self-hosting, CLI
+> tooling, and open source. Beyond code: fermentation, whiskey, and
+> motorcycle touring and board games.
 
-I'm a software developer sharing insights and experiences from the world of
-coding and technology. My main passion is Ruby, but I enjoy exploring what
-other languages bring to the table, lately Clojure, Deno/TypeScript, and
-Babashka. This blog is built with
-[deno-quickblog](https://github.com/simonneutert/deno-quickblog), a tiny
-static site generator I wrote in TypeScript.
+I'm a software developer with years of full-stack experience, most of it in
+backend Ruby. On the frontend I mostly work with Vue.js, plus some React and
+Angular, and HTMX and Datastar spark my passion. I've been AI native since
+ChatGPT first went public and am a local AI enthusiast. Most of my code is
+public on GitHub with a focus on teaching others and building CLIs. Since
+mid 2025 I also contribute to a project in the role of a product owner:
+my developer experience helps me understand and fulfill the clients' needs,
+while staying comfortable getting into the nits and grits with my team.
+I live near Ingelheim (Germany), speak English fluently, and maintain
+several open source Ruby gems on RubyGems.
+
+## Snapshot
+
+- Backend-focused full-stack developer; strongest in Ruby
+- Frontend experience mostly Vue.js, some React and Angular
+- Passionate about HTMX and Datastar
+- AI native since ChatGPT first went public; local AI enthusiast
+- Public code on GitHub with a focus on teaching and CLIs
+- Product owner since mid 2025: bridges client needs and hands-on team work
+- Trusted with admin rights on two open source Ruby gems
+- Lives near Ingelheim, Germany; speaks English fluently
 
 ## Pages
 
@@ -38,6 +55,13 @@ static site generator I wrote in TypeScript.
 - [deno-quickblog](https://github.com/simonneutert/deno-quickblog): A tiny, all-in-one static blog generator written in TypeScript, powered by Deno and GitHub Flavored Markdown
 - [Shell Curry](https://shell-curry.simon-neutert.de/): An opinionated, curated list of terminal and shell tools
 - [GitHub profile](https://github.com/simonneutert): All my open source code and experiments
+- [RubyGems profile](https://rubygems.org/profiles/simonneutert): Maintained Ruby gems, including strava-ruby-client, papierkram_api_client, ka-ching-client, and slippy_tiles_scorer
+
+## Beyond Code
+
+- Hobby chef: fermentation, cooking, grilling, and a fabulous Toast Hawaii I can sling out in no time
+- Whiskey, yes with an "e": Irish is my main interest, I enjoy scotch as well, and occasionally a bourbon
+- Motorcycle touring on two wheels
 
 ## Elsewhere
 
