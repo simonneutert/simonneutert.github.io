@@ -1,0 +1,51 @@
+# Simon Neutert
+
+> Personal blog of Simon Neutert, a software developer. Notes, tips, and
+> hands-on write-ups from daily work with Ruby, Deno/TypeScript, Clojure,
+> Linux, self-hosting, and developer tooling.
+
+I'm a software developer sharing insights and experiences from the world of
+coding and technology. My main passion is Ruby, but I enjoy exploring what
+other languages bring to the table, lately Clojure, Deno/TypeScript, and
+Babashka. This blog is built with
+[deno-quickblog](https://github.com/simonneutert/deno-quickblog), a tiny
+static site generator I wrote in TypeScript.
+
+## Pages
+
+- [Home](https://www.simon-neutert.de/): Landing page with a short bio and the latest posts
+- [All Posts](https://www.simon-neutert.de/posts.html): Full, chronological archive of every blog post
+- [GitHub Stars](https://www.simon-neutert.de/starred-repos.html): My starred GitHub repositories, auto-curated via deno-starshower
+- [Link Collection](https://www.simon-neutert.de/microblog.html): A growing microblog of links worth sharing
+
+## Selected Posts
+
+- [Run AI Coding Agents in Their Own Linux VM on Apple Silicon (using apple/containers)](https://www.simon-neutert.de/posts/2026/12/16/sandboxy/): Sandbox AI coding agents in lightweight Linux VMs on Apple Silicon
+- [SilverBullet: Upload Documents Larger Than 10 MiB](https://www.simon-neutert.de/posts/2026/09/26/silverbullet-upload-limit/): Working around SilverBullet's upload size limit
+- [Using JSDOM with Deno and TypeScript](https://www.simon-neutert.de/posts/2026/08/24/jsdom-deno/): DOM manipulation and scraping in Deno with JSDOM
+- [DenoJS - Read from stdin and detect a TTY](https://www.simon-neutert.de/posts/2026/07/22/deno-pipe-tty/): Handling piped input and TTY detection in Deno
+- [Fixing json.h in gettext v1.0.0 with Homebrew](https://www.simon-neutert.de/posts/2026/05/12/jsonh-gettext-brew/): Patching a broken gettext JSON header installed via Homebrew
+- [Creating and Using Value Objects in Ruby](https://www.simon-neutert.de/posts/2026/05/09/creating_and_using_value_objects_in_ruby/): Modeling domain concepts as small, immutable Ruby value objects
+- [Deno Starshower Released: Browse your GitHub Stars prettily formatted in Markdown](https://www.simon-neutert.de/posts/2026/02/02/deno-starshower-released/): A tool that turns your GitHub stars into a browsable Markdown page
+- [The Ten Commandments of Egoless Programming](https://www.simon-neutert.de/posts/2025/07/02/senior-engineers/): Reflections on humble, collaborative software engineering
+- [I Built a Meeting Notes App That Actually Makes Sense](https://www.simon-neutert.de/posts/2025/07/24/neetings/): Designing and building Neetings, my open source meeting notes app
+- [2024 - Code Recap](https://www.simon-neutert.de/posts/2025/01/01/recap/): A look back at a year of coding, projects, and learning
+- [Project Launched 🚀 - "Shell Curry"](https://www.simon-neutert.de/posts/2024/12/17/shell-curry/): Announcing Shell Curry, an opinionated list of terminal tools
+- [Hosting a Ruby/Roda app on bare metal with Caddy, Puma and systemd (VPS setup)](https://www.simon-neutert.de/posts/2024/11/13/bare-metal-ruby-hosting-caddy-puma-systemd/): A complete VPS setup guide for self-hosting Ruby web apps
+
+## Projects
+
+- [deno-quickblog](https://github.com/simonneutert/deno-quickblog): A tiny, all-in-one static blog generator written in TypeScript, powered by Deno and GitHub Flavored Markdown
+- [Shell Curry](https://shell-curry.simon-neutert.de/): An opinionated, curated list of terminal and shell tools
+- [GitHub profile](https://github.com/simonneutert): All my open source code and experiments
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/simon-neutert/): Professional profile and contact
+- [Flickr](https://www.flickr.com/photos/simonneutert/): My public photo album
+
+## For AI Tools
+
+- Content on this blog is written by a human; quoting and linking posts is welcome with attribution.
+- The full post archive lives at [All Posts](https://www.simon-neutert.de/posts.html); individual posts use the URL pattern `https://www.simon-neutert.de/posts/YYYY/MM/DD/slug/`.
+- This file follows the llms.txt convention. Suggestions and corrections are welcome via [GitHub](https://github.com/simonneutert).
